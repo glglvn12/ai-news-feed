@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-04T06:03:11+00:00",
+ "updated": "2026-12-04T14:59:53+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "date": "2026-12-04T14:59:53+00:00",
+   "excerpt": "Shell · 743 stars today — Skills for Real Engineers. Straight from my .agents directory.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "date": "2026-12-04T14:59:53+00:00",
+   "excerpt": "TypeScript · 222 stars today — The Open Standard for Generative UI",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "Infisical/infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "date": "2026-12-04T14:59:53+00:00",
+   "excerpt": "TypeScript · 102 stars today — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "Writing Your AI Use Policy: An Easy How-To for Growing Teams",
+   "url": "https://www.salesforce.com/blog/small-business/ai-use-policy-strategy/",
+   "date": "2026-12-04T14:00:00+00:00",
+   "excerpt": "Your team may already be using AI — here's how to create a solid usage policy that keeps everyone aligned.",
+   "source": "Salesforce AI Research",
+   "category": "Big Tech"
+  },
+  {
+   "title": "DoorDash systems were hacked using ‘automated AI tools’",
+   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "date": "2026-12-04T13:57:34+00:00",
+   "excerpt": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+   "date": "2026-12-04T13:00:00+00:00",
+   "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "date": "2026-12-04T12:00:00+00:00",
+   "excerpt": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the vi…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
   {
    "title": "CRM-Agent-Bench: Benchmarking Tool-Using Agents in Stateful Enterprise Environments",
    "url": "https://arxiv.org/abs/2610.32004",
@@ -726,7 +782,7 @@
    "title": "cursor/plugins",
    "url": "https://github.com/cursor/plugins",
    "date": "2026-12-03T05:11:26+00:00",
-   "excerpt": "TypeScript · 290 stars today — Cursor plugin specification and official plugins",
+   "excerpt": "TypeScript · 279 stars today — Cursor plugin specification and official plugins",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -935,6 +991,166 @@
    "url": "https://huggingface.co/papers/2612.05675",
    "date": "2026-12-02T19:00:00+00:00",
    "excerpt": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. These demonstrations leave a basic question open: ho…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
+   "url": "https://huggingface.co/papers/2612.05100",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed. Existing approaches primarily optimize this allocation for the current interaction, leaving the value of a la…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+   "url": "https://huggingface.co/papers/2612.06318",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-leve…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+   "url": "https://huggingface.co/papers/2612.04759",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models lack this place permanence: even with a full lifelong key-value (KV) cache, past tokens remain in…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Probabilistic Transformers for Generative Models",
+   "url": "https://huggingface.co/papers/2612.05810",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit. We introduce Probabilistic Transformers (ProbFormer), which explicitly represent and propagate token-level uncertainty without additional training. Each probabilistic token i…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Towards Training Your Language Flow Model from Scratch",
+   "url": "https://huggingface.co/papers/2612.06003",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. With this recipe, we train FLUNG 8B with variational flow matching on rou…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning",
+   "url": "https://huggingface.co/papers/2611.40308",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "Consensus-based test-time reinforcement learning adapts vision-language models on unlabeled test data by rewarding agreement among sampled answers. Yet responses with the same final answer can differ in their reliance on visual evidence: some draw on the image, while others arrive at that answer pr…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange",
+   "url": "https://huggingface.co/papers/2612.05462",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "Organisations migrating to post-quantum cryptography use TLS scanners to check whether their servers negotiate hybrid or post-quantum key exchange, but the scanners are rarely tested against servers whose behaviour is known. We present a small regression dataset: twelve lab endpoints (nginx with Op…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
+   "url": "https://huggingface.co/papers/2612.05855",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "Correct answers alone do not establish whether omni-modal large language models (omni-MLLMs) identify the audiovisual evidence supporting their predictions. We introduce PunctumOmni, a dataset constructed entirely with open-weight models that provides explicit supervision for temporal evidence grou…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Rethinking Text Simplification Evaluation as Preference Learning",
+   "url": "https://huggingface.co/papers/2612.06254",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, reading levels, or edit quality. We instead formulate simplification evaluation as a preference learning…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+   "url": "https://huggingface.co/papers/2612.06090",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning. Within one autoregressive vision-language backbone, \\ours models long visual history, multimodal embodied reasoning, and discret…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+   "url": "https://huggingface.co/papers/2612.05501",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive radar from camera or LiDAR data, so a radar scenario can be specified only through…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation",
+   "url": "https://huggingface.co/papers/2612.02329",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "Video generation models synthesize visually plausible hand--object interactions, yet visual plausibility does not imply physical validity. How an object is manipulated by a hand depends on both the object's physical properties and the way the hand interacts with it. The same hand action can produce…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+   "url": "https://huggingface.co/papers/2612.05986",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+   "url": "https://huggingface.co/papers/2612.06310",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to proces…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+   "url": "https://huggingface.co/papers/2612.06298",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation. Compressing this process into a single forward pass is particularly challenging for vi…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+   "url": "https://huggingface.co/papers/2612.06137",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We prese…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+   "url": "https://huggingface.co/papers/2612.05233",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We introduce a new Continual Learning (CL) setting in which the base model is repl…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+   "url": "https://huggingface.co/papers/2612.05524",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance w…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+   "url": "https://huggingface.co/papers/2612.06302",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a d…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+   "url": "https://huggingface.co/papers/2612.05210",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost by letting a cheap draft propose the chunk and the original model, i.e., the te…",
    "source": "HF Daily Papers",
    "category": "Paper"
   },
@@ -11902,7 +12118,7 @@
    "title": "ChromeDevTools/chrome-devtools-mcp",
    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
    "date": "2026-11-13T17:50:21+00:00",
-   "excerpt": "TypeScript · 841 stars today — Chrome DevTools for coding agents",
+   "excerpt": "TypeScript · 156 stars today — Chrome DevTools for coding agents",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -24350,7 +24566,7 @@
    "title": "TauricResearch/TradingAgents",
    "url": "https://github.com/TauricResearch/TradingAgents",
    "date": "2026-10-25T12:37:11+00:00",
-   "excerpt": "Python · 1,395 stars today — TradingAgents: Multi-Agents LLM Financial Trading Framework",
+   "excerpt": "TypeScript · 212 stars today — TradingAgents: Towards Agentic Finance Research",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -37201,94 +37417,6 @@
    "date": "2026-10-05T15:00:00+00:00",
    "excerpt": "Learn how founders are choosing between building on open or closed AI at TechCrunch Disrupt 2026. Register now to save up to $100 and get a second pass at 50% off.",
    "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Researchers are tracking a Chinese AI ‘agent fleet’",
-   "url": "https://techcrunch.com/2026/10/05/researchers-are-tracking-a-chinese-ai-agent-fleet/",
-   "date": "2026-10-05T14:35:09+00:00",
-   "excerpt": "Independent researchers discovered an agent swarm that seems to be running on Tencent's infrastructure and targeting Alibaba's map service, Amap.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Sen. Adam Schiff on AI regulation, free speech, and impeaching Trump one more time",
-   "url": "https://www.theverge.com/podcast/1004286/senator-adam-schiff-ai-trump-regulation-corruption",
-   "date": "2026-10-05T14:30:00+00:00",
-   "excerpt": "Today, I’m talking with Sen. Adam Schiff, a Democrat from California. Schiff sits on a number of committees with oversight into tech and AI: intellectual property, antitrust, privacy and technology — it’s all there. I really wanted to ask him about how we might regulate anything related to the tech…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Meet the Startup Battlefield 200 judges who’ll decide the winner at TechCrunch Disrupt 2026",
-   "url": "https://techcrunch.com/2026/10/05/meet-the-startup-battlefield-200-judges-wholl-decide-the-winner-at-techcrunch-disrupt-2026/",
-   "date": "2026-10-05T14:30:00+00:00",
-   "excerpt": "Meet the final five Startup Battlefield judges who'll decide who wins the pitch competition at TechCrunch Disrupt 2026. Get your pass now to save up to $100, and get a second at 50% off.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "The final Disrupt Stage lineup: Three days of conversations you won’t hear anywhere outside of TechCrunch Disrupt 2026",
-   "url": "https://techcrunch.com/2026/10/05/the-final-disrupt-stage-lineup-three-days-of-conversations-you-wont-hear-anywhere-outside-of-techcrunch-disrupt-2026/",
-   "date": "2026-10-05T14:00:00+00:00",
-   "excerpt": "The full TechCrunch Disrupt Stage lineup revealed, featuring Max Hodak, Mark Wahlberg, Benchmark partners, and more. Register now to save up to $100 on your pass and get a second at 50% off.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "An open-source tool lets you delete 12GB of Apple Intelligence data on macOS",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1004672/mac-delete-apple-intelligence-ai-tool",
-   "date": "2026-10-05T13:47:14+00:00",
-   "excerpt": "Getting some extra storage space on your Mac could be as easy as deleting Apple's AI features with a new open-source command line tool called RemoveMacAI. There used to be a single Settings toggle for disabling Apple Intelligence, but that was removed in macOS 27. Now, the models stay on your disk,…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Bringing predictive analytics to the agentic AI era",
-   "url": "https://www.technologyreview.com/2026/10/05/1143813/bringing-predictive-analytics-to-the-agentic-ai-era/",
-   "date": "2026-10-05T13:29:32+00:00",
-   "excerpt": "In 2026, the question for enterprise AI is no longer whether predictive models can outperform statistical forecasts—that argument is settled. The big question now is how to enable predictive systems to act on their own conclusions without drifting from business intent. The frontier has moved from p…",
-   "source": "MIT Tech Review AI",
-   "category": "Press"
-  },
-  {
-   "title": "OpenAI is sticking more ads in ChatGPT",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1004655/openai-chatgpt-visual-ads",
-   "date": "2026-10-05T13:09:48+00:00",
-   "excerpt": "OpenAI's latest ad format will put images of sponsored products and services on your screen. The ads, which OpenAI will begin testing in the US later this month, will \"initially\" appear when you generate images with ChatGPT, according to an announcement on Monday. The company first brought ads to C…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Can Safeworld convince people that GenAI robots won’t hurt them?",
-   "url": "https://techcrunch.com/2026/10/05/can-safeworld-convince-people-that-gen-ai-robots-wont-hurt-them/",
-   "date": "2026-10-05T12:00:00+00:00",
-   "excerpt": "Safeworld is building digital humans to make sure robots don't hurt the real ones.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Building advertising for the way people use AI",
-   "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
-   "date": "2026-10-05T10:00:00+00:00",
-   "excerpt": "OpenAI introduces a new visual ad format in ChatGPT and expands measurement tools, attribution partnerships, and brand suitability for advertisers.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Our minds aren’t equipped to handle AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1003794/ai-education-computational-model-thought",
-   "date": "2026-10-05T10:00:00+00:00",
-   "excerpt": "Norbert Wiener, godfather of cybernetics, once said, \"The thought of every age is reflected in its technique.\" For the past century, our thought has been reflected in our computers, including by those in the AI industry. Google's Demis Hassabis calls the brain \"a biological approximation to a Turin…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "People really hate AI, so why can’t they get enough?",
-   "url": "https://www.technologyreview.com/2026/10/05/1145682/people-really-hate-ai-so-why-cant-they-get-enough/",
-   "date": "2026-10-05T08:00:00+00:00",
-   "excerpt": "Over the summer I talked to the CEO of Springboards, a startup building an LLM that’s designed to come up with a wider variety of responses than its mainstream rivals do. At the start of the call, he said something that’s been stuck in my head since: “We often say that we’re a self-loathing AI…",
-   "source": "MIT Tech Review AI",
    "category": "Press"
   }
  ]
