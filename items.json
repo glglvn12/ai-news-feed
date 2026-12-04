@@ -1,7 +1,111 @@
 {
- "updated": "2026-12-04T14:59:53+00:00",
+ "updated": "2026-12-04T22:34:50+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "date": "2026-12-04T22:07:35+00:00",
+   "excerpt": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Introducing Chronos-3: Steering forecasts with natural language",
+   "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+   "date": "2026-12-04T21:43:06+00:00",
+   "excerpt": "Forecast steering lets time series foundation models use textual context that numerical covariates alone can’t capture.",
+   "source": "Amazon Science",
+   "category": "Big Tech"
+  },
+  {
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "date": "2026-12-04T21:02:42+00:00",
+   "excerpt": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "date": "2026-12-04T18:52:15+00:00",
+   "excerpt": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "date": "2026-12-04T18:45:03+00:00",
+   "excerpt": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "A lightweight way to steer AI models carries a hidden cost",
+   "url": "https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost?utm_medium=rss&utm_source=rss",
+   "date": "2026-12-04T18:15:00+00:00",
+   "excerpt": "Activation steering can improve AI models without retraining, but those gains make models more vulnerable to jailbreaks.",
+   "source": "IBM Research",
+   "category": "Big Tech"
+  },
+  {
+   "title": "When Agents Meet: How Persuasion and Negotiation Play Out in Commerce",
+   "url": "https://www.salesforce.com/blog/a2a-persuasion/",
+   "date": "2026-12-04T18:14:51+00:00",
+   "excerpt": "Picture a weekday evening in the near future. You ask your personal AI assistant to find a reliable sedan under $35,000—good warranty, nothing flashy. It contacts three dealerships, talks to their sales agents…",
+   "source": "Salesforce AI Research",
+   "category": "Big Tech"
+  },
+  {
+   "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+   "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+   "date": "2026-12-04T17:49:23+00:00",
+   "excerpt": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
+   "source": "NVIDIA Developer Blog",
+   "category": "Big Tech"
+  },
+  {
+   "title": "IBM is open sourcing CoFrNets",
+   "url": "https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets?utm_medium=rss&utm_source=rss",
+   "date": "2026-12-04T17:00:00+00:00",
+   "excerpt": "Researchers can now explore continued fraction networks, with applications in generative modeling and beyond.",
+   "source": "IBM Research",
+   "category": "Big Tech"
+  },
+  {
+   "title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+   "date": "2026-12-04T16:05:12+00:00",
+   "excerpt": "General Science",
+   "source": "Google Research",
+   "category": "Major Lab"
+  },
+  {
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "date": "2026-12-04T16:00:00+00:00",
+   "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "source": "OpenAI",
+   "category": "Major Lab"
+  },
+  {
+   "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+   "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+   "date": "2026-12-04T16:00:00+00:00",
+   "excerpt": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...",
+   "source": "NVIDIA Developer Blog",
+   "category": "Big Tech"
+  },
+  {
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "date": "2026-12-04T15:30:06+00:00",
+   "excerpt": "",
+   "source": "Hugging Face",
+   "category": "Lab"
+  },
   {
    "title": "mattpocock/skills",
    "url": "https://github.com/mattpocock/skills",
@@ -38,7 +142,7 @@
    "title": "DoorDash systems were hacked using ‘automated AI tools’",
    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
    "date": "2026-12-04T13:57:34+00:00",
-   "excerpt": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have…",
+   "excerpt": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed hav…",
    "source": "The Verge AI",
    "category": "Press"
   },
@@ -529,6 +633,14 @@
    "excerpt": "",
    "source": "Hugging Face",
    "category": "Lab"
+  },
+  {
+   "title": "Measuring model capabilities for pacing the frontier",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "date": "2026-12-04T00:00:00+00:00",
+   "excerpt": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+   "source": "Anthropic Research",
+   "category": "Major Lab"
   },
   {
    "title": "Silicon Valley, is this your king?",
@@ -1155,6 +1267,38 @@
    "category": "Paper"
   },
   {
+   "title": "IPE: Inverse Physics Engine for Video",
+   "url": "https://huggingface.co/papers/2612.06280",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a plausible interval, pinpoin…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Diffusion-Based View Synthesis Revisited",
+   "url": "https://huggingface.co/papers/2612.06207",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+   "url": "https://huggingface.co/papers/2612.04874",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real softwar…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+   "url": "https://huggingface.co/papers/2612.06161",
+   "date": "2026-12-02T19:00:00+00:00",
+   "excerpt": "NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents. A substantial difficulty in NetHack derives from the lack of infrastructure surrounding the game. As a result, we pres…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
    "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
    "date": "2026-12-02T17:02:00+00:00",
@@ -1486,7 +1630,7 @@
    "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
    "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
    "date": "2026-12-01T19:40:00+00:00",
-   "excerpt": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space...",
+   "excerpt": "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based applications and services expand,...",
    "source": "NVIDIA Developer Blog",
    "category": "Big Tech"
   },
@@ -11881,6 +12025,14 @@
    "excerpt": "Nvidia’s security chief quietly left in August, and now that CEO Jensen Huang has stepped down over his relationships, including one with an executive at a company suspected of funneling chips to China, a former intelligence officer says it’s the kind of leak that runs everyday conversations, which…",
    "source": "TechCrunch AI",
    "category": "Press"
+  },
+  {
+   "title": "AutoHoney: Automating, Deploying and Evaluating Scheming Honeypots Across Production Codebases",
+   "url": "https://deepmind.google/research/publications/249748/",
+   "date": "2026-11-15T00:00:00+00:00",
+   "excerpt": "",
+   "source": "Google DeepMind Research",
+   "category": "Major Lab"
   },
   {
    "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
@@ -37073,350 +37225,6 @@
    "date": "2026-10-05T23:09:55+00:00",
    "excerpt": "Google may be expanding its \"Call for Me\" AI feature beyond business calls so you can use it to send messages to friends and family. Android Authority reports finding a \"Gemini Calling\" introductory screen in an APK teardown with examples that include \"Call Mom and tell her I will be 15 minutes lat…",
    "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle",
-   "url": "https://research.google/blog/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle/",
-   "date": "2026-10-05T21:08:00+00:00",
-   "excerpt": "Generative AI",
-   "source": "Google Research",
-   "category": "Major Lab"
-  },
-  {
-   "title": "OpenAI will start watermarking ChatGPT’s text in the EU",
-   "url": "https://techcrunch.com/2026/10/05/openai-will-start-watermarking-chatgpts-text-in-the-eu/",
-   "date": "2026-10-05T20:36:48+00:00",
-   "excerpt": "OpenAI will watermark ChatGPT and Codex text in the EU to comply with the AI Act. Editing can make the invisible marks harder to detect, it says.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "This startup is issuing AI-generated acne prescriptions",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1005075/nolla-health-acne-ai-prescriptions",
-   "date": "2026-10-05T20:14:57+00:00",
-   "excerpt": "People in Utah can now use AI to get a prescription for acne treatment. On Monday, healthcare startup Nolla Health announced that users in the state can scan their faces using its app, allowing its AI system to analyze acne severity and autonomously write a prescription, as reported earlier by Bloo…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "UNREAL: Unifying Retrieval and Long-Context with a Single Model",
-   "url": "https://huggingface.co/papers/2610.08463",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "Long-context inference and Retrieval-Augmented Generation (RAG) handle evidence selection at vastly different scales, from a single long prompt to an entire corpus. We ask whether a single model-internal mechanism can select evidence across this range. We introduce UNifying REtrieval And Long-Conte…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "NeMo-DCR: Bit-Exact Delta-Compressed Refit for Scalable Agentic RL at Trillion-Parameter Scale",
-   "url": "https://huggingface.co/papers/2610.08430",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "Agentic reinforcement learning (RL) disaggregates training from rollout, so each policy update must reach the rollout clusters before the next batch. Transferring a full 1T checkpoint for such weight synchronization (refit) takes 87.5 min between two AWS regions. Measurements of BF16 training show…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Towards In-Parameter Memory Augmentation for Large Language Models",
-   "url": "https://huggingface.co/papers/2610.08630",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "Recently Large Language Models (LLMs) and LLM-based agents increasingly need to incorporate knowledge acquired after pretraining, e.g., domain facts, user preferences, documents, and interaction experience. In-context learning (ICL) and ICL-based agent harness remain flexible, but they consume cont…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "From Evidence to Action: How Tool-Using Agents Fail",
-   "url": "https://huggingface.co/papers/2610.07753",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "Tool-using agents make consequential changes to external state, yet correct outcomes do not guarantee that their actions were supported by evidence established beforehand. We study where this evidence-to-action chain breaks as agents move from deciding whether to act to executing single actions and…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Rethinking Cross-Tokenizer On-Policy Distillation: From Alignment Coverage to Supervision Reliability",
-   "url": "https://huggingface.co/papers/2610.08448",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "On-Policy Distillation (OPD) trains a student on its own generations using teacher feedback. With different tokenizers, comparing teacher and student predictions requires alignment at both sequence and vocabulary levels. In this paper, we examine whether expanding this alignment coverage improves l…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "TRACE: Rollout-Guided Quantization-Aware Training for FP4 Reinforcement Learning of MoE Language Models",
-   "url": "https://huggingface.co/papers/2610.07767",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "Reinforcement learning (RL) for post-training large language models (LLMs) incurs substantial computation and memory overhead during rollout generation, which motivates low-precision rollout for efficient RL training. However, existing FP4 RL methods suffer from a key limitation: they primarily opt…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Attacca: Goal-Directed Control under State Continuity for Long-Horizon Embodied Agents",
-   "url": "https://huggingface.co/papers/2610.07785",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "A central capability of embodied agents is to accomplish complex objectives through sequences of interdependent tasks. Yet existing visual goal-conditioned policies underlying these agents are typically evaluated on isolated interactions where the target is already visible, and thus do not capture…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Personal-Agent Mediated Recommendation with Cross-Platform User History",
-   "url": "https://huggingface.co/papers/2610.07588",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "Modern recommendation is shifting from platform-centric personalization toward user-governed personalization, where a personal LLM agent can act on the user's behalf across services. We formalize this emerging paradigm as Personal-Agent Mediated Recommendation: a platform recommender ranks a candid…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "EmbodiedSmith: Scaling Embodied Data through Recursive Self-Improvement Flywheel in Simulation",
-   "url": "https://huggingface.co/papers/2610.07969",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "Scaling robotic foundation models requires diverse training data and reliable evaluation environments. Simulation offers a scalable solution, yet existing generation pipelines remain constrained by predefined assets and skills, a disconnect between scene generation and task generation, and limited…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "VeriFine: Scaling Verification for Self-Improvement in Embodied Reasoning",
-   "url": "https://huggingface.co/papers/2610.08761",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "Self-improving policies continually expose new failure patterns, changing what their judges must be able to verify. However, current fixed judges constrain both optimization feedback and the discovery of useful training examples, limiting further self-improvement. This challenge is even more acute…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "World Models' Last Exam in Physics",
-   "url": "https://huggingface.co/papers/2610.08791",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "Video world models can produce visually convincing yet physically inconsistent sequences, raising concerns about their reliability for prediction and planning in embodied AI systems. Existing evaluations often rely on model-based judgments or reference videos, while direct physical tests largely fo…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Building Rome from a Single Image",
-   "url": "https://huggingface.co/papers/2610.08790",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "Single-image scene generation aims to produce a complete 3D scene mesh from a single image, including surfaces the camera did not observe. While pretrained 3D object generators encode a strong shape prior, they are mainly designed for isolated objects in a fixed canonical volume and focus mostly on…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Hiding Tool Latency in On-Device Cascaded Voice Agent through Speculative Execution",
-   "url": "https://huggingface.co/papers/2610.07641",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "Tool-augmented speech assistants typically serialize automatic speech recognition, large language model inference, and external tool execution. As a result, tool latency is incurred only after the user has finished speaking and the LLM has identified the required tool calls. We present speculative…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "ALIVE: Interaction-Aligned Object Insertion for First-Frame-Guided Video Editing",
-   "url": "https://huggingface.co/papers/2610.08779",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "Current video editors can insert objects but often struggle to make them participate in interactions such as being picked up or manipulated. We introduce ALIVE, a framework that makes inserted objects \"alive\" through coherent interactions with the source video's contents, using an edited first fram…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Harness Engineering for Software Engineering via Modular Executable Dev-Primitives",
-   "url": "https://huggingface.co/papers/2610.07832",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "Large language models (LLMs) equipped with terminal access have demonstrated strong capabilities in automating software engineering tasks. However, existing agents remain brittle on long-horizon workflows, where they must repeatedly reconstruct program state scattered across source files, configura…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "HiPLEX: Hierarchical Policy Factorization for Full Duplex Speech Language Models",
-   "url": "https://huggingface.co/papers/2610.07727",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "As human--AI interactions become more conversational, full-duplex speech language models capable of natural real-time dialogue are growing in importance. Beyond generating appropriate responses, these models must coordinate turn-taking, backchanneling, and floor management in real time. Reinforceme…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "A Safe Action Is Not Enough: Feasible-Future Decoding for Vision-Language-Action Policies",
-   "url": "https://huggingface.co/papers/2610.05166",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "A safe action is not necessarily a viable one. A frozen vision-language-action (VLA) policy can favor a locally admissible move that leaves no policy-supported route to safe task completion. We call this the feasibility-likelihood gap: likelihood ranks the next move, while feasibility depends on th…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "DAEDALUS: Bootstrapping Agent Memory from Self-Generated Tasks",
-   "url": "https://huggingface.co/papers/2610.08048",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "LLM agents often lack the operational knowledge to act reliably in new environments, as they must discover specific tool behaviors or environment conventions on their own. Without memory of past attempts, they repeat the same mistakes across tasks, leading to more task failures and longer trajector…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "CtrlCache: Accelerating Interactive Video World Models with Control-Aware Caching",
-   "url": "https://huggingface.co/papers/2610.08777",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "Interactive video world models need to generate each video chunk efficiently while responding faithfully to user controls. Many systems use chunk-wise autoregressive generation with few-step denoising, but each chunk still requires several costly denoising iterations. Training-free caching can redu…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Sensor-Language-Action Models",
-   "url": "https://huggingface.co/papers/2610.08244",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "Sensors are useful not only for understanding the world but also for deciding what to do next. Existing sensor models however largely stop at perception: they recognize states or predict outcomes, leaving actions modeled separately through task-specific and often closed label spaces. We introduce S…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "CheckerBench: Can Long-Horizon Agents Synthesize Static-Analysis Checkers?",
-   "url": "https://huggingface.co/papers/2610.07557",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "Static-analysis checker synthesis requires agents to interpret a defect specification, inspect a repository, implement analyzer-specific logic, and refine the checker through repeated compilation and analysis feedback. Existing coding-agent benchmarks focus on tasks such as patch generation or vuln…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Sherpa: Teaching LLMs to Teach Adaptively",
-   "url": "https://huggingface.co/papers/2610.08778",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "Large language models (LLMs) have become increasingly capable problem solvers, but being able to solve a problem is not the same as being able to teach it. Existing approaches to training LLMs as teachers rely on demonstrations, preference data, or predefined pedagogical criteria that specify what…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "On KL-Regularized Policy Optimization",
-   "url": "https://huggingface.co/papers/2610.08963",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "Asynchronous reinforcement learning (RL) for large language model (LLM) agents trains one policy on trajectories generated by another: rollouts come from stale checkpoints, and the inference engine's probabilities differ from the trainer's even at identical parameters. Standard remedies either clip…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "nanoMuse: An Open-Source Personal Agent for Every Device You Own",
-   "url": "https://huggingface.co/papers/2610.08699",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "Assistants from 2011 answered and waited, and agents from 2023 did a task and stopped. In September 2026 Meta's Muse showed an agent for one person, with accounts, devices, memory and a conversation that lasts, closed, in a vendor's cloud, in one country. Such an agent is expected to act on a perso…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "A self-learning scientific agent for X-ray diffraction",
-   "url": "https://huggingface.co/papers/2610.07862",
-   "date": "2026-10-05T20:00:00+00:00",
-   "excerpt": "A central challenge for scientific agents is to turn analytical experience into reusable expertise grounded in physical evidence. Here we introduce Gan Jiang, a self-learning agent for powder X-ray diffraction built on a diffraction-analysis ecosystem we developed: XMatcher, XQueryer, XDecomposer a…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Reflection debuts Beam, an open-weight AI model to rival Chinese models at lower compute cost",
-   "url": "https://techcrunch.com/2026/10/05/reflection-debuts-beam-a-open-weight-ai-model-to-rival-chinese-models-at-lower-compute-cost/",
-   "date": "2026-10-05T19:33:53+00:00",
-   "excerpt": "Reflection is aiming Beam and future models at enterprises and sovereign nations. The pitch is to build “AI factories,” a product that would let institutions build their own customized, local AI system by training Reflection’s AI models on their own proprietary data.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "All the drama around AI’s takeover of mathematics",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1004933/ai-math-openai-breakthrough-solution",
-   "date": "2026-10-05T19:28:59+00:00",
-   "excerpt": "This past year, OpenAI, Anthropic, and other labs have announced breakthroughs on numerous long-standing mathematical problems, in some cases pushing well beyond what researchers expected current systems to be capable of — including resolving one of the famous Millennium Prize problems. But in clas…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Wikipedia operator says OpenAI’s ‘rogue’ bots may be linked to a May outage",
-   "url": "https://www.theverge.com/news/1004929/wikipedia-openai-rogue-bots-wikimedia-foundation-outage",
-   "date": "2026-10-05T19:05:19+00:00",
-   "excerpt": "Following many recent disclosures about AI agents accessing third-party websites and services, the Wikimedia Foundation, which hosts Wikipedia, says that it \"can confirm that we have discovered some activity\" by \"rogue\" OpenAI agents on Wikimedia platforms. The activity includes edits to Wikimedia…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Instinct brings its AI agent to group chats, even for friends without an account",
-   "url": "https://techcrunch.com/2026/10/05/instinct-brings-its-ai-agent-to-group-chats-even-for-friends-without-an-account/",
-   "date": "2026-10-05T18:54:30+00:00",
-   "excerpt": "Instinct is launching group chats that let friends use its AI agent together for tasks like planning trips, organizing carpools, and coordinating events. The company says personal accounts remain separate, with permission required before personal agents share information or take action.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "TikTok rolls out an AI shopping assistant and one-click checkout",
-   "url": "https://techcrunch.com/2026/10/05/tiktok-rolls-out-an-ai-shopping-assistant-and-one-click-checkout/",
-   "date": "2026-10-05T18:29:00+00:00",
-   "excerpt": "TikTok describes its new Shopping Assistant as a conversational AI agent designed to help users discover and purchase products.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "OpenAI is adding text watermarking in ChatGPT and Codex",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1004880/openai-chatgpt-text-watermarks-eu-ai-act",
-   "date": "2026-10-05T18:08:39+00:00",
-   "excerpt": "An invisible, machine-readable watermark in text output is rolling out to ChatGPT and Codex, but only for users in the European Union at first. OpenAI says its textGrain watermarking \"matched or exceeded\" other approaches like Google DeepMind's SynthID for text, which is also the basis for the wate…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Hot Girl Hotline is like ‘Dear Abby’ for the AI era",
-   "url": "https://techcrunch.com/2026/10/05/hot-girl-hotline-is-like-dear-abby-for-the-ai-era/",
-   "date": "2026-10-05T17:29:22+00:00",
-   "excerpt": "Founded by two sisters, Hot Girl Hotline uses AI to give young women personalized dating and relationship advice, with an emphasis on safety and avoiding emotional dependency.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "OpenAI PR tells journalist to ‘move on’ while asking Sam Altman about a ChatGPT user’s suicide",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1004827/openai-sam-altman-vanity-fair-interview-pr",
-   "date": "2026-10-05T16:55:42+00:00",
-   "excerpt": "An OpenAI publicist tried to change the topic of CEO Sam Altman's interview with Vanity Fair's Mark Guiducci after the editor brought up a ChatGPT user's suicide. When Guiducci confronted Altman about the incident, the publicist warned Guiducci about running out of time, saying she'd like to \"move…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Sam Altman says ‘some bad things’ will happen, but AI is totally worth it",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1004811/openai-altman-bad-things-ai-tradeoff",
-   "date": "2026-10-05T16:44:21+00:00",
-   "excerpt": "Sam Altman thinks that the benefits of AI will be so great that \"the world should accept some bad things happening\" along the way. The OpenAI CEO pointed to hacks, scams, and \"other bad things\" as costs society should expect to tolerate because \"people will do tremendously orders of magnitude more…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "HackerRank’s AI interviewer offers a glimpse into what job interviews could become",
-   "url": "https://techcrunch.com/2026/10/05/hackerranks-ai-interviewer-offers-a-glimpse-into-what-job-interviews-could-become/",
-   "date": "2026-10-05T16:43:35+00:00",
-   "excerpt": "HackerRank’s AI interviewer has already conducted more than 500,000 interviews, with Snowflake, Snorkel, and Capgemini among its early testers.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "msitarzewski/agency-agents",
-   "url": "https://github.com/msitarzewski/agency-agents",
-   "date": "2026-10-05T16:08:56+00:00",
-   "excerpt": "Shell · 562 stars today — A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "Connecting AI agents to enterprise knowledge",
-   "url": "https://www.technologyreview.com/2026/10/05/1145580/connecting-ai-agents-to-enterprise-knowledge/",
-   "date": "2026-10-05T15:47:52+00:00",
-   "excerpt": "For all the data that AI systems continually amass and analyze, enterprise AI agents often suffer from a curious shortcoming: a lack of knowledge. More than data, knowledge is the understanding of what the data means in the context of individual organizations. AI agents need this understanding to r…",
-   "source": "MIT Tech Review AI",
-   "category": "Press"
-  },
-  {
-   "title": "OpenAI launches visual ads that appear alongside image generation results",
-   "url": "https://techcrunch.com/2026/10/05/openai-launches-visual-ads-that-appear-alongside-image-generation-results/",
-   "date": "2026-10-05T15:14:24+00:00",
-   "excerpt": "The new ads will begin to appear later this month in the U.S. only for now, and will feature products and services from an initial test group of advertisers.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Our approach to EU text provenance rules",
-   "url": "https://openai.com/index/eu-text-provenance",
-   "date": "2026-10-05T15:00:00+00:00",
-   "excerpt": "How OpenAI is approaching text watermarking under EU rules. Learn where watermarks apply, how detection works, and why access starts with researchers.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Open or closed AI? How founders are choosing what to build on at TechCrunch Disrupt 2026",
-   "url": "https://techcrunch.com/2026/10/05/open-or-closed-ai-how-founders-are-choosing-what-to-build-on-at-techcrunch-disrupt-2026/",
-   "date": "2026-10-05T15:00:00+00:00",
-   "excerpt": "Learn how founders are choosing between building on open or closed AI at TechCrunch Disrupt 2026. Register now to save up to $100 and get a second pass at 50% off.",
-   "source": "TechCrunch AI",
    "category": "Press"
   }
  ]
