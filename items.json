@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-05T14:28:39+00:00",
+ "updated": "2026-12-05T22:21:17+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "date": "2026-12-05T20:22:40+00:00",
+   "excerpt": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "date": "2026-12-05T19:49:32+00:00",
+   "excerpt": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to th…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "date": "2026-12-05T18:51:03+00:00",
+   "excerpt": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Jensen Huang does not recall",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "date": "2026-12-05T16:45:11+00:00",
+   "excerpt": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "date": "2026-12-05T15:00:00+00:00",
+   "excerpt": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on sel…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
   {
    "title": "jundot/omlx",
    "url": "https://github.com/jundot/omlx",
@@ -38,7 +78,7 @@
    "title": "VoltAgent/awesome-design-md",
    "url": "https://github.com/VoltAgent/awesome-design-md",
    "date": "2026-12-05T14:28:39+00:00",
-   "excerpt": "687 stars today — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "excerpt": "1,682 stars today — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -49,6 +89,14 @@
    "excerpt": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, sinc…",
    "source": "Berkeley AI Research (BAIR)",
    "category": "Paper"
+  },
+  {
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "date": "2026-12-05T09:00:00+00:00",
+   "excerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "source": "OpenAI",
+   "category": "Major Lab"
   },
   {
    "title": "BitterSecurity/Decepticon",
@@ -73,6 +121,22 @@
    "excerpt": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
    "source": "TechCrunch AI",
    "category": "Press"
+  },
+  {
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "date": "2026-12-05T00:00:00+00:00",
+   "excerpt": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+   "source": "Anthropic",
+   "category": "Major Lab"
+  },
+  {
+   "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+   "url": "https://machinelearning.apple.com/research/core-contextual-representations",
+   "date": "2026-12-05T00:00:00+00:00",
+   "excerpt": "We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, conditions the other modality, and is the space in which that modality is generated by a continuous…",
+   "source": "Apple Machine Learning Research",
+   "category": "Big Tech"
   },
   {
    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -1566,7 +1630,7 @@
    "title": "Joint statement on transition to post-quantum cryptography",
    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
    "date": "2026-12-02T08:00:00+00:00",
-   "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+   "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
    "source": "OpenAI",
    "category": "Major Lab"
   },
@@ -36656,366 +36720,6 @@
    "url": "https://techcrunch.com/2026/10/06/ex-ramp-engineers-raise-20m-for-platform-melius-after-scrapping-their-first-product/",
    "date": "2026-10-06T22:34:03+00:00",
    "excerpt": "Instead of helping marketers manage and optimize ad spend, the company is focusing on building the tools that generate the creative assets and campaigns.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "How AI decision models could change content moderation",
-   "url": "https://techcrunch.com/2026/10/06/how-ai-decision-models-could-change-content-moderation/",
-   "date": "2026-10-06T20:35:20+00:00",
-   "excerpt": "On Tuesday, Musubi announced a lightweight decision model made for real-time moderation called PolicyLM-1.7B, released with open weights.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "AI computing startup Lambda to raise $4B ahead of planned IPO",
-   "url": "https://techcrunch.com/2026/10/06/ai-computing-startup-lambda-to-raise-4b-ahead-of-planned-ipo/",
-   "date": "2026-10-06T20:00:30+00:00",
-   "excerpt": "Nvidia-backed Lambda is raising up to $4 billion at a $14.5 billion pre-money valuation ahead of a planned 2027 IPO, led by Coatue and Blackstone.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Mechanics of Long-Context Hybrid Models Part 1.1: From Hybrid Attention to Hybrid Position",
-   "url": "https://huggingface.co/papers/2610.10114",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "The architectural design of Large Language Models (LLMs) is shifting from traditional full-attention-only models to hybrid models, which combine different attention modules to improve long-context efficiency and performance in length extrapolation and context extension. To explain why hybrid models…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "WebFovea: When the Model Is Right but the Click Is Wrong -- Reliable Round Trips for Vision-Based Web Agents on Live Websites",
-   "url": "https://huggingface.co/papers/2610.03036",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "We present WebFovea, a vision-based web agent that placed 2nd in the WebRetriever Challenge 2026 with a final score of 57.0 out of 100. The challenge evaluates agents end to end on Protocol III of the WebRetriever benchmark (arXiv:2607.06118): starting from an entry URL on a live website, the agent…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "RLHND: Video Foundation Models as Physically Grounded Hand Trackers for Robot Learning",
-   "url": "https://huggingface.co/papers/2610.09455",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Recently, approaches that leverage human video datasets for robot policy training have become increasingly prevalent. However, most existing hand trackers regress pose from cropped frames with limited priors on hand motion and object interaction, resulting in inaccurate and physically inconsistent…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "We Query, Therefore We Compute: On Oracle Computation beyond the Machine, with an Application to Agents",
-   "url": "https://huggingface.co/papers/2610.09243",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Agentic systems use large language models (LLMs) to carry out concrete tasks. Prior work often borrows abstractions such as scheduling, caching or isolation piecemeal from operating systems, so the mechanisms it builds share little common ground, and the shared view of the two forms of agentic syst…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "UniSkill: Learning Actor-Aligned Skill Proposals for an Evolving Policy",
-   "url": "https://huggingface.co/papers/2610.10164",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Large language model agents can improve across tasks by retaining reusable skills distilled from prior interactions. Recent work jointly optimizes task execution and skill extraction, enabling the policy and skillbank to co-evolve. However, as the actor continues learning, rewarding skill proposals…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "EngramEdit: Decoupled Knowledge Updates in LLMs through Conditional Memory",
-   "url": "https://huggingface.co/papers/2610.10533",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Conditional memory architectures such as DeepSeek Engram use input n-grams to look up learned embeddings, expanding the capacity of large language models (LLMs) with limited additional computation. Beyond model scaling, this architecture has demonstrated the potential to decouple factual knowledge…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "From Pareto to Preference: Personalized Test-Time Scaling via Amortized Agentic Policy Discovery",
-   "url": "https://huggingface.co/papers/2610.09684",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Test-time scaling (TTS) improves the reasoning capabilities of large language models by allocating additional inference computation. Existing approaches to improving TTS efficiency largely optimize accuracy against one resource dimension at a time, advancing either the accuracy--cost or accuracy--l…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "QuadTok: Quadtree Visual Tokenizer for Autoregressive Image Generation",
-   "url": "https://huggingface.co/papers/2610.10497",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "We introduce QuadTok, a novel framework for visual tokenization and autoregressive image generation. Compared to traditional approaches using 2D grids or 1D token sequences, we propose a hierarchical quadtree structure, bridging the gap between 2D spatial binding and 1D sequence-level flexibility.…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "SkillForge: Co-Evolving Skills and Agents via Dynamic Skill Lifecycles",
-   "url": "https://huggingface.co/papers/2610.09832",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Memory-augmented reinforcement learning strengthens LLM agents' ability to solve complex long-horizon tasks. Skills are one such form of memory, pairing instructions with an applicability condition over task types. However, retaining every skill indiscriminately as the policy improves lets obsolete…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Tetris3D: 3D Scene Generation With Objects That Fit Together",
-   "url": "https://huggingface.co/papers/2610.10539",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "We propose Tetris3D, a generative framework for single-image 3D scene reconstruction that recovers objects which are physically and geometrically coherent as a scene. Existing methods often generate objects independently or couple them implicitly, providing limited guidance for ensuring fine-graine…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "SWE-Game: Can Coding Agents Build the Games We Want?",
-   "url": "https://huggingface.co/papers/2609.33678",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "We introduce SWE-Game, a benchmark of 247 tasks grounded in 41 executable reference Godot games spanning 13 gameplay categories in 2D and 3D. Five task types cover development from a brief, implementation from a game design document, skeleton completion, repair of 83 injected-fault cases, and Godot…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "RunningTab: Direct Workspace Interaction with Environment-Side Tabs",
-   "url": "https://huggingface.co/papers/2610.10444",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Much knowledge work produces new deliverables from files a workspace already holds, and LLM agents are beginning to take such work over. Through direct corpus interaction, an agent can search and read any of those files from a terminal with no indexing, and producing a deliverable from many of them…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments",
-   "url": "https://huggingface.co/papers/2610.10409",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "General-purpose agents increasingly write code, use tools, and complete complex digital tasks, raising the question of how far these capabilities carry into the physical world. To investigate this, we introduce RobotWorld, a challenging simulation testbed for robot use: turning instructions and obs…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "RoboQuest: Generalist Physical Agents that Search, Inspect and Test",
-   "url": "https://huggingface.co/papers/2610.10388",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Recent advances in multimodal foundation models have made them capable generalist physical agents for a range of manipulation tasks. However, successful operation in an unfamiliar environment may require an agent to seek task-relevant information through interaction when it is absent from the obser…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "UltraText Bench: A Comprehensive Bilingual Benchmark for Evaluating Visual Text Rendering in Image Generation",
-   "url": "https://huggingface.co/papers/2610.09823",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Dense visual text requires image generators to reproduce long strings across multiple regions with correct placement and legibility. As short-string rendering improves, evaluation must test sustained performance across more demanding scenes. We introduce UltraText Bench, a bilingual benchmark for p…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "GRACE: Generation-aware latent compression for efficient video generation",
-   "url": "https://huggingface.co/papers/2610.10524",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Highly compressed video autoencoders offer an effective way to accelerate video diffusion models, as the Diffusion Transformer (DiT) operates on far fewer tokens. However, such autoencoders are challenging to train, since a higher compression ratio degrades reconstruction quality and recovering it…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Long-WAM: Scaling the Context of World-Action Models",
-   "url": "https://huggingface.co/papers/2610.10528",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Real-time robot control demands enough visual history to infer motion and task progress, but processing that history can delay action. We present Long-WAM, a model-system framework for scaling the context of causal world-action models under real-time control constraints. Our central finding is that…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Inverting Multi-Vector Visual Document Indices",
-   "url": "https://huggingface.co/papers/2610.09920",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Prevailing multi-vector visual document retrievers store each page as about a thousand patch vectors, often in vector databases run by a third party. Since no one can read a page from its vectors, this index is easily treated as less sensitive than the page. However, because the index keeps one vec…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "SGF+: Decoupling Gradient Flows for Autoregressive Video Generation",
-   "url": "https://huggingface.co/papers/2610.10429",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Autoregressive video generation requires denoising the current frames while writing their key-value representations as context for future predictions. However, these two roles typically share parameters, and we find that their gradients exhibit distinct patterns and systematic negative alignment, h…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "AdSpark: A Large-Scale Dataset and Benchmark for Product-Centric Advertisement Video Generation",
-   "url": "https://huggingface.co/papers/2610.10047",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Product-centric advertisement video generation aims to create promotional videos that preserve fine-grained product identity while presenting selling points through coherent multi-shot narratives. However, this emerging task remains underexplored due to the lack of large-scale advertisement-specifi…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Composing What Each Teacher Learned: Multi-Teacher On-Policy Distillation through Teacher-Relative Shifts",
-   "url": "https://huggingface.co/papers/2610.10460",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Multi-teacher on-policy distillation (MOPD) is used in two settings. In common-domain composition, several teachers score each student rollout from one prompt domain and their signals form a single target; in routed-domain distillation, prompts from different domains are assigned to the correspondi…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "System Switch: When Should a Fast Decision Model Stop and Think?",
-   "url": "https://huggingface.co/papers/2610.09683",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Dual-process agents pair a fast policy with a slow deliberative model. In real-time settings the slow model usually runs continuously; in turn-based agents and robot planners it is invoked on events such as uncertainty or a detected failure. We study a fast learned actor that takes every decision a…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Q-Learning with Scalar Adjoint Matching",
-   "url": "https://huggingface.co/papers/2610.10437",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Flow policies capture rich and diverse action distributions, and fine-tuning them with off-policy RL to improve beyond the demonstrations has drawn growing interest. However, fine-tuning a flow policy against a learned value function is not trivial, because the policy generates its action over many…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "RoboJEPA: Scaling Robotic Latent World Models",
-   "url": "https://huggingface.co/papers/2610.10515",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Latent world models have shown a remarkable ability to predict future states and to plan in the real world. In practice, however, we lack a principled way to estimate how their capabilities scale with model size, data, and compute, an open problem that slows progress in the field. In this work we p…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "DSReg: Provably Recovering Individual World Latents without Reconstruction",
-   "url": "https://huggingface.co/papers/2610.09457",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Methods that recover individual latent variables of the world, from nonlinear ICA to dictionary learning and causal representation learning, anchor the latents to observations through reconstruction, auxiliary supervision, or distributional asymmetries such as non-Gaussianity. Methods without these…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "MIMESIS: Learning User Simulators as Training Environments for Interactive Agents",
-   "url": "https://huggingface.co/papers/2610.09484",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Training and evaluating interactive language agents typically requires rich user interactions, yet collecting human feedback is expensive and difficult to scale. Simulated users offer a scalable alternative, but they must both resemble real user behavior and provide useful learning experiences for…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Iris-3B: Going Beyond the Latent with Pixel-Space Diffusion Training, Conversion and Fine-Tuning",
-   "url": "https://huggingface.co/papers/2610.09450",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "Pixel-space diffusion models avoid the lossy VAE of latent models, which suggests an advantage on downstream tasks where fine-grained detail matters. We test this claim along both routes to a pixel-space backbone. We pretrain Iris-3B, a 3B-parameter pixel-space text-to-image transformer, from scrat…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Real Long-Term Memory for AI: A 50-Million-Token Window That Is Faster and Cheaper Than Recompute",
-   "url": "https://huggingface.co/papers/2610.10845",
-   "date": "2026-10-06T20:00:00+00:00",
-   "excerpt": "A large language model can only use the text that fits in its context window, and it recomputes its internal key-value (KV) state for a prompt every time the prompt is sent. We test a memory layer, the public package galahad-kv, that saves the KV state of each block of about 16,000 tokens to encryp…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
-   "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
-   "date": "2026-10-06T19:57:04+00:00",
-   "excerpt": "",
-   "source": "Google DeepMind",
-   "category": "Major Lab"
-  },
-  {
-   "title": "The next hurdle for AI agents: getting websites to let them in",
-   "url": "https://techcrunch.com/2026/10/06/the-next-hurdle-for-ai-agents-getting-websites-to-let-them-in/",
-   "date": "2026-10-06T19:56:50+00:00",
-   "excerpt": "Personal AI agents promise to shop, book flights, and make reservations for you. But deliberate blocks and anti-bot defenses are getting in the way, leaving consumers caught in the middle. A new standard aims to help.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Hark releases an AI personal assistant with a focus on privacy",
-   "url": "https://techcrunch.com/2026/10/06/hark-releases-an-ai-personal-assistant-with-a-focus-on-privacy/",
-   "date": "2026-10-06T18:22:45+00:00",
-   "excerpt": "The AI lab's personal assistant is an operating system from the future designed to compete with Muse, Dots, and Instinct.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "ayghri/i-have-adhd",
-   "url": "https://github.com/ayghri/i-have-adhd",
-   "date": "2026-10-06T17:17:00+00:00",
-   "excerpt": "Python · 619 stars today — A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "morluto/rea",
-   "url": "https://github.com/morluto/rea",
-   "date": "2026-10-06T17:17:00+00:00",
-   "excerpt": "TypeScript · 32,314 stars today — Reverse engineer anything with agents, from app behavior down to native binaries.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "deepseek-ai/DeepGEMM",
-   "url": "https://github.com/deepseek-ai/DeepGEMM",
-   "date": "2026-10-06T17:17:00+00:00",
-   "excerpt": "Cuda · 199 stars today — DeepGEMM: clean and efficient BLAS kernel library on GPU",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "cathrynlavery/diagram-design",
-   "url": "https://github.com/cathrynlavery/diagram-design",
-   "date": "2026-10-06T17:17:00+00:00",
-   "excerpt": "HTML · 759 stars today — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "Mirror Particle is building a ‘world model’ of human behavior",
-   "url": "https://techcrunch.com/2026/10/06/mirror-particle-is-building-a-world-model-of-human-behavior/",
-   "date": "2026-10-06T16:35:00+00:00",
-   "excerpt": "Mirror Particle will launch at TechCrunch Disrupt's Startup Battlefield 200 with a world model built from scratch to predict human behavior, arguing that LLM role-play falls short for market research and brand strategy.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "We can’t just change the definition of ‘recording’",
-   "url": "https://www.theverge.com/column/1005697/we-cant-just-change-the-definition-of-recording",
-   "date": "2026-10-06T16:29:44+00:00",
-   "excerpt": "With AI hardware, tech companies are pushing the definition of what does and doesn't constitute a recording. For most of gadget history, it'd be reasonable to assume that a device with a microphone or camera is either recording you or it isn't; it's either on or off, without much gray area. Microph…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "What AI gets wrong and what failure teaches us",
-   "url": "https://www.microsoft.com/en-us/research/podcast/what-ai-gets-wrong-and-what-failure-teaches-us/",
-   "date": "2026-10-06T16:19:06+00:00",
-   "excerpt": "Jennifer Neville did not want to go into computer science—but that’s exactly where she landed. Neville discusses the starts and stops that led to her professional sweet spot and her work identifying “surprising failures” making it hard for AI to handle complexity. The post What AI gets wrong and wh…",
-   "source": "Microsoft Research",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Atlassian and OpenAI expand partnership to turn enterprise knowledge into action",
-   "url": "https://openai.com/index/atlassian-partnership",
-   "date": "2026-10-06T16:00:00+00:00",
-   "excerpt": "Atlassian and OpenAI are expanding their partnership to connect frontier models with enterprise knowledge and help teams plan, build, and deliver work.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Anthropic is giving startups a free year of Claude Team and $1,000 in credits",
-   "url": "https://techcrunch.com/2026/10/06/anthropic-gives-startups-a-free-year-of-enterprise-service-and-1000-in-token-credits/",
-   "date": "2026-10-06T16:00:00+00:00",
-   "excerpt": "\"We created this program because we believe the benefits of AI will reach most people through the companies that build on top of models, rather than through the models alone.\"",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "LibreOffice says ‘no AI’ is now a software feature",
-   "url": "https://techcrunch.com/2026/10/06/libreoffice-says-no-ai-is-now-a-software-feature/",
-   "date": "2026-10-06T15:25:00+00:00",
-   "excerpt": "The maker of the open source document editor says it has no plans to add AI to its software's default configuration, citing user privacy.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Unlocking Earth AI’s planetary geospatial foundation models for global public health",
-   "url": "https://research.google/blog/earth-ais-planetary-geospatial-foundation-models-for-global-public-health/",
-   "date": "2026-10-06T15:05:11+00:00",
-   "excerpt": "Earth AI",
-   "source": "Google Research",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Mistral’s new 1T model aims to leapfrog closed and open rivals",
-   "url": "https://techcrunch.com/2026/10/06/mistrals-new-1t-model-aims-to-leapfrog-closed-and-open-rivals/",
-   "date": "2026-10-06T14:33:16+00:00",
-   "excerpt": "French AI lab Mistral AI has released Mistral Large 4, a new large multimodal model aiming to leapfrog both American and Chinese rivals.",
    "source": "TechCrunch AI",
    "category": "Press"
   }
