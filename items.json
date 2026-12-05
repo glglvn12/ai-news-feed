@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-05T04:26:37+00:00",
+ "updated": "2026-12-05T14:28:39+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "jundot/omlx",
+   "url": "https://github.com/jundot/omlx",
+   "date": "2026-12-05T14:28:39+00:00",
+   "excerpt": "Python · 75 stars today — LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "date": "2026-12-05T14:28:39+00:00",
+   "excerpt": "Python · 175 stars today — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "date": "2026-12-05T14:28:39+00:00",
+   "excerpt": "C++ · 787 stars today — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "figma/mcp-server-guide",
+   "url": "https://github.com/figma/mcp-server-guide",
+   "date": "2026-12-05T14:28:39+00:00",
+   "excerpt": "Python · 36 stars today — A guide on how to use the Figma MCP server",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "VoltAgent/awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "date": "2026-12-05T14:28:39+00:00",
+   "excerpt": "687 stars today — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "Fantastic ML Discoveries and Where to Find Them",
+   "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+   "date": "2026-12-05T09:00:00+00:00",
+   "excerpt": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, sinc…",
+   "source": "Berkeley AI Research (BAIR)",
+   "category": "Paper"
+  },
   {
    "title": "BitterSecurity/Decepticon",
    "url": "https://github.com/BitterSecurity/Decepticon",
@@ -134,7 +182,7 @@
    "title": "mattpocock/skills",
    "url": "https://github.com/mattpocock/skills",
    "date": "2026-12-04T14:59:53+00:00",
-   "excerpt": "Shell · 694 stars today — Skills for Real Engineers. Straight from my .agents directory.",
+   "excerpt": "Shell · 1,117 stars today — Skills for Real Engineers. Straight from my .agents directory.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -142,7 +190,7 @@
    "title": "thesysdev/openui",
    "url": "https://github.com/thesysdev/openui",
    "date": "2026-12-04T14:59:53+00:00",
-   "excerpt": "TypeScript · 231 stars today — The Open Standard for Generative UI",
+   "excerpt": "TypeScript · 969 stars today — The Open Standard for Generative UI",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -150,7 +198,7 @@
    "title": "Infisical/infisical",
    "url": "https://github.com/Infisical/infisical",
    "date": "2026-12-04T14:59:53+00:00",
-   "excerpt": "TypeScript · 66 stars today — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "excerpt": "TypeScript · 513 stars today — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -185,6 +233,14 @@
    "excerpt": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the vi…",
    "source": "The Verge AI",
    "category": "Press"
+  },
+  {
+   "title": "BAIR at NeurIPS 2026",
+   "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+   "date": "2026-12-04T09:00:00+00:00",
+   "excerpt": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral pres…",
+   "source": "Berkeley AI Research (BAIR)",
+   "category": "Paper"
   },
   {
    "title": "CRM-Agent-Bench: Benchmarking Tool-Using Agents in Stateful Enterprise Environments",
@@ -907,6 +963,14 @@
    "category": "Press"
   },
   {
+   "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+   "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+   "date": "2026-12-03T09:00:00+00:00",
+   "excerpt": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to wr…",
+   "source": "Berkeley AI Research (BAIR)",
+   "category": "Paper"
+  },
+  {
    "title": "Pillsbury is rethinking access to its collective legal knowledge",
    "url": "https://openai.com/business/customer-stories/pillsbury",
    "date": "2026-12-03T08:00:00+00:00",
@@ -926,7 +990,7 @@
    "title": "cursor/plugins",
    "url": "https://github.com/cursor/plugins",
    "date": "2026-12-03T05:11:26+00:00",
-   "excerpt": "TypeScript · 279 stars today — Cursor plugin specification and official plugins",
+   "excerpt": "TypeScript · 276 stars today — Cursor plugin specification and official plugins",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1487,6 +1551,14 @@
    "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
    "date": "2026-12-02T09:00:00+00:00",
    "excerpt": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. Paper · Leaderboard · Code · Runs on Huggin…",
+   "source": "Berkeley AI Research (BAIR)",
+   "category": "Paper"
+  },
+  {
+   "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+   "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+   "date": "2026-12-02T09:00:00+00:00",
+   "excerpt": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato…",
    "source": "Berkeley AI Research (BAIR)",
    "category": "Paper"
   },
@@ -12310,7 +12382,7 @@
    "title": "ChromeDevTools/chrome-devtools-mcp",
    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
    "date": "2026-11-13T17:50:21+00:00",
-   "excerpt": "TypeScript · 158 stars today — Chrome DevTools for coding agents",
+   "excerpt": "TypeScript · 346 stars today — Chrome DevTools for coding agents",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -13334,7 +13406,7 @@
    "title": "ggml-org/llama.cpp",
    "url": "https://github.com/ggml-org/llama.cpp",
    "date": "2026-11-12T12:52:44+00:00",
-   "excerpt": "C++ · 176 stars today — LLM inference in C/C++",
+   "excerpt": "C++ · 169 stars today — LLM inference in C/C++",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -15639,6 +15711,14 @@
    "url": "http://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
    "date": "2026-11-09T09:00:00+00:00",
    "excerpt": "The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr. See below for the full schedule of sessions with BAIR members,…",
+   "source": "Berkeley AI Research (BAIR)",
+   "category": "Paper"
+  },
+  {
+   "title": "BAIR at CoRL 2026",
+   "url": "https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
+   "date": "2026-11-09T09:00:00+00:00",
+   "excerpt": "--> The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr. See below for the full schedule of sessions with BAIR memb…",
    "source": "Berkeley AI Research (BAIR)",
    "category": "Paper"
   },
@@ -33054,7 +33134,7 @@
    "title": "Alishahryar1/free-claude-code",
    "url": "https://github.com/Alishahryar1/free-claude-code",
    "date": "2026-10-12T19:52:00+00:00",
-   "excerpt": "Python · 415 stars today — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported +…",
+   "excerpt": "Python · 388 stars today — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported +…",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -36938,86 +37018,6 @@
    "excerpt": "French AI lab Mistral AI has released Mistral Large 4, a new large multimodal model aiming to leapfrog both American and Chinese rivals.",
    "source": "TechCrunch AI",
    "category": "Press"
-  },
-  {
-   "title": "Pinterest’s AI now turns beauty Pins into action plans",
-   "url": "https://techcrunch.com/2026/10/06/pinterests-ai-now-turns-beauty-pins-into-action-plans/",
-   "date": "2026-10-06T14:00:49+00:00",
-   "excerpt": "Pinterest’s new AI-powered Beauty Guides translate hair and nail Pins into salon terminology, with estimated costs, appointment times, and maintenance needs.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Get all your questions answered at TechCrunch Disrupt 2026: The full breakout session agenda revealed",
-   "url": "https://techcrunch.com/2026/10/06/get-all-your-questions-answered-at-techcrunch-disrupt-2026-the-full-breakout-session-agenda-revealed/",
-   "date": "2026-10-06T14:00:00+00:00",
-   "excerpt": "Get all of your scaling and tech questions answered at TechCrunch Disrupt 2026. Here's the full breakout session agenda, happening October 13-15 in San Francisco. Register now to join and save up to $100, and get a second pass at 50% off.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "AdvSim2Real : Training Web Agents Against Adaptive Prompt Injection in a Web World Model",
-   "url": "https://huggingface.co/papers/2610.08773",
-   "date": "2026-10-06T13:56:43+00:00",
-   "excerpt": "Web agents complete user requests by reading and acting on pages that third parties write, so an instruction planted on a page can redirect the agent away from the user's goal. The agent cannot simply ignore the page, because the page also holds the values and controls the task requires. Current de…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Google is about to remove free access to Gemini Flash and Pro",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1005451/google-gemini-free-flash-lite-only",
-   "date": "2026-10-06T13:19:01+00:00",
-   "excerpt": "Starting on October 9th, anyone using Google Gemini on a free plan will be limited to the Flash Lite model. Free users can currently choose from Gemini Flash Lite, Flash, and Pro, but now you'll need a $4.99/month Google AI Plus subscription to access the standard Flash model. However, that subscri…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Introducing Mistral Large 4",
-   "url": "https://mistral.ai/news/mistral-large-4/",
-   "date": "2026-10-06T12:00:27+00:00",
-   "excerpt": "",
-   "source": "Mistral",
-   "category": "Lab"
-  },
-  {
-   "title": "How Jump Trading is scaling quant research with ChatGPT",
-   "url": "https://openai.com/index/jump-trading",
-   "date": "2026-10-06T12:00:00+00:00",
-   "excerpt": "Jump Trading uses OpenAI to expand quantitative research. See how longer-running AI workflows combine multiple data sources with human review.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Sharing AI progress in mathematics",
-   "url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
-   "date": "2026-10-06T12:00:00+00:00",
-   "excerpt": "OpenAI publishes new results on open problems in mathematics from an internal frontier model and shares Lean proof formalizations and research details on GitHub.",
-   "source": "OpenAI Research",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Amazon Alexa Plus keeps creepily singing ‘lalala’ for minutes on end",
-   "url": "https://www.theverge.com/tech/1005342/amazon-alexa-plus-keeps-creepily-singing-lalala-for-minutes-on-end",
-   "date": "2026-10-06T10:53:11+00:00",
-   "excerpt": "An unsettling Alexa Plus bug has seen some Amazon Echo smart home speakers reduced to saying - and sometimes singing - nothing but \"lalala\" on repeat for minutes at a time, often in the middle of conversations with users. When quizzed about the behavior, Alexa is apparently entirely unaware of what…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Advancing computer use with Ironclad",
-   "url": "https://openai.com/index/advancing-computer-use-with-ironclad",
-   "date": "2026-10-06T10:00:00+00:00",
-   "excerpt": "Learn how OpenAI and Ironclad are training and evaluating AI agents on complex contracting workflows to advance computer use for professional work.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Falcon-Emirati: When an LLM Learns the Dialect, the Culture, and the Nuance",
-   "url": "https://huggingface.co/blog/tiiuae/falcon-emirati",
-   "date": "2026-10-06T06:44:39+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
   }
  ]
 }
