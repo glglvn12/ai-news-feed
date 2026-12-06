@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T04:00:13+00:00",
+ "updated": "2026-12-06T13:39:13+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "date": "2026-12-06T13:39:13+00:00",
+   "excerpt": "Python · 2,810 stars today — Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
   {
    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
@@ -54,7 +62,7 @@
    "title": "jundot/omlx",
    "url": "https://github.com/jundot/omlx",
    "date": "2026-12-05T14:28:39+00:00",
-   "excerpt": "Python · 81 stars today — LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "excerpt": "Python · 307 stars today — LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -62,7 +70,7 @@
    "title": "unslothai/unsloth",
    "url": "https://github.com/unslothai/unsloth",
    "date": "2026-12-05T14:28:39+00:00",
-   "excerpt": "Python · 181 stars today — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "excerpt": "Python · 476 stars today — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -70,7 +78,7 @@
    "title": "Niko1221/Strata",
    "url": "https://github.com/Niko1221/Strata",
    "date": "2026-12-05T14:28:39+00:00",
-   "excerpt": "C++ · 804 stars today — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "excerpt": "C++ · 1,171 stars today — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -262,7 +270,7 @@
    "title": "thesysdev/openui",
    "url": "https://github.com/thesysdev/openui",
    "date": "2026-12-04T14:59:53+00:00",
-   "excerpt": "TypeScript · 964 stars today — The Open Standard for Generative UI",
+   "excerpt": "TypeScript · 1,055 stars today — The Open Standard for Generative UI",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -270,7 +278,7 @@
    "title": "Infisical/infisical",
    "url": "https://github.com/Infisical/infisical",
    "date": "2026-12-04T14:59:53+00:00",
-   "excerpt": "TypeScript · 499 stars today — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "excerpt": "TypeScript · 702 stars today — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -12454,7 +12462,7 @@
    "title": "ChromeDevTools/chrome-devtools-mcp",
    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
    "date": "2026-11-13T17:50:21+00:00",
-   "excerpt": "TypeScript · 345 stars today — Chrome DevTools for coding agents",
+   "excerpt": "TypeScript · 405 stars today — Chrome DevTools for coding agents",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -36170,54 +36178,6 @@
    "excerpt": "In 6 days, 10,000+ people from across the global startup and tech ecosystem will come together at San Francisco’s Moscone West for TechCrunch Disrupt 2026. If you’re planning to be one of them, register for your ticket before prices increase at the door. Save up to $100 on your pass, plus 50% on a…",
    "source": "TechCrunch AI",
    "category": "Press"
-  },
-  {
-   "title": "Introducing Falcon ASR",
-   "url": "https://huggingface.co/blog/tiiuae/falcon-asr",
-   "date": "2026-10-07T13:21:03+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "One Model Family, Two Gold-Level Results: Fine-Tuning Nemotron for IOI and IMO",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-ioi-and-imo-2026",
-   "date": "2026-10-07T12:45:31+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "Helping teens learn, plan, and shape the future of AI",
-   "url": "https://openai.com/index/teens-learn-and-plan",
-   "date": "2026-10-07T12:00:00+00:00",
-   "excerpt": "College Planner is coming to ChatGPT for Teens to help students manage college applications, alongside new flashcards, quizzes, and a teen AI council.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "AI could upend food delivery",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1005726/doordash-ai-agentic-food-delivery-bites",
-   "date": "2026-10-07T12:00:00+00:00",
-   "excerpt": "DoorDash, the leading food delivery app, processed 970 million orders in its second quarter this year and generated $4.5 billion in revenue. A 10-person startup called Bites is a blip in comparison: It has just around 300 restaurants signed up in the Bay Area, where it's operating as a pre-seed sta…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "ChatGPT for Teens is an ‘unacceptable risk,’ says Common Sense Media",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1006355/openai-chatgpt-for-teens-common-sense-media",
-   "date": "2026-10-07T09:00:00+00:00",
-   "excerpt": "Common Sense Media, a nonprofit that offers reviews of apps, services, and entertainment with a focus on youth safety, today said that OpenAI's ChatGPT for Teens is an \"unacceptable risk.\" ChatGPT for Teens, introduced in August, has guardrails for teens and is designed to help students learn, but…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Radisson Hotel Group brings hotel discovery into ChatGPT",
-   "url": "https://openai.com/index/radisson",
-   "date": "2026-10-07T07:00:00+00:00",
-   "excerpt": "Radisson partnered with Accenture to build a ChatGPT plugin using OpenAI technology, helping travelers find, compare, and book hotels while planning their trips.",
-   "source": "OpenAI",
-   "category": "Major Lab"
   }
  ]
 }
