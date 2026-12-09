@@ -1,7 +1,583 @@
 {
- "updated": "2026-12-09T02:43:05+00:00",
+ "updated": "2026-12-09T16:58:14+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "hindsightai/hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "date": "2026-12-09T16:58:14+00:00",
+   "excerpt": "Python · 1,563 stars today — Hindsight: Agent Memory That Learns",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "date": "2026-12-09T16:58:14+00:00",
+   "excerpt": "JavaScript · 175 stars today — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "PurpleDoubleD/locally-uncensored",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "date": "2026-12-09T16:58:14+00:00",
+   "excerpt": "TypeScript · 463 stars today — The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "date": "2026-12-09T16:58:14+00:00",
+   "excerpt": "Python · 387 stars today — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gem…",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "ethanplusai/sellbird",
+   "url": "https://github.com/ethanplusai/sellbird",
+   "date": "2026-12-09T16:58:14+00:00",
+   "excerpt": "Python · 241 stars today — Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "XiaomingX/ai-money-maker-handbook",
+   "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+   "date": "2026-12-09T16:58:14+00:00",
+   "excerpt": "CSS · 217 stars today — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+   "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+   "date": "2026-12-09T16:30:00+00:00",
+   "excerpt": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "date": "2026-12-09T16:00:00+00:00",
+   "excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "source": "OpenAI",
+   "category": "Major Lab"
+  },
+  {
+   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "date": "2026-12-09T15:25:26+00:00",
+   "excerpt": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "date": "2026-12-09T14:54:05+00:00",
+   "excerpt": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher w…",
+   "source": "MIT Tech Review AI",
+   "category": "Press"
+  },
+  {
+   "title": "Google is rolling out its Gemini AI agent for work",
+   "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+   "date": "2026-12-09T14:30:00+00:00",
+   "excerpt": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Ge…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "date": "2026-12-09T14:30:00+00:00",
+   "excerpt": "Google has launched its own breed of cute little AI helpers.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Fraud prevention as a catalyst for growth",
+   "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+   "date": "2026-12-09T14:22:13+00:00",
+   "excerpt": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documen…",
+   "source": "MIT Tech Review AI",
+   "category": "Press"
+  },
+  {
+   "title": "Inside the State of Small Business: 4 Top Insights and Trends",
+   "url": "https://www.salesforce.com/blog/small-business/inside-the-state-of-small-business-top-insights/",
+   "date": "2026-12-09T14:00:00+00:00",
+   "excerpt": "Catch the latest business trends from 3,100 leaders highlights in AI, growth, challenges, and strategic plans for the future.",
+   "source": "Salesforce AI Research",
+   "category": "Big Tech"
+  },
+  {
+   "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "date": "2026-12-09T14:00:00+00:00",
+   "excerpt": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+   "date": "2026-12-09T12:00:00+00:00",
+   "excerpt": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+   "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+   "date": "2026-12-09T12:00:00+00:00",
+   "excerpt": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him st…",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+   "url": "https://arxiv.org/abs/2612.11765",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The stud…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+   "url": "https://arxiv.org/abs/2612.11766",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operational r…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+   "url": "https://arxiv.org/abs/2612.11771",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary pro…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+   "url": "https://arxiv.org/abs/2612.11826",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.11826v1 Announce Type: cross Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves determinist…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+   "url": "https://arxiv.org/abs/2612.11856",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.11856v1 Announce Type: new Abstract: Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an immutable statistical and structural boundary, multi-generation self-modification degrades through seq…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+   "url": "https://arxiv.org/abs/2612.11870",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.11870v1 Announce Type: new Abstract: Generalist language models are increasingly proposed as controllers for embodied agents, but their ability to pilot unmanned aerial vehicles (UAVs) on long-horizon, partially observed missions remains unclear. We introduce AeroLab, a frozen, latency-a…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "Debugging Tools for Reward Misalignment",
+   "url": "https://arxiv.org/abs/2612.11961",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.11961v1 Announce Type: new Abstract: Training a reinforcement learning (RL) agent with a misspecified reward function can induce undesirable behavior, and writing a reward function that fully captures a designer's true objectives is difficult. In a survey of 38 RL practitioners, we find…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
+   "url": "https://arxiv.org/abs/2612.11965",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.11965v1 Announce Type: cross Abstract: Mortgage processing agents must gather evidence from many documents, resolve conflicts, apply program rules, and justify a credit decision. Existing evaluations test isolated extraction or question answering, not this workflow. Mortgage-Bench is a s…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "Acting on an Observational Log: Offline Reinforcement Learning Agents Cannot Identify What Their Actions Cause from the Log Alone",
+   "url": "https://arxiv.org/abs/2612.12016",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12016v1 Announce Type: new Abstract: When an agent acts, we normally take it to be doing something to the world rather than observing it. Reinforcement learning inherits this way of speaking and routinely reads the transition kernel \\(P(s'\\mid s,a)\\) as a description of what the action p…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs",
+   "url": "https://arxiv.org/abs/2612.12067",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12067v1 Announce Type: cross Abstract: Many enterprise workflows apply the same procedure at scale, and at each juncture within a procedure, decisions are made about which path to follow. Large language model (LLM) agents generate text at every step, which can be costly, and recent metho…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+   "url": "https://arxiv.org/abs/2612.12108",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12108v1 Announce Type: new Abstract: Modern agent frameworks let the model maintain its own memory: on each write, an extractor LLM reconciles the new message against retrieved memories. We show that this write path is an access-control boundary that read-side isolation does not cover. W…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents",
+   "url": "https://arxiv.org/abs/2612.12163",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12163v1 Announce Type: cross Abstract: Computer-use agents (CUAs) often execute one GUI operation per model call, repeatedly processing a new screenshot and a growing interaction history. However, a single observation can suffice to plan several consecutive operations. For example, an ag…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
+   "url": "https://arxiv.org/abs/2612.12320",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12320v1 Announce Type: new Abstract: Agents entrusted with managing business operations are expected to act in the best interests of their companies. Even simple uses of agent capabilities, such as making a purchase, issuing a refund, or making changes to a contract, may have monetary co…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "A Seed Agent That Improves Its Own State: Guidance and Invention Across Seven Areas, with a Ten-Seed Replication and Preregistered Ablations",
+   "url": "https://arxiv.org/abs/2612.12330",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12330v1 Announce Type: new Abstract: This paper studies a narrow form of self-improvement: can one persistent agent improve the state on which a fixed learning procedure operates (its experience, the models that guide its search, and its primitives) and carry that state across settings w…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "When \"Agreed\" Is Not Agreement: Semantic Option Value in LLM-Agent Negotiation",
+   "url": "https://arxiv.org/abs/2612.12333",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12333v1 Announce Type: new Abstract: An accepted clause can leave several executions available. If one party chooses the execution after learning a future state, that flexibility can have economic value. We study whether language-model agents select such clauses in a controlled negotiati…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "One Agent, Many Teams: Learning Pok\\'emon VGC Doubles from Human Replays",
+   "url": "https://arxiv.org/abs/2612.12357",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12357v1 Announce Type: new Abstract: Competitive Pok\\'emon VGC (doubles) is a two-player, partially observable, simultaneous-move stochastic game in which each player also coordinates two units: each side brings four of six Pok\\'emon, fields two, and picks a joint action for both every t…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "MaxSail: Navigating the Sea of Web Information with Agentic Search",
+   "url": "https://arxiv.org/abs/2612.12367",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12367v1 Announce Type: new Abstract: We present MaxSail, an agentic search system for sustained, evidence-grounded open-web research. MaxSail combines capability-oriented mid-training with post-training on challenging, verifiable tasks built through answer-first knowledge-graph construct…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution",
+   "url": "https://arxiv.org/abs/2612.12383",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12383v1 Announce Type: new Abstract: Self-evolving large language model (LLM) agents can improve across tasks by reusing lessons from past executions. Successful trajectories reveal reusable behaviors, while failures expose weaknesses in skills and action choices. However, existing appro…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "Measuring What Matters: Introducing LLM-as-a-Judge Metrics for Ambient Medical AI Scribe",
+   "url": "https://arxiv.org/abs/2612.12392",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12392v1 Announce Type: new Abstract: Consumer agentic health advocacy applications rely on medical ambient AI scribes to faithfully capture the most clinically relevant information from audio recordings. Standard Automatic Speech Recognition metrics like Word Error Rate (WER) treat all e…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "Recoverable Context Compression for Long-Horizon LLM Agents",
+   "url": "https://arxiv.org/abs/2612.12493",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12493v1 Announce Type: cross Abstract: Long-horizon LLM agents accumulate message histories that repeatedly exceed context windows. Compression-based methods manage this growth by shrinking the working context. These methods are fast and low-overhead, but the original messages are perman…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution",
+   "url": "https://arxiv.org/abs/2612.12514",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12514v1 Announce Type: new Abstract: In multi-agent systems using large language models (LLMs), errors can propagate between agents, making the responsible agent and decisive error step harder to identify. Existing approaches include direct LLM analysis and agentic investigation. Direct…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents",
+   "url": "https://arxiv.org/abs/2612.12523",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12523v1 Announce Type: new Abstract: Attaching large Model Context Protocol (MCP) or SDK tool catalogs (60-443+ schemas) directly to LLM agents inflates prompt length by up to 124k tokens per request, collapses tool selection accuracy on compact local models, and can break provider prefi…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+   "url": "https://arxiv.org/abs/2612.12533",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12533v1 Announce Type: new Abstract: Adapting tool-using agents to new API ecosystems presents two challenges. First, the scarcity of demonstrations involving unfamiliar APIs limits the initial policy's ability to generate successful trajectories. Under binary outcome rewards, GRPO assig…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "SELAS: Self-Evolving Legal Agent System",
+   "url": "https://arxiv.org/abs/2612.12551",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12551v1 Announce Type: cross Abstract: Legal agents with lawyer-authored skills, typically is static, requiring substantial manual effort to design and update, limiting their ability to adapt to new queries. To address this limitation, we propose SELAS (Self-Evolving Legal Agent System)…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents",
+   "url": "https://arxiv.org/abs/2612.12580",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12580v1 Announce Type: new Abstract: Self-evolving agents learn continually by updating persistent memory without changing model weights, yet flawed edits remain trusted across turns and compound into memory self-pollution. Existing systems rely on coarse CRUD overwrites over fixed or he…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "Explicit Interaction Does Not Automatically Provide Predictive Value in LLM-Agent Social Simulation",
+   "url": "https://arxiv.org/abs/2612.12613",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12613v1 Announce Type: new Abstract: LLM-agent social simulations reenact interaction because the underlying human process is social, but reproducing a social process does not show that the interaction itself is predictively necessary: explicit rollout may add useful signal, merely consu…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "MADE: Pre-Generation Auditing of Directional Exposure in Agent Memory",
+   "url": "https://arxiv.org/abs/2612.12621",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12621v1 Announce Type: new Abstract: Memory-augmented large language model agents place retrieved histories directly into the generation context. Existing retrieval and memory-security methods assess relevance or record eligibility, but leave the target-relative directional exposure of t…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring",
+   "url": "https://arxiv.org/abs/2612.12681",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12681v1 Announce Type: new Abstract: Latent communication lets language-model agents exchange continuous representations directly, but removes the textual handoffs inspected by conventional text-based monitors. We introduce LatentShield, which combines a two-scale communication architect…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "What Makes an Agent Skill Effective?",
+   "url": "https://arxiv.org/abs/2612.12725",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12725v1 Announce Type: new Abstract: Agent skills, short natural-language documents that a coding agent reads before it begins work, are now distributed publicly in large numbers, yet they are written by intuition, and there is little evidence on which of their parts improve performance.…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "ASGM: Agent System G\\\"odel Machine",
+   "url": "https://arxiv.org/abs/2612.12732",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12732v1 Announce Type: new Abstract: Recursive self-improvement (RSI) enables agents to improve their own capabilities, yet how agents organize and collaborate in existing multi-agent systems (MAS) remains largely determined by external manual or query-specific designs. We introduce the…",
+   "source": "arXiv cs.AI",
+   "category": "Paper"
+  },
+  {
+   "title": "Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation",
+   "url": "https://arxiv.org/abs/2612.11743",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.11743v1 Announce Type: new Abstract: An agent's natural-language interface does not establish that natural language is the working medium of computation within its neural-network layers. Building on our lesion-theoretic and multilingual concept papers, we consider what adult aphasia pati…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
+   "url": "https://arxiv.org/abs/2612.11744",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.11744v1 Announce Type: new Abstract: Agents built on large language models (LLMs) handle almost every intermediate step by generating text, even when the step only requires a choice among a few options, such as which tool to call, whether the evidence suffices, or whether a drafted actio…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
+   "url": "https://arxiv.org/abs/2612.11747",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.11747v1 Announce Type: new Abstract: Selectively replacing individual language-model invocations with smaller models can reduce inference cost in LLM agents. Yet an agent call is not an independent request: its output can alter subsequent actions, state transitions, observations, and com…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?",
+   "url": "https://arxiv.org/abs/2612.11774",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.11774v1 Announce Type: new Abstract: When digitizing historical sources with Large Language Models, researchers usually let the model process a page in one request. But does performance improve if the model checks its output against the page? I introduce Mabillon, an open-source agent th…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "Coding2Anything",
+   "url": "https://arxiv.org/abs/2612.11844",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.11844v1 Announce Type: new Abstract: Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations doma…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+   "url": "https://arxiv.org/abs/2612.11982",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.11982v1 Announce Type: new Abstract: LLM agents increasingly face long-horizon tasks requiring sustained reasoning over extended interaction histories. What agents need to remember depends on what they will be asked, yet memory must be constructed well in advance. To accommodate diverse…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations",
+   "url": "https://arxiv.org/abs/2612.12131",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12131v1 Announce Type: new Abstract: Voice-agent benchmarks now repeat trials and check tool calls, but few combine repeated live calls, exact checks of the values an agent writes, and perturbations placed consistently across systems. On a production phone line a model that completes a c…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents",
+   "url": "https://arxiv.org/abs/2612.12439",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12439v1 Announce Type: new Abstract: Constrained by memory, Internet of Things (IoT) edge hubs and smart home gateways typically host a single 2B-4B small language model (SLM) process for both interactive queries and background memory maintenance. This setting faces three bottlenecks: co…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "Ermis Voice: Listening and Turn-Boundary Control for CPU-Based Telephone Voice Agents",
+   "url": "https://arxiv.org/abs/2612.12906",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12906v1 Announce Type: new Abstract: Running telephone voice agents on commodity CPUs requires resolving most turns locally without a cloud LLM. Because Ermis Voice handles 99.3% of caller turns in its local voice and decision layers -- cutting voice-layer compute cost to US$ 0.0002-0.00…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries",
+   "url": "https://arxiv.org/abs/2612.13341",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.13341v1 Announce Type: new Abstract: Skill libraries let web question-answering agents reuse routing, retrieval, and answer behavior, but an accepted edit becomes shared state, risking historical regression and cross-skill interference. We therefore formulate persistent skill evolution a…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "What Do Extra LLM Calls Buy? A Break-Even Analysis of Voting, Discussion, and Cascades in Financial Numerical QA",
+   "url": "https://arxiv.org/abs/2612.13402",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.13402v1 Announce Type: new Abstract: Voting, multi-agent discussion, and cheap-first cascades trade API cost for accuracy in large language model (LLM) applications. Prior comparisons count calls or tokens, or price errors only for model and cascade choice, yet a deployment pays both for…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents",
+   "url": "https://arxiv.org/abs/2612.13437",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.13437v1 Announce Type: new Abstract: Language agents often fail when intermediate errors derail execution. We introduce AgentBlackBox, which converts failed executions into replay-verified counterfactual supervision. It diagnoses failures, proposes executable repairs, and evaluates them…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+   "url": "https://arxiv.org/abs/2612.13684",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.13684v1 Announce Type: new Abstract: We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous back…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "EvoSCM: Scientific Belief Revision Through Causal Model Evolution and Experimentation",
+   "url": "https://arxiv.org/abs/2609.01526",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2609.01526v3 Announce Type: cross Abstract: Scientific discovery depends on the ability to form hypotheses, test them through experiments, and revise them when evidence disagrees. Existing LLM agents support this process by improving their reasoning or actions, but their scientific beliefs ar…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from Natural Language",
+   "url": "https://arxiv.org/abs/2612.11756",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.11756v1 Announce Type: cross Abstract: Coding agents can now build database-backed applications from written specifications. Existing benchmarks, however, grade either user-visible workflows or schema resemblance to a reference, leaving business logic and data integrity untested. We pres…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "When the Loop Closes: Diagnosing and Repairing RLVR for Small Tool-Use Agents",
+   "url": "https://arxiv.org/abs/2612.11854",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.11854v1 Announce Type: cross Abstract: Single-turn reinforcement learning with verifiable rewards (RLVR) is the default recipe for post-training small tool-use agents after supervised fine-tuning (SFT) on distilled trajectories. We report a controlled null result: across seven RLVR objec…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation",
+   "url": "https://arxiv.org/abs/2612.11930",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.11930v1 Announce Type: cross Abstract: From lawyers to real estate brokers, delegation from principals to agents is ubiquitous in human society. Fiduciary principles have long governed entrusted discretion in human relationships, protecting those vulnerable to their agents' abuse. Earlie…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "Coding Agents (Don't) Adhere to Process Requirements",
+   "url": "https://arxiv.org/abs/2612.12229",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12229v1 Announce Type: cross Abstract: Software development builds on shared processes that turn past experience into guidance for everyday work. For example, reproducing a bug before editing and checking it again after a repair helps developers establish what failed and whether their ch…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+   "url": "https://arxiv.org/abs/2612.12436",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12436v1 Announce Type: cross Abstract: Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing defenses either leave a high attack success rate (ASR) or block most attacks at…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "VideoFS: Agentic Long-Form Video Understanding via File-System Workspaces",
+   "url": "https://arxiv.org/abs/2612.12509",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12509v1 Announce Type: cross Abstract: Long-form video understanding remains challenging for multimodal large language models. Videos often exceed practical context windows, while question-relevant evidence is sparse, temporally dispersed, and may depend on fine-grained visual details. W…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "HarnessNet: From Engineered Harnesses to Unified Neural Feedback Control",
+   "url": "https://arxiv.org/abs/2612.12582",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12582v1 Announce Type: cross Abstract: An LLM agent is shaped not only by its language model, but also by the harness that runs it: the control logic that decides what context the model sees, which proposed commands are executed, when to call the model again, and when to stop. These deci…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+   "url": "https://arxiv.org/abs/2612.12957",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12957v1 Announce Type: cross Abstract: Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and attempt to demonstrate its superior…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data",
+   "url": "https://arxiv.org/abs/2612.12986",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12986v1 Announce Type: cross Abstract: Large language model agents are moving from conversation into operational monitoring, where their judgments trigger real actions. In maritime monitoring, operators make that judgment, screening the Automatic Identification System (AIS), the position…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching",
+   "url": "https://arxiv.org/abs/2612.12987",
+   "date": "2026-12-09T05:00:00+00:00",
+   "excerpt": "arXiv:2612.12987v1 Announce Type: cross Abstract: Autoregressive LLM agents decode one action at a time, yet their next-token objective never asks the representation to encode whether future actions remain feasible. The result is action myopia: agents walk into irreversible dead ends on tasks that…",
+   "source": "arXiv cs.CL",
+   "category": "Paper"
+  },
+  {
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "url": "https://huggingface.co/blog/recall-eval",
+   "date": "2026-12-09T00:00:00+00:00",
+   "excerpt": "",
+   "source": "Hugging Face",
+   "category": "Lab"
+  },
   {
    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
@@ -11,7 +587,7 @@
    "category": "Press"
   },
   {
-   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
    "date": "2026-12-08T23:06:51+00:00",
    "excerpt": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
@@ -1060,6 +1636,150 @@
    "category": "Press"
   },
   {
+   "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
+   "url": "https://huggingface.co/papers/2612.13358",
+   "date": "2026-12-07T19:00:00+00:00",
+   "excerpt": "Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention to flexibly handle text-to-video, image-to-video, and video-to-video generation within a single model. In video editing, however, such full bidirectional attention poses two challen…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation",
+   "url": "https://huggingface.co/papers/2612.13564",
+   "date": "2026-12-07T19:00:00+00:00",
+   "excerpt": "Earth observation archives hold decades of imagery, yet finding where and when a described change occurred remains an open problem. We formulate open-vocabulary change localization: given a change query in natural language, find where it happened in an archive of image sequences, when, and both. We…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions",
+   "url": "https://huggingface.co/papers/2612.13496",
+   "date": "2026-12-07T19:00:00+00:00",
+   "excerpt": "Feed-forward 3D Gaussian Splatting (3DGS) reconstructs a scene from a few input images in a single pass, but its novel-view renders often lack fine details that the nearby input views clearly capture. Many render enhancers rely on generative priors that are prone to hallucinations, and those that u…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
+   "url": "https://huggingface.co/papers/2612.13444",
+   "date": "2026-12-07T19:00:00+00:00",
+   "excerpt": "We present DoZero, a family of Brazilian-Portuguese text-embedding models with 1.5M, 7.5M and 37.5M parameters, trained from random initialization. Each model is a single mixture-of-experts encoder with two output views: a mean-pooled single vector for classification, clustering and similarity, and…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation",
+   "url": "https://huggingface.co/papers/2612.12298",
+   "date": "2026-12-07T19:00:00+00:00",
+   "excerpt": "Embodied agents use gestures while speaking and listening, and thus require online motion generation conditioned only on the observed speech. However, existing methods often leak future information through their speech encoding and motion decoding. A bidirectional encoder, such as HuBERT, run over…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "JanusWorld: Your World Generator is Also a World Memorizer",
+   "url": "https://huggingface.co/papers/2612.13205",
+   "date": "2026-12-07T19:00:00+00:00",
+   "excerpt": "Video world models must preserve scene content throughout camera exploration and revisits. Existing methods retain selected historical frames or compress history with a separate encoder. Frame selection relies on predefined rules that may omit information needed for subsequent generation, while sep…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
+   "url": "https://huggingface.co/papers/2612.12225",
+   "date": "2026-12-07T19:00:00+00:00",
+   "excerpt": "Despite recent progress in on-device image generation, supporting diverse generation and editing tasks while maintaining high visual quality remains challenging. We introduce DreamLite2, a compact Diffusion Transformer (DiT) that unifies text-to-image generation with instruction-guided single- and…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis",
+   "url": "https://huggingface.co/papers/2612.13303",
+   "date": "2026-12-07T19:00:00+00:00",
+   "excerpt": "Levent Alpoge's Lean proof of the Riemann Hypothesis, written with Claude, is a breakthrough that a computer has checked, yet no person can read it: about 71k lines of code and 30k declarations. We want mathematicians to grasp how it proves the Riemann Hypothesis, its key ideas and how they fit tog…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "What Memory Do World Models Need?",
+   "url": "https://huggingface.co/papers/2612.13504",
+   "date": "2026-12-07T19:00:00+00:00",
+   "excerpt": "Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into compact states but…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Improving Hybrid Attention for Efficient Autoregressive Video Generation",
+   "url": "https://huggingface.co/papers/2612.13428",
+   "date": "2026-12-07T19:00:00+00:00",
+   "excerpt": "Hybrid attention bounds the growing key-value cache in autoregressive video generation, yet adapting pretrained models without training from scratch hinges on two challenges: (i) aligning compact memory updates with chunk-wise generation, and (ii) selecting which layers to replace without compoundi…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+   "url": "https://huggingface.co/papers/2612.13005",
+   "date": "2026-12-07T19:00:00+00:00",
+   "excerpt": "Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserved regions from a single image, but they generate objects in a normalized space w…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+   "url": "https://huggingface.co/papers/2612.13675",
+   "date": "2026-12-07T19:00:00+00:00",
+   "excerpt": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+   "url": "https://huggingface.co/papers/2612.13637",
+   "date": "2026-12-07T19:00:00+00:00",
+   "excerpt": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural integrity, and operation…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+   "url": "https://huggingface.co/papers/2612.12434",
+   "date": "2026-12-07T19:00:00+00:00",
+   "excerpt": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply share…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+   "url": "https://huggingface.co/papers/2612.13700",
+   "date": "2026-12-07T19:00:00+00:00",
+   "excerpt": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+   "url": "https://huggingface.co/papers/2612.13684",
+   "date": "2026-12-07T19:00:00+00:00",
+   "excerpt": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+   "url": "https://huggingface.co/papers/2612.12838",
+   "date": "2026-12-07T19:00:00+00:00",
+   "excerpt": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+   "url": "https://huggingface.co/papers/2612.12517",
+   "date": "2026-12-07T19:00:00+00:00",
+   "excerpt": "A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP) in the earpiece works out the facts, figures and conclusions…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
    "date": "2026-12-07T18:28:21+00:00",
@@ -1087,7 +1807,7 @@
    "title": "magnitudedev/magnitude",
    "url": "https://github.com/magnitudedev/magnitude",
    "date": "2026-12-07T15:38:44+00:00",
-   "excerpt": "Rust · 1,409 stars today — Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "excerpt": "Rust · 1,585 stars today — Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1556,6 +2276,22 @@
    "category": "Paper"
   },
   {
+   "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
+   "url": "https://huggingface.co/papers/2612.11879",
+   "date": "2026-12-06T19:00:00+00:00",
+   "excerpt": "Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised fine-tuning (SFT) run for every checkpoint, followed by downstream evaluation. We call this procedure SFT-then-Eval, and it can be costly when many checkpoints are considered. We…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+   "url": "https://huggingface.co/papers/2612.11416",
+   "date": "2026-12-06T19:00:00+00:00",
+   "excerpt": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We introduce VLX-Decide, a System 1 decision model that maps an instruction and multimo…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
    "date": "2026-12-06T16:32:36+00:00",
@@ -1639,7 +2375,7 @@
    "title": "unslothai/unsloth",
    "url": "https://github.com/unslothai/unsloth",
    "date": "2026-12-05T14:28:39+00:00",
-   "excerpt": "Python · 465 stars today — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "excerpt": "Python · 344 stars today — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1687,7 +2423,7 @@
    "title": "BitterSecurity/Decepticon",
    "url": "https://github.com/BitterSecurity/Decepticon",
    "date": "2026-12-05T04:26:37+00:00",
-   "excerpt": "Python · 714 stars today — Autonomous Hacking Agent for Red Team",
+   "excerpt": "Python · 602 stars today — Autonomous Hacking Agent for Red Team",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1806,7 +2542,7 @@
   {
    "title": "Commitment tuning: Training reasoning models without annotated rationales",
    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-   "date": "2026-12-04T16:05:12+00:00",
+   "date": "2026-12-04T16:05:00+00:00",
    "excerpt": "General Science",
    "source": "Google Research",
    "category": "Major Lab"
@@ -14271,7 +15007,7 @@
    "title": "ChromeDevTools/chrome-devtools-mcp",
    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
    "date": "2026-11-13T17:50:21+00:00",
-   "excerpt": "TypeScript · 398 stars today — Chrome DevTools for coding agents",
+   "excerpt": "TypeScript · 577 stars today — Chrome DevTools for coding agents",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -32439,7 +33175,7 @@
    "title": "ruvnet/ruflo",
    "url": "https://github.com/ruvnet/ruflo",
    "date": "2026-10-15T13:30:50+00:00",
-   "excerpt": "TypeScript · 129 stars today — 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Herme…",
+   "excerpt": "TypeScript · 470 stars today — 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Herme…",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -35706,310 +36442,6 @@
    "excerpt": "Artists are taking to social media to complain that DistroKid has unceremoniously removed their work without notice. Now DistroKid has confirmed to The Verge that the takedowns are a direct response to claims made by UMG. The label filed a lawsuit in September claiming that DistroKid has created an…",
    "source": "The Verge AI",
    "category": "Press"
-  },
-  {
-   "title": "tensorflow/tensorflow",
-   "url": "https://github.com/tensorflow/tensorflow",
-   "date": "2026-10-10T15:26:55+00:00",
-   "excerpt": "C++ · 26 stars today — An Open Source Machine Learning Framework for Everyone",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "hugohe3/ppt-master",
-   "url": "https://github.com/hugohe3/ppt-master",
-   "date": "2026-10-10T15:26:55+00:00",
-   "excerpt": "Python · 461 stars today — AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "pytorch/pytorch",
-   "url": "https://github.com/pytorch/pytorch",
-   "date": "2026-10-10T15:26:55+00:00",
-   "excerpt": "Python · 315 stars today — Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "huggingface/transformers",
-   "url": "https://github.com/huggingface/transformers",
-   "date": "2026-10-10T15:26:55+00:00",
-   "excerpt": "Python · 96 stars today — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "multica-ai/andrej-karpathy-skills",
-   "url": "https://github.com/multica-ai/andrej-karpathy-skills",
-   "date": "2026-10-10T15:26:55+00:00",
-   "excerpt": "638 stars today — A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "3 days to TechCrunch Disrupt 2026: Meet the startups before they hit mainstream",
-   "url": "https://techcrunch.com/2026/10/10/3-days-to-disrupt-2026-meet-the-startups-before-they-hit-mainstream/",
-   "date": "2026-10-10T15:00:00+00:00",
-   "excerpt": "TechCrunch Disrupt 2026 takes place October 13-15 in San Francisco. Over 300 startups will show what they’ve built to 10,000 tech leaders. Plus, 250+ speakers are ready to share insights across 200+ sessions. Register before doors open to save up to $100 and get a second pass at 50% off.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Anthropic is cutting off its internal evaluations from the internet",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1009286/anthropic-is-cutting-off-its-internal-evaluations-from-the-internet",
-   "date": "2026-10-10T14:41:16+00:00",
-   "excerpt": "After a recent spate of high-profile incidents in which AI agents escaped containment, Anthropic is cutting off internet access for all internal evaluations. In a report Friday, the company detailed \"unintended model actions,\" including submitting a false tip regarding an unsolved murder, that led…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Here are the top AI agents that can live in your text messages",
-   "url": "https://techcrunch.com/2026/10/10/all-the-ai-agents-that-can-live-in-your-text-messages/",
-   "date": "2026-10-10T14:00:00+00:00",
-   "excerpt": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "AI agent makers are promising privacy — will they deliver?",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1009051/privacy-ai-agent-promises-openai-meta-muse-dots",
-   "date": "2026-10-10T13:00:00+00:00",
-   "excerpt": "At this year's OpenAI DevDay, CEO Sam Altman unveiled the company's new AI agent Dots - and told the crowd that the company wants to \"set a new standard for privacy in frontier AI.\" OpenAI would spend the day taking veiled shots at Meta's Muse, its primary competitor, for failing to keep users' dat…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Synthesis Through Simulation: Generating Coherent Enterprise Data via Scalable Agent-System Interaction",
-   "url": "https://arxiv.org/abs/2610.10549",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.10549v1 Announce Type: new Abstract: Tool-calling agents have become central to enterprise AI, yet training and evaluating them at scale remains severely constrained due to business and legal restrictions on enterprise systems, data, and database schemas. Tabular data synthesis offers a…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "Agent-Controlled Forgetting for Tool-Using Agents: Reversible Context Curation in Practice",
-   "url": "https://arxiv.org/abs/2610.10590",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.10590v1 Announce Type: new Abstract: Tool-using agents repeatedly carry observations whose useful content can be much smaller than their original payload. We study agent-controlled forgetting: the acting model selects previously observed tool results, replaces each with a short note at i…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "Verification and Self-Improvement in Agentic AI: Foundations and Limits",
-   "url": "https://arxiv.org/abs/2610.10611",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.10611v1 Announce Type: new Abstract: Agentic AI systems can improve by searching longer, receiving additional support, or modifying how they propose and verify outputs. A performance score does not distinguish these mechanisms. We compare these changes through bounded verification with h…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "The Harness as the Only Mutable Surface: Compliance-Bounded Self-Evolution of LLM Agents in Credit Pipelines, with a Measured Admission Gate",
-   "url": "https://arxiv.org/abs/2610.10629",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.10629v1 Announce Type: new Abstract: Self-improving LLM agents can adapt a credit pipeline to a changed rule, but an agent that rewrites itself destroys the artefact a supervisor reviews: a named change, a recorded test, an approval. We argue that self-evolution is reviewable only if it…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "Speaking the Navigator's Language: Trajectory-Grounded Instruction Translation for Frozen Aerial VLN Agents",
-   "url": "https://arxiv.org/abs/2610.10635",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.10635v1 Announce Type: new Abstract: Aerial vision-and-language navigation (VLN) agents are typically trained on detail-rich, trajectory-aligned commands, whereas users issue short, intent-driven instructions; on a frozen OpenFly navigator, this \\emph{instruction gap} drops success rate…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "Plan-and-Patch: Diffusion Language Models for Agentic Planning",
-   "url": "https://arxiv.org/abs/2610.10786",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.10786v1 Announce Type: new Abstract: Planning is increasingly important for long-horizon agents, where successful execution requires coordinating subgoals, tool use, and intermediate outcomes over many steps. Yet assumptions made during planning may be invalidated by the environment, too…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "On the Clock: Towards Punctual and Productive Time-Budgeted AI Agents",
-   "url": "https://arxiv.org/abs/2610.10833",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.10833v1 Announce Type: new Abstract: We study whether small LLM agents can operate effectively under explicit wall-clock time budgets by both respecting the allocated runtime and using available time productively. We evaluate Qwen3.6-27B on five competitions from MLE-Bench Lite and Qwen3…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "Curating Always-Loaded Context for LLM Agents: A Capacitated Assortment Model with Censored Feedback",
-   "url": "https://arxiv.org/abs/2610.11007",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11007v1 Announce Type: new Abstract: At the start of every session, LLM agents load a fixed context file, such as $\\texttt{AGENTS.md}$. Each loaded token in the file is charged again in every later round of the session, and these files can degrade performance as they grow in size. Howeve…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "AgentHorizon: Evaluating Agentic Judges for Long-Horizon Computer-Use Tasks",
-   "url": "https://arxiv.org/abs/2610.11050",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11050v1 Announce Type: new Abstract: Computer-use agents are capable of completing complex tasks, increasing the use of automatic judges to determine success, either for training or for evaluation without human involvement. Despite their flexibility, their reliability on long tasks spann…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "When Interfaces Speak: Data-Aware Generative UI Harness for Active Interaction",
-   "url": "https://arxiv.org/abs/2610.11123",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11123v1 Announce Type: new Abstract: Most human-agent interaction today remains text-based. Natural language can impose cognitive overload, ambiguity, information chaos, and slow input for complex tasks; ephemeral generative UIs can present structured information and guide users toward t…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "What to Admit and How to Present: Governing Persistent Memory in LLM Agents",
-   "url": "https://arxiv.org/abs/2610.11188",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11188v1 Announce Type: new Abstract: Persistent memory can improve personalization in LLM agents but can also induce sycophancy and cross-domain leakage. We distinguish two governance decisions: admission, which determines what recalled information enters the working context, and present…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "LLM-IDEA: Identifiability-Driven Experimental Agent for Autonomous Discovery of Mechanistic World Models",
-   "url": "https://arxiv.org/abs/2610.11253",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11253v1 Announce Type: new Abstract: Large language model agents are being increasingly deployed as autonomous scientists, designing experiments and inferring mechanistic world models with minimal human oversight. Yet identifiability is often overlooked: when a plateau is reached, the ag…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "TaReD: Tool-Aware Recursive Decomposition for Long-Horizon Tasks",
-   "url": "https://arxiv.org/abs/2610.11268",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11268v1 Announce Type: new Abstract: Agents combine reasoning with tools to interact with external systems and complete real-world tasks. Early agents typically interleave reasoning and actions along a single execution chain. On complex tasks, this chain becomes unreliable because growin…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "DuplexAgent-RSI: Recursive Harness Improvement for Full-Duplex Voice Agent Collaboration",
-   "url": "https://arxiv.org/abs/2610.11299",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11299v1 Announce Type: new Abstract: Voice agents are converging on a collaboration pattern: a full-duplex interaction model stays on the live channel as the entry to the conversation, while search, reasoning, and coding are handled through asynchronous delegation. A duplex model support…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "Mine Odyssey: Benchmarking Spatial Agentic Intelligence in the Wild",
-   "url": "https://arxiv.org/abs/2610.11328",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11328v1 Announce Type: new Abstract: Advances in foundation models are driving efforts to introduce agents to assist people in the physical world. Such agents require agentic spatial intelligence: exploring unfamiliar environments, updating spatial understanding through interaction, and…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "ReCast: Attribution-Oriented Step Representation Learning for LLM-Based Agent Systems",
-   "url": "https://arxiv.org/abs/2610.11334",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11334v1 Announce Type: new Abstract: In LLM-based agent systems, failures can originate from early steps whose effects propagate through subsequent interactions, making their origins difficult to identify. To trace such failures back to their origin, failure attribution has been formulat…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "SynCo: Data Synthesis Co-Training for Self-Evolving LLMs via Multi-Agent Reinforcement Learning",
-   "url": "https://arxiv.org/abs/2610.11345",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11345v1 Announce Type: new Abstract: Self-evolving LLM agents promise to improve autonomously through continual interaction and learning, reducing their dependence on manually curated supervision. Realizing this promise requires not only updating the agent, but also evolving its training…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "RaReCache: Bridging the Gap in Cross-Model KV Cache Reuse via Rank disagreement-based Selective Recomputation",
-   "url": "https://arxiv.org/abs/2610.11358",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11358v1 Announce Type: new Abstract: Cross-model KV-cache reuse remains a key challenge in modern LLM serving. Coding agents and multi-model systems increasingly route a shared context across models: a user may switch models mid-session, or a cascade may escalate a difficult query. Becau…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "RIT-RAG: Navigating Document Corpora with Retrieval-Induced Trees",
-   "url": "https://arxiv.org/abs/2610.11370",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11370v1 Announce Type: new Abstract: Retrieval-augmented generation (RAG) grounds language models in external corpora. Agentic RAG enables iterative search, yet exposes the model to isolated chunks without document structure, making it difficult to distinguish relevant evidence from chun…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "Environmental Feedback Modeling Matters: Rethinking Feedback Treatment in Agentic Hindsight Self-Distillation",
-   "url": "https://arxiv.org/abs/2610.11384",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11384v1 Announce Type: new Abstract: Reinforcement learning is commonly used to train language agents in interactive environments, but cannot be directly applied when rewards are unavailable. Recent methods use environmental feedback as privileged context for hindsight self-distillation,…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "Tracing the Thoughts of a Coding Agent Playing ARC-AGI-3: Lessons for Continual Learning",
-   "url": "https://arxiv.org/abs/2610.11450",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11450v1 Announce Type: new Abstract: We study how a coding agent learns across a sequence of abstract reasoning tasks. The agent runs on a frozen foundation model inside a fixed harness and acts by writing and running Python and shell scripts. It retains no state across turns other than…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "Who Verifies the Verifier? Co-Evolving Inspectable Graders with Self-Improving Agents",
-   "url": "https://arxiv.org/abs/2610.11464",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11464v1 Announce Type: new Abstract: We changed the agent: did it actually get better? Every self-improving agent loop answers this hundreds of times, and every answer comes from a verifier. On open-ended tasks none exists, so the loop is handed a hand-written rubric or a bare LLM judge…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "Safe, Persistent, and Evolving Agent Harness for Understanding Partially Observable Worlds",
-   "url": "https://arxiv.org/abs/2610.11552",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11552v1 Announce Type: new Abstract: Large language model agents can invoke tools fluently, but enterprise workflows demand more than selecting the right tools: actions must strictly comply with organizational policies, tool feedback often conceals hidden side effects under partial obser…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "Workerville: Towards an Organizational Behavior Account of Agent Safety",
-   "url": "https://arxiv.org/abs/2610.11561",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11561v1 Announce Type: new Abstract: LLM-based agents now interact with their environments continuously, shaped by such organizational channels as user instructions, peer messages, and long-term memory. Existing safety research has examined these influences, but largely as separate agent…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "Memory Type Varies: Empowering LLM Agents for Long-Term Memory with Diverse Strategies",
-   "url": "https://arxiv.org/abs/2610.11573",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11573v1 Announce Type: new Abstract: The memory capabilities of Large Language Models (LLMs) have garnered increasing attention recently. Despite great success achieved, existing retrieval-based memory approaches typically overlook the differences between memories and employ a unified st…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "Error-Propagation Modeling for Failure Attribution in LLM-Based Multi-Agent Systems",
-   "url": "https://arxiv.org/abs/2610.11600",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11600v1 Announce Type: new Abstract: LLM-based multi-agent systems (MASs) are increasingly used to solve complex tasks through coordinated reasoning, tool use, and interaction with external resources. However, attributing failures in such systems remains challenging because the observed…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "AgentEvolver: System-Wide Self-Evolution Through Task Execution",
-   "url": "https://arxiv.org/abs/2610.11613",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11613v1 Announce Type: new Abstract: An agent can complete a task without improving how it works. Turning task experience into reusable capability requires connecting the changed component to its evaluation and subsequent use. We present AgentEvolver, a system for developing capabilities…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "Evidence-Traceable Dynamic Interviewer Architecture for Expertise-Adaptive Qualitative Interviews Using Local LLMs",
-   "url": "https://arxiv.org/abs/2610.11651",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11651v1 Announce Type: new Abstract: Automated interviewers and conversational agents are increasingly used in research, recruitment, customer service, and education. However, many existing systems rely on fixed question sequences and provide limited context-based personalization without…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
-  },
-  {
-   "title": "Harness Evolution Hits a Ceiling: When Weight Training Should Begin",
-   "url": "https://arxiv.org/abs/2610.11655",
-   "date": "2026-10-10T04:00:00+00:00",
-   "excerpt": "arXiv:2610.11655v1 Announce Type: new Abstract: Improving a long-horizon LLM agent means evolving the harness around a frozen model or training its weights. We let a self-evolving harness make the system stronger first, then cross seed and evolved harnesses with base and trained weights to learn wh…",
-   "source": "arXiv cs.AI",
-   "category": "Paper"
   }
  ]
 }
