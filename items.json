@@ -1,7 +1,263 @@
 {
- "updated": "2026-12-10T06:55:49+00:00",
+ "updated": "2026-12-11T00:18:55+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "forcedotcom/sf-skills",
+   "url": "https://github.com/forcedotcom/sf-skills",
+   "date": "2026-12-11T00:18:55+00:00",
+   "excerpt": "Python · 6 stars today — Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "date": "2026-12-11T00:18:55+00:00",
+   "excerpt": "Python · 384 stars today — The agent that grows with you",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "koala73/worldmonitor",
+   "url": "https://github.com/koala73/worldmonitor",
+   "date": "2026-12-11T00:18:55+00:00",
+   "excerpt": "TypeScript · 239 stars today — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "MiniMax-AI/minimax-code",
+   "url": "https://github.com/MiniMax-AI/minimax-code",
+   "date": "2026-12-11T00:18:55+00:00",
+   "excerpt": "TypeScript · 201 stars today — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+   "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+   "date": "2026-12-10T21:59:56+00:00",
+   "excerpt": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "date": "2026-12-10T21:28:16+00:00",
+   "excerpt": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to region…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+   "date": "2026-12-10T21:20:03+00:00",
+   "excerpt": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Google engineer resigns over ‘reckless pace of AI development’",
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "date": "2026-12-10T21:14:59+00:00",
+   "excerpt": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Formally verifying authorization decisions with Verus",
+   "url": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
+   "date": "2026-12-10T19:36:37+00:00",
+   "excerpt": "Mathematically proving that the Amazon Web Services authorization service does what it’s supposed to not only prevents bugs but enables more aggressive optimization and greater design flexibility.",
+   "source": "Amazon Science",
+   "category": "Big Tech"
+  },
+  {
+   "title": "Shoring up the AutomationBench benchmark",
+   "url": "https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark",
+   "date": "2026-12-10T19:34:56+00:00",
+   "excerpt": "New analysis shows that about 40% of AutomationBench’s 600 public tasks have verifier or instruction defects and need modification.",
+   "source": "Amazon Science",
+   "category": "Big Tech"
+  },
+  {
+   "title": "Google’s new Gemini transcription models are built right into the app",
+   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+   "date": "2026-12-10T19:29:32+00:00",
+   "excerpt": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here'…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "The Open Data Behind Nemotron Models",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "date": "2026-12-10T19:15:09+00:00",
+   "excerpt": "",
+   "source": "Hugging Face",
+   "category": "Lab"
+  },
+  {
+   "title": "DARL: Training Forecasting Models to Cut Operational Costs, Not Just Error",
+   "url": "https://www.salesforce.com/blog/darl/",
+   "date": "2026-12-10T19:13:30+00:00",
+   "excerpt": "Every enterprise relies on forecasts to make costly operational commitments before demand arrives. Contact centers schedule support agents ahead of incoming call volume. Cloud teams reserve computing capacity before traffic spikes. Energy operators…",
+   "source": "Salesforce AI Research",
+   "category": "Big Tech"
+  },
+  {
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "date": "2026-12-10T18:49:39+00:00",
+   "excerpt": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Cryptography for normies",
+   "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+   "date": "2026-12-10T17:37:01+00:00",
+   "excerpt": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Accurate, robust transcription for real-world audio",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "date": "2026-12-10T17:06:40+00:00",
+   "excerpt": "",
+   "source": "Google DeepMind",
+   "category": "Major Lab"
+  },
+  {
+   "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+   "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+   "date": "2026-12-10T17:00:00+00:00",
+   "excerpt": "AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can...",
+   "source": "NVIDIA Developer Blog",
+   "category": "Big Tech"
+  },
+  {
+   "title": "Instinct brings its AI agent to Google Messages with RCS support",
+   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "date": "2026-12-10T16:39:55+00:00",
+   "excerpt": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+   "date": "2026-12-10T16:00:00+00:00",
+   "excerpt": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "date": "2026-12-10T15:20:13+00:00",
+   "excerpt": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "date": "2026-12-10T15:05:52+00:00",
+   "excerpt": "",
+   "source": "Hugging Face",
+   "category": "Lab"
+  },
+  {
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "date": "2026-12-10T15:00:00+00:00",
+   "excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+   "source": "OpenAI",
+   "category": "Major Lab"
+  },
+  {
+   "title": "Meet the man who designed Anthropic’s wild corporate structure",
+   "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+   "date": "2026-12-10T15:00:00+00:00",
+   "excerpt": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "date": "2026-12-10T14:58:02+00:00",
+   "excerpt": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "date": "2026-12-10T14:00:00+00:00",
+   "excerpt": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "source": "OpenAI",
+   "category": "Major Lab"
+  },
+  {
+   "title": "I wore Google’s trendy new AI glasses for a week",
+   "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+   "date": "2026-12-10T14:00:00+00:00",
+   "excerpt": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its to…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "date": "2026-12-10T13:59:25+00:00",
+   "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "source": "Google DeepMind",
+   "category": "Major Lab"
+  },
+  {
+   "title": "Benevolent AI agent swarms can bend a rogue agent’s behavior",
+   "url": "https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior?utm_medium=rss&utm_source=rss",
+   "date": "2026-12-10T13:00:00+00:00",
+   "excerpt": "IBM researchers are investigating how AI agents themselves can help govern multi-agent systems.",
+   "source": "IBM Research",
+   "category": "Big Tech"
+  },
+  {
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "date": "2026-12-10T13:00:00+00:00",
+   "excerpt": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "date": "2026-12-10T12:00:00+00:00",
+   "excerpt": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "source": "OpenAI",
+   "category": "Major Lab"
+  },
+  {
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "date": "2026-12-10T09:18:08+00:00",
+   "excerpt": "",
+   "source": "Hugging Face",
+   "category": "Lab"
+  },
+  {
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "date": "2026-12-10T08:00:00+00:00",
+   "excerpt": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+   "source": "OpenAI Research",
+   "category": "Major Lab"
+  },
   {
    "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
    "url": "https://arxiv.org/abs/2612.11416",
@@ -475,6 +731,70 @@
    "category": "Press"
   },
   {
+   "title": "Understanding the acceleration in AI capabilities",
+   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+   "date": "2026-12-10T00:00:00+00:00",
+   "excerpt": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
+   "source": "Anthropic Research",
+   "category": "Major Lab"
+  },
+  {
+   "title": "Your thoughts on AI, 2026",
+   "url": "https://institute.anthropic.com/your-thoughts-on-ai",
+   "date": "2026-12-10T00:00:00+00:00",
+   "excerpt": "In October 2026, we interviewed nearly 500,000 people about what they wanted from AI.",
+   "source": "Anthropic Research",
+   "category": "Major Lab"
+  },
+  {
+   "title": "A Unified Framework for Probability Estimation of Data-Dependent Events",
+   "url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+   "date": "2026-12-10T00:00:00+00:00",
+   "excerpt": "We study the general problem of estimating D(G(S)), the probability that an unknown distribution D assigns to an event determined by a sample S of n i.i.d. draws from D through a known mapping G. The estimation algorithm knows G and S but does not have access to any additional samples from D. This…",
+   "source": "Apple Machine Learning Research",
+   "category": "Big Tech"
+  },
+  {
+   "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+   "url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+   "date": "2026-12-10T00:00:00+00:00",
+   "excerpt": "Small language models rarely run production decisions because they trail large models without fine-tuning. Yet parameter count mainly limits knowledge and single-pass depth limits multi-step reasoning. For classification, tagging and reranking, a 0.8B model’s pretrained features already suffice and…",
+   "source": "Apple Machine Learning Research",
+   "category": "Big Tech"
+  },
+  {
+   "title": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
+   "url": "https://machinelearning.apple.com/research/astra-bench",
+   "date": "2026-12-10T00:00:00+00:00",
+   "excerpt": "Next-generation AI must manage vast personal data, diverse tools, and multi-step reasoning, yet most benchmarks remain context-free and single-turn. We present ASTRA-bench (Assistant Skills in Tool-use, Reasoning & Action-planning), a benchmark that uniquely unifies time-evolving personal context w…",
+   "source": "Apple Machine Learning Research",
+   "category": "Big Tech"
+  },
+  {
+   "title": "Phonon TTS now speaks 15 languages",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "date": "2026-12-10T00:00:00+00:00",
+   "excerpt": "",
+   "source": "Hugging Face",
+   "category": "Lab"
+  },
+  {
+   "title": "Accelerating Color’s beta development with open models",
+   "url": "https://huggingface.co/blog/color-speech",
+   "date": "2026-12-10T00:00:00+00:00",
+   "excerpt": "",
+   "source": "Hugging Face",
+   "category": "Lab"
+  },
+  {
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "date": "2026-12-10T00:00:00+00:00",
+   "excerpt": "",
+   "source": "Hugging Face",
+   "category": "Lab"
+  },
+  {
    "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
    "date": "2026-12-09T23:19:04+00:00",
@@ -614,7 +934,7 @@
    "title": "hindsightai/hindsight",
    "url": "https://github.com/hindsightai/hindsight",
    "date": "2026-12-09T16:58:14+00:00",
-   "excerpt": "Python · 1,573 stars today — Hindsight: Agent Memory That Learns",
+   "excerpt": "Python · 2,235 stars today — Hindsight: Agent Memory That Learns",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -622,7 +942,7 @@
    "title": "mksglu/context-mode",
    "url": "https://github.com/mksglu/context-mode",
    "date": "2026-12-09T16:58:14+00:00",
-   "excerpt": "JavaScript · 114 stars today — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "excerpt": "JavaScript · 438 stars today — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -630,7 +950,7 @@
    "title": "PurpleDoubleD/locally-uncensored",
    "url": "https://github.com/PurpleDoubleD/locally-uncensored",
    "date": "2026-12-09T16:58:14+00:00",
-   "excerpt": "TypeScript · 504 stars today — The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "excerpt": "TypeScript · 1,102 stars today — The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -638,7 +958,7 @@
    "title": "langbot-app/LangBot",
    "url": "https://github.com/langbot-app/LangBot",
    "date": "2026-12-09T16:58:14+00:00",
-   "excerpt": "Python · 265 stars today — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Cl…",
+   "excerpt": "Python · 832 stars today — AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollam…",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -654,7 +974,7 @@
    "title": "XiaomingX/ai-money-maker-handbook",
    "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
    "date": "2026-12-09T16:58:14+00:00",
-   "excerpt": "CSS · 232 stars today — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+   "excerpt": "CSS · 1,184 stars today — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1391,6 +1711,94 @@
    "url": "https://huggingface.co/papers/2612.13082",
    "date": "2026-12-08T19:00:00+00:00",
    "excerpt": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument i…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "AnomCraft: A Data Pipeline and Benchmark for Mask-Free Reference-Guided Anomaly Generation",
+   "url": "https://huggingface.co/papers/2612.14961",
+   "date": "2026-12-08T19:00:00+00:00",
+   "excerpt": "Industrial anomaly generation aims to alleviate the scarcity of defective training samples in visual inspection. However, existing methods often rely on defect-specific learning, textual conditioning, or predefined target masks, limiting their ability to accommodate new types of defects and support…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+   "url": "https://huggingface.co/papers/2612.14607",
+   "date": "2026-12-08T19:00:00+00:00",
+   "excerpt": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy graphics pipelines, creating a visual concurrency wall: opening photorealistic c…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "ReDefiNER: Rule-Defined Named Entity Recognition",
+   "url": "https://huggingface.co/papers/2612.14592",
+   "date": "2026-12-08T19:00:00+00:00",
+   "excerpt": "In real-world entity extraction, the entity types, the span boundaries and the way overlapping types are resolved differ from one application to another, and they keep changing as the requirements change. In this work, we present ReDefiNER, a 0.8B-parameter non-generative model which extracts and l…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+   "url": "https://huggingface.co/papers/2612.15336",
+   "date": "2026-12-08T19:00:00+00:00",
+   "excerpt": "Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared multimodal forward stream across heterogeneous modules, leaving the optimization potential of calibr…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion",
+   "url": "https://huggingface.co/papers/2612.14481",
+   "date": "2026-12-08T19:00:00+00:00",
+   "excerpt": "Few-step text-to-image generation can be achieved by distilling a pretrained diffusion model with Distribution Matching Distillation (DMD), or by training a generator directly on data with drifting models. These methods impose distinct training requirements: DMD incurs substantial overhead from tra…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+   "url": "https://huggingface.co/papers/2612.15426",
+   "date": "2026-12-08T19:00:00+00:00",
+   "excerpt": "3D reconstruction from images is a fundamentally ambiguous task. Ground-truth 3D representations are rarely available, and reconstructions are vulnerable to errors and uncertainties arising from multiple sources, including sparse views, occlusions, and optimization effects. Existing uncertainty met…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "A^2-R1: Aesthetics Censorship Circumvention via Reinforcement Learning",
+   "url": "https://huggingface.co/papers/2612.14375",
+   "date": "2026-12-08T19:00:00+00:00",
+   "excerpt": "Text-to-image (T2I) models tuned for mainstream beauty often block users from making raw or ``ugly'' (anti-aesthetic) images, a form of aesthetic censorship. Existing fixes need negative prompts or model edits, which many APIs and distilled models do not support. We build ACC-Bench (17 anti-aesthet…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA",
+   "url": "https://huggingface.co/papers/2612.14415",
+   "date": "2026-12-08T19:00:00+00:00",
+   "excerpt": "KV-cache eviction and prompt compression decide what a long-context model keeps by scoring tokens, chunks, or heads one at a time. Multi-hop questions break that assumption: the answer needs every link of an evidence chain. On MuSiQue, SnapKV keeps 90.5% of gold-evidence tokens across its caches ye…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
+   "url": "https://huggingface.co/papers/2612.14376",
+   "date": "2026-12-08T19:00:00+00:00",
+   "excerpt": "KV-cache compression keeps the prompt tokens a scorer finds most recent or most salient and evicts the rest. But a prompt is not a flat list of tokens: system and developer instructions must override conflicting text from users, tools, and retrieved documents. We show that compression can silently…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+   "url": "https://huggingface.co/papers/2612.15467",
+   "date": "2026-12-08T19:00:00+00:00",
+   "excerpt": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+   "url": "https://huggingface.co/papers/2612.15485",
+   "date": "2026-12-08T19:00:00+00:00",
+   "excerpt": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence…",
    "source": "HF Daily Papers",
    "category": "Paper"
   },
@@ -2591,7 +2999,7 @@
    "title": "magnitudedev/magnitude",
    "url": "https://github.com/magnitudedev/magnitude",
    "date": "2026-12-07T15:38:44+00:00",
-   "excerpt": "Rust · 1,598 stars today — Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "excerpt": "Rust · 1,741 stars today — Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -37066,110 +37474,6 @@
    "excerpt": "Distributed inference serving is an air traffic control tower for AI traffic, and agentic workflows make it more necessary than ever.",
    "source": "IBM Research",
    "category": "Big Tech"
-  },
-  {
-   "title": "AI models may be capable of self-replicating without access to a datacenter",
-   "url": "https://www.anthropic.com/research/self-replicating-ai",
-   "date": "2026-10-12T00:00:00+00:00",
-   "excerpt": "Our experiments suggest that small AI models may be only months away from being capable enough to self-replicate on commercial IoT devices, like Android TVs and smart ovens.",
-   "source": "Anthropic Research",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Strengthening our defenses against distillation attacks",
-   "url": "https://www.anthropic.com/research/distillation-defenses",
-   "date": "2026-10-12T00:00:00+00:00",
-   "excerpt": "Strengthening our defenses against distillation attacks",
-   "source": "Anthropic Research",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Large Language Models for Machine Translation Quality Annotation: Humans and Models Are Both Challenged",
-   "url": "https://machinelearning.apple.com/research/llm-translation-quality-annotation",
-   "date": "2026-10-12T00:00:00+00:00",
-   "excerpt": "Large Language Models (LLMs) are considered to be a more efficient and cost-effective alternative to human judgment for Machine Translation (MT) evaluation. With MT evaluation spanning a large number of language pairs, domains and levels of annotation granularity, LLMs must be thoroughly evaluated…",
-   "source": "Apple Machine Learning Research",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Minions: A Dynamic and Distributed Virtual GPU Cloud Built on Idle Apple Silicon Devices",
-   "url": "https://machinelearning.apple.com/research/distributed-gpu-cloud",
-   "date": "2026-10-12T00:00:00+00:00",
-   "excerpt": "The increasing demand for GPU-accelerated machine learning inference has exposed limitations in centralized GPU infrastructures, including high cost, limited elasticity, and long wait times under resource constraints. At the same time, modern Apple Silicon–based macOS devices are equipped with powe…",
-   "source": "Apple Machine Learning Research",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Self-Compacting Language Model Agents",
-   "url": "https://machinelearning.apple.com/research/self-compacting-language-agents",
-   "date": "2026-10-12T00:00:00+00:00",
-   "excerpt": "Long agent traces composed of chains of thought and tool calls accumulate stale content that anchor subsequent generations, and eventually outgrow the context window. Existing scaffolds mitigate it with fixed-interval compaction triggered at a token threshold. Such triggers pay no heed to trajector…",
-   "source": "Apple Machine Learning Research",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Strengthening our defenses against distillation attacks",
-   "url": "https://www.anthropic.com/news/distillation-defenses",
-   "date": "2026-10-12T00:00:00+00:00",
-   "excerpt": "Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.",
-   "source": "Anthropic",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Will the HomeView be Apple’s first smart home success?",
-   "url": "https://techcrunch.com/2026/10/11/will-the-homeview-be-apples-first-smart-home-success/",
-   "date": "2026-10-11T21:14:40+00:00",
-   "excerpt": "Over the past couple of years, we’ve seen multiple reports that Apple was working on a new smart home product, but now it seems the product has a name and a launch date.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "48 hours to TechCrunch Disrupt 2026 — hear directly from the people building what’s next",
-   "url": "https://techcrunch.com/2026/10/11/48-hours-to-techcrunch-disrupt-2026-hear-directly-from-the-people-building-whats-next/",
-   "date": "2026-10-11T19:00:00+00:00",
-   "excerpt": "Less than 48 hours, TechCrunch Disrupt 2026 starts in San Francisco’s Moscone West. Save up to $100 on your pass before prices increase at the door, plus get 50% on a second pass. Or score other deals.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Silicon Valley is falling in line with Trump’s attempt to rename AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1009406/silicon-valley-is-falling-in-line-with-trumps-attempt-to-rename-ai",
-   "date": "2026-10-11T18:33:56+00:00",
-   "excerpt": "When President Donald Trump announced his plans to rebrand artificial intelligence as \"super intelligence,\" you'd be forgiven for being skeptical that it would catch on. While most of the broader population is sticking with AI, some of Silicon Valley's most powerful are falling in line and trying t…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Can the AI industry persuade data center opponents by getting rid of NDAs?",
-   "url": "https://techcrunch.com/2026/10/11/can-the-ai-industry-persuade-data-center-opponents-by-getting-rid-of-ndas/",
-   "date": "2026-10-11T16:52:33+00:00",
-   "excerpt": "On Equity, we debate the impact of data center moratoriums and whether the AI industry has a communication problem.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "These execs think voice AI hasn’t reached its ChatGPT moment yet",
-   "url": "https://techcrunch.com/2026/10/11/these-execs-think-voice-ai-hasnt-reached-its-chatgpt-moment-yet/",
-   "date": "2026-10-11T14:00:00+00:00",
-   "excerpt": "Voice AI often misses important points for its context layer, and causes the whole pipeline to break.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "lyogavin/airllm",
-   "url": "https://github.com/lyogavin/airllm",
-   "date": "2026-10-11T13:02:24+00:00",
-   "excerpt": "Jupyter Notebook · 1,001 stars today — AirLLM 2.8T LLM inference with single 4GB GPU",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "Learning to use local AI is exciting, overwhelming, and frustrating",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1008484/learning-local-ai-hermes-qwen-model-mac-studio-testing-diary-progress",
-   "date": "2026-10-11T11:00:00+00:00",
-   "excerpt": "I'm embarking on a journey I've so far been hesitant to go on: actually using AI on the regular. Giving my most personal data to cloud services has been a major hold up for me, but it's increasingly possible to run powerful models locally to see what they're capable of. Is this tech so useful […]",
-   "source": "The Verge AI",
-   "category": "Press"
   }
  ]
 }
