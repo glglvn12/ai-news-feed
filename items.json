@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-13T01:16:24+00:00",
+ "updated": "2026-12-13T14:33:35+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "KeygraphHQ/shannon",
+   "url": "https://github.com/KeygraphHQ/shannon",
+   "date": "2026-12-13T14:33:35+00:00",
+   "excerpt": "TypeScript · 78 stars today — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
   {
    "title": "BaaRai/ARTEX",
    "url": "https://github.com/BaaRai/ARTEX",
@@ -374,7 +382,7 @@
    "title": "cloudflare/security-audit-skill",
    "url": "https://github.com/cloudflare/security-audit-skill",
    "date": "2026-12-11T16:30:27+00:00",
-   "excerpt": "JavaScript · 1,416 stars today — A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "excerpt": "JavaScript · 835 stars today — A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -390,7 +398,7 @@
    "title": "MervinPraison/PraisonAI",
    "url": "https://github.com/MervinPraison/PraisonAI",
    "date": "2026-12-11T16:30:27+00:00",
-   "excerpt": "Python · 24 stars today — Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+   "excerpt": "Python · 27 stars today — Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -398,7 +406,7 @@
    "title": "DietrichGebert/ponytail",
    "url": "https://github.com/DietrichGebert/ponytail",
    "date": "2026-12-11T16:30:27+00:00",
-   "excerpt": "JavaScript · 1,109 stars today — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "excerpt": "JavaScript · 1,323 stars today — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -718,7 +726,7 @@
    "title": "NousResearch/hermes-agent",
    "url": "https://github.com/NousResearch/hermes-agent",
    "date": "2026-12-11T00:18:55+00:00",
-   "excerpt": "Python · 342 stars today — The agent that grows with you",
+   "excerpt": "Python · 579 stars today — The agent that grows with you",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -726,7 +734,7 @@
    "title": "koala73/worldmonitor",
    "url": "https://github.com/koala73/worldmonitor",
    "date": "2026-12-11T00:18:55+00:00",
-   "excerpt": "TypeScript · 607 stars today — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "excerpt": "TypeScript · 606 stars today — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1838,7 +1846,7 @@
    "title": "mksglu/context-mode",
    "url": "https://github.com/mksglu/context-mode",
    "date": "2026-12-09T16:58:14+00:00",
-   "excerpt": "JavaScript · 1,274 stars today — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "excerpt": "JavaScript · 1,067 stars today — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -33623,7 +33631,7 @@
    "title": "shiyu-coder/Kronos",
    "url": "https://github.com/shiyu-coder/Kronos",
    "date": "2026-10-19T10:53:09+00:00",
-   "excerpt": "Python · 503 stars today — Kronos: A Foundation Model for the Language of Financial Markets",
+   "excerpt": "Python · 65 stars today — Kronos: A Foundation Model for the Language of Financial Markets",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -36498,366 +36506,6 @@
    "excerpt": "The problem Floqer is trying to solve is familiar to anyone who has worked in sales or revenue operations.",
    "source": "TechCrunch AI",
    "category": "Press"
-  },
-  {
-   "title": "TechCrunch Disrupt 2026: Day 2",
-   "url": "https://techcrunch.com/2026/10/14/techcrunch-disrupt-2026-day-2/",
-   "date": "2026-10-14T14:30:00+00:00",
-   "excerpt": "Day 2 at TechCrunch Disrupt 2026, full of all themes across AI, as well as an investor-only session, more roundtables, Side Events, and more. Register to save 50% on your pass.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Continuum Attention",
-   "url": "https://huggingface.co/papers/2610.20586",
-   "date": "2026-10-14T13:57:40+00:00",
-   "excerpt": "We introduce Continuum Attention (CA), a causal Transformer attention operator that replaces discrete key and value lookup with integration over a continuous, piecewise linear memory curve. Each query induces an exponential relevance density along the curve. Integrating the density and interpolated…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Epic’s new games launcher is ‘vibe coded’",
-   "url": "https://www.theverge.com/games/1010751/epic-games-launcher-vibe-coded-ai-linux",
-   "date": "2026-10-14T13:55:02+00:00",
-   "excerpt": "Epic Games is announcing a big refresh of its PC games launcher today in preview, saying that the new version is \"way faster\" and now supports Linux. But the company, which has been publicly making a big push into AI-assisted development, also notes that the refresh was \"vibe coded.\" \"Programming i…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "K-Dense-AI/scientific-agent-skills",
-   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-   "date": "2026-10-14T13:49:09+00:00",
-   "excerpt": "Python · 878 stars today — Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Clau…",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "HKUDS/CLI-Anything",
-   "url": "https://github.com/HKUDS/CLI-Anything",
-   "date": "2026-10-14T13:49:09+00:00",
-   "excerpt": "Python · 585 stars today — \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "ifixai-ai/iFixAi",
-   "url": "https://github.com/ifixai-ai/iFixAi",
-   "date": "2026-10-14T13:49:09+00:00",
-   "excerpt": "Python · 2,109 stars today — Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the agent doing what is supposed to do? With iFixAi you can have this answer in less than 120 seconds.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "vxcontrol/pentagi",
-   "url": "https://github.com/vxcontrol/pentagi",
-   "date": "2026-10-14T13:49:09+00:00",
-   "excerpt": "Go · 1,025 stars today — Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "Amp puts AI agents to work beyond code with OpenAI models",
-   "url": "https://openai.com/index/amp-beyond-coding",
-   "date": "2026-10-14T12:00:00+00:00",
-   "excerpt": "See how Amp pushes the frontier of what agents can do with GPT-6 Astra, Ultrafast, GPT-Live-1, and Sign in with ChatGPT.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "SentinelOne cuts malware analysis from weeks to hours",
-   "url": "https://openai.com/index/sentinelone",
-   "date": "2026-10-14T12:00:00+00:00",
-   "excerpt": "With OpenAI Daybreak, SentinelOne cuts weeks of malware analysis to hours, creating capacity to investigate more threats.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Scimplify raises $25M to challenge China’s grip on critical materials with AI",
-   "url": "https://techcrunch.com/2026/10/14/scimplify-raises-25m-to-challenge-chinas-grip-on-critical-materials-with-ai/",
-   "date": "2026-10-14T11:00:00+00:00",
-   "excerpt": "Scimplify's annualized revenue run rate has tripled to $200 million as it eyes U.S. expansion.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "How Third Moment Research runs 10,000 agents for 36+ hours",
-   "url": "https://openai.com/index/third-moment-research",
-   "date": "2026-10-14T07:00:00+00:00",
-   "excerpt": "With GPT-6 Astra and GPT-6.1 Sol, Codex, and Daybreak for cybersecurity, this AI lab builds agents that focus for days and improve with use.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "How Block is building AI-powered security with OpenAI technology",
-   "url": "https://openai.com/index/block-ai-powered-security",
-   "date": "2026-10-14T07:00:00+00:00",
-   "excerpt": "Block is building AI-powered security with OpenAI. Its security team investigates threats faster and proposes patches in minutes.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "PsyBer-Agent: A Psychology-Driven User Agent for Recommender Systems",
-   "url": "https://arxiv.org/abs/2610.13989",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.13989v1 Announce Type: new Abstract: Evaluating recommender systems before deployment requires simulators that remain realistic over long, closed-loop interaction cycles. Current LLM-based agents generally function as surface imitators that generate realistic short-term responses but fai…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "Loose Lips: Understanding Privacy Leakage in Agentic Dialogue",
-   "url": "https://arxiv.org/abs/2610.14071",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.14071v1 Announce Type: new Abstract: As LLM agents are increasingly deployed in high-stakes enterprise settings, understanding how they handle sensitive information in agentic dialogue has become critical. Privacy leakage in such settings requires reasoning about whether information flow…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "Agentic Data Engineering for LLMs: System Design and a Controlled Empirical Study",
-   "url": "https://arxiv.org/abs/2610.14238",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.14238v1 Announce Type: new Abstract: LLM data engineering requires iterative experimentation to determine how data selection, rewards, and curricula affect model learning, making it a natural setting for AI-for-AI (AI4AI) research. Can agents use experimental feedback to progressively im…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "Evaluating LLMs as Agentic Workflow Executors in Real-World Customer Support Skills",
-   "url": "https://arxiv.org/abs/2610.14346",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.14346v1 Announce Type: new Abstract: Enterprise customer-support agents increasingly rely on Large Language Models (LLMs) to execute bounded, tool-using workflows. We study this problem through the lens of Skill LLMs: specialized executors that operate within a selected skill context and…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "SciCurateBench: Curating Experimental Data from Heterogeneous Scientific Literature with Verbal-Action Agents",
-   "url": "https://arxiv.org/abs/2610.14393",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.14393v1 Announce Type: new Abstract: Scientific research increasingly depends on curating experimental data from literature. Scientific data curation requires verifying exact experimental conditions (e.g., specific assays, clinical outcomes, and data availability) across long, heterogene…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "Agent-Guided Evidence Acquisition for Emotion-Cause Pair Extraction",
-   "url": "https://arxiv.org/abs/2610.14886",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.14886v1 Announce Type: new Abstract: Emotion-Cause Pair Extraction (ECPE) requires identifying the causes associated with emotions expressed in a conversation. Accurate extraction can depend on evidence that is not initially available, making it important to decide when further informati…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "Lumen-bench: Cross-Lingual Safety Gaps and the Say-Do Problem in Tool-Calling Large Language Models",
-   "url": "https://arxiv.org/abs/2610.15134",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.15134v1 Announce Type: new Abstract: When a large language model refuses an unethical request, what does refusal mean? In conversation, refusal is bounded by what the model says; once the model is equipped with executable tools, what it does can diverge from what it says, a failure mode…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "PANINI-DR: Controlled Deep Research through Generative Semantic Workspaces",
-   "url": "https://arxiv.org/abs/2610.15208",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.15208v1 Announce Type: new Abstract: Deep research requires connecting multiple steps of search, reasoning, and computation, with intermediate findings guiding what to investigate next. As investigations grow, agents must maintain research state across model calls and check findings befo…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "Sequent-Prover: Training Agents for Formal, Checkable SMT-based Reasoning",
-   "url": "https://arxiv.org/abs/2610.15258",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.15258v1 Announce Type: new Abstract: We introduce Sequent-Prover, a family of verifier-using language-model agents, and the post-training framework that produces them. Agents reason in an executable SMT-LIB scratchpad: they write complete SMT-LIB programs, query Z3 across turns, inspect…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "A Sovereign, Indic-First, Reasoning Model",
-   "url": "https://arxiv.org/abs/2610.15371",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.15371v1 Announce Type: new Abstract: Gnani-Evon-v3.3-30B-A3B is a long-context hybrid Mamba-Transformer mixture-of-experts model for reasoning, instruction following, and tool use in English and eight Indian languages. Starting from NVIDIA's Nemotron-3-Nano-30B-A3B checkpoint, it retains…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "Sensitivity or Criterion? Measuring and Moving When Language Models Act",
-   "url": "https://arxiv.org/abs/2610.15415",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.15415v1 Announce Type: new Abstract: Before an agent acts, it must decide whether action is warranted. A single accuracy cannot distinguish failure to recognize a warranted action from reluctance to act. Signal-detection theory separates sensitivity from criterion, but criteria estimated…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "AlphaPilot: Multi-Turn Tool-Using LLM Agents for Adaptive Alpha Mining with Reinforcement Learning",
-   "url": "https://arxiv.org/abs/2610.15488",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.15488v1 Announce Type: new Abstract: Formulaic alpha mining seeks interpretable expressions that rank assets by future returns. The task is challenging because it demands simultaneous processing of unstructured market descriptions, historical data, and quantitative evaluation of candidat…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "RSIPO: Recursive Self-Improving Policy Optimization for Agentic Reinforcement Learning via Skill-Policy Co-Evolution",
-   "url": "https://arxiv.org/abs/2610.15772",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.15772v1 Announce Type: new Abstract: Recent focus in agentic reinforcement learning (RL) seeks to improve credit assignment in long-horizon tasks. One promising direction combines reinforcement learning with verifiable rewards (RLVR) and on-policy self-distillation (OPSD), integrating tr…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "RIVO: Lightweight Adaptive Rerouting for Deep Research Agents",
-   "url": "https://arxiv.org/abs/2610.15910",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.15910v1 Announce Type: new Abstract: Deep Research agents rely on long-horizon reasoning and iterative tool use to solve complex information-seeking tasks. However, adaptive decision-making over these trajectories remains challenging, as agents may stop prematurely when further evidence…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "More Reasoning Is Not Always Better: Executing Clinical Guidelines with LLMs and Rules",
-   "url": "https://arxiv.org/abs/2610.15912",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.15912v1 Announce Type: new Abstract: Large language models (LLMs) have shown considerable promise in clinical decision support. However, existing approaches often rely on multi-step reasoning or multi-agent collaboration to execute clinical guidelines, introducing substantial computation…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "Of Errors and Echoes: Responsibility-Aware Credit Assignment for Tool-Use Agents",
-   "url": "https://arxiv.org/abs/2610.16027",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.16027v1 Announce Type: new Abstract: Reinforcement learning improves tool-use agents, yet fine-grained credit assignment remains challenging even with step-level feedback. An observed error may be inherited from an earlier decision, while multiple responsible decisions may share the same…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "Scaling Multi-Agent Intelligence with Substrate-Centric Coordination",
-   "url": "https://arxiv.org/abs/2610.16120",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.16120v1 Announce Type: new Abstract: Existing large language model (LLM) based multi-agent systems have been shown to scale poorly, and we identify three problems: reading burden that grows with the group, useful information diluted by shared work of unknown quality, and fragility to fai…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "Think Before You Speak: Enabling Training-Free Latent Communication Between Language Models",
-   "url": "https://arxiv.org/abs/2610.16165",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.16165v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated remarkable capabilities in solving complex tasks in coding, mathematical logic, and iterative reasoning, especially by coordinating effectively within multi-agent systems (MAS). However, language agents t…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "Avoiding What Your Teacher Already Knows: Entity Familiarity for Deep-Search Distillation",
-   "url": "https://arxiv.org/abs/2610.16251",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.16251v1 Announce Type: new Abstract: Deep-search agents are commonly trained by distilling tool-use trajectories from stronger teacher models. However, structurally complex questions may remain relatively easy for teachers familiar with key entities in the underlying entity graph, result…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "CivWorldBench: Evaluating Language World Models in Structured Multi-Agent Sandbox Worlds",
-   "url": "https://arxiv.org/abs/2610.16450",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.16450v1 Announce Type: new Abstract: The growing use of language models for forecasting motivates a broader evaluation of their world-model capabilities. Such evaluation must go beyond predictive accuracy to assess hidden-state inference and intervention prediction. Real-world forecastin…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "ANCHOR: Assessing Naturalistic Constraint Hierarchies and Ordering in Repository-Grounded Agentic Coding",
-   "url": "https://arxiv.org/abs/2610.16859",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.16859v1 Announce Type: new Abstract: For repository-grounded coding agents, a functionally correct patch is not necessarily an acceptable one: developers also constrain how the task must be carried out-modification scope, workflow order, validation, tool use, and reporting. This capabili…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "SpecGuardBench: Can Coding Agents Construct Reliable Validation Harnesses from Natural Language Specifications?",
-   "url": "https://arxiv.org/abs/2610.16870",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.16870v1 Announce Type: new Abstract: As coding agents become more capable, tests remain the primary evidence for judging whether their code is correct. Yet passing available tests does not establish that an implementation satisfies its natural language specification. Reliable validation…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "MENTOR: Procedural Shielding of Tool-Using LLM Agents",
-   "url": "https://arxiv.org/abs/2610.17039",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.17039v1 Announce Type: new Abstract: Tool-using LLM agents are increasingly used to automate workflows governed by procedural manuals, such as company rules for booking travel or procuring hardware. These manuals are written in natural language for humans and describe general requirement…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "Welcome to the Age of Agent Ads: Using On-Policy Attacks to Steer Agentic Decisions",
-   "url": "https://arxiv.org/abs/2610.17195",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.17195v1 Announce Type: new Abstract: People increasingly delegate option-ranking tasks (e.g., shopping, job search, travel) to AI agents, which creates incentives to steer agentic decisions via \"agent ads.\" To defend against such steering attacks, people count on models' alignment traini…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "The Curse of Knowledge in Role-Playing Language Models",
-   "url": "https://arxiv.org/abs/2610.17327",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.17327v1 Announce Type: new Abstract: Role-playing language models speak as characters in games and agent simulations, where the system records what each character can hear, see and understand. We test whether characters respect these boundaries in 480 scenes, each with a counterfactual t…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "UMCR: Universal Medical Concept Recognition through Guideline Integration and Agentic Linking",
-   "url": "https://arxiv.org/abs/2610.17363",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.17363v1 Announce Type: new Abstract: Medical Concept Recognition is the task of extracting and grounding spans in medical text to entries in a standard ontology. Current methods are generally developed towards a single ontology and source text type (clinical notes, drug labels, etc.) The…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "Many Steps into One: Reasoning Contraction and the Limits of Safe Memory Reuse for LLM Agents",
-   "url": "https://arxiv.org/abs/2610.17544",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.17544v1 Announce Type: new Abstract: Thought templates, skill libraries, agent memories and caches turn many reasoning steps into one. We call this reasoning contraction. A contracted memory saves reasoning steps and errors until its facts change, then quietly answers wrong. Most systems…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "EdgeWise: Bringing Long-Horizon Agents to the Edge via Selective Cloud Delegation",
-   "url": "https://arxiv.org/abs/2610.17560",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.17560v1 Announce Type: new Abstract: Complex and long-horizon agent tasks often rely on frontier models deployed in the cloud to achieve strong performance. However, using these models for every step of a long-horizon trajectory incurs substantial inference cost, even though not all step…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "When Does an ASR Error Matter? Task-Role Diagnostics for Tool-Using Voice Agents",
-   "url": "https://arxiv.org/abs/2610.17619",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.17619v1 Announce Type: new Abstract: In cascaded voice agents, ASR errors can have markedly different downstream consequences: a small transcription error may leave a tool call unchanged or alter its intent or arguments. Conventional word error rate (WER), however, does not capture these…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "LatentRiskBench: Measuring State-Dependent Risks in Enterprise Agents",
-   "url": "https://arxiv.org/abs/2610.17685",
-   "date": "2026-10-14T04:00:00+00:00",
-   "excerpt": "arXiv:2610.17685v1 Announce Type: new Abstract: Enterprise agents face safety risks that cannot be determined from individual actions alone. Existing safety benchmarks largely evaluate action-local risks, overlooking failures whose safety depends on workflow state. In such state-dependent risks, th…",
-   "source": "arXiv cs.CL",
-   "category": "Paper"
-  },
-  {
-   "title": "Hermes Agent v0.22.0 — The Threshold Release",
-   "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.0",
-   "date": "2026-10-14T03:21:46+00:00",
-   "excerpt": "# Hermes Agent v0.22.0 **Release Date:** October 13, 2026 **Since v0.21.0:** ~24,200 commits · ~6,080 merged PRs · ~15,600 files changed · ~2,045,000 insertions · ~1,140,000 deletions · **~7,180 issues closed** · ~2,520 contributors > **The Threshold Release.** Hermes was the god of thresholds: the…",
-   "source": "Hermes Agent",
-   "category": "Lab"
-  },
-  {
-   "title": "Share the Symbol, Not the Vector: Training-Free Fact Communication Across Language Models",
-   "url": "https://huggingface.co/papers/2610.19696",
-   "date": "2026-10-14T03:19:43+00:00",
-   "excerpt": "Multi-agent systems allow language models to solve tasks collaboratively by sharing complementary information. These systems typically communicate through text, while recent approaches also explore exchanging internal model states. However, sharing these states across architectures often requires l…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
-   "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
-   "date": "2026-10-14T02:00:14+00:00",
-   "excerpt": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
-   "source": "Google DeepMind",
-   "category": "Major Lab"
   }
  ]
 }
