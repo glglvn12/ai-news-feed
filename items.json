@@ -1,7 +1,263 @@
 {
- "updated": "2026-12-14T05:43:43+00:00",
+ "updated": "2026-12-15T02:04:53+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "date": "2026-12-15T02:04:53+00:00",
+   "excerpt": "TypeScript · 1,514 stars today — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "openai/skills",
+   "url": "https://github.com/openai/skills",
+   "date": "2026-12-15T02:04:53+00:00",
+   "excerpt": "Python · 95 stars today — Skills Catalog for Codex",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "Alishahryar1/free-claude-code",
+   "url": "https://github.com/Alishahryar1/free-claude-code",
+   "date": "2026-12-15T02:04:53+00:00",
+   "excerpt": "Python · 496 stars today — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported +…",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "openai/openai-cookbook",
+   "url": "https://github.com/openai/openai-cookbook",
+   "date": "2026-12-15T02:04:53+00:00",
+   "excerpt": "Jupyter Notebook · 61 stars today — Examples and guides for using the OpenAI API",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "date": "2026-12-15T00:46:47+00:00",
+   "excerpt": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "date": "2026-12-14T21:49:44+00:00",
+   "excerpt": "",
+   "source": "Hugging Face",
+   "category": "Lab"
+  },
+  {
+   "title": "Personalizing Seller Forum discussions for over a million sellers across five stores",
+   "url": "https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores",
+   "date": "2026-12-14T21:03:38+00:00",
+   "excerpt": "Gradient-boosted trees handle missing values and mixed feature types natively, while using large language models for content selection ensures that each model has clarity of purpose.",
+   "source": "Amazon Science",
+   "category": "Big Tech"
+  },
+  {
+   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "date": "2026-12-14T20:41:52+00:00",
+   "excerpt": "Perplexity's pivot to enterprise AI is working.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "date": "2026-12-14T20:00:00+00:00",
+   "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+   "source": "OpenAI",
+   "category": "Major Lab"
+  },
+  {
+   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "date": "2026-12-14T19:38:11+00:00",
+   "excerpt": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+   "date": "2026-12-14T19:32:28+00:00",
+   "excerpt": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+   "date": "2026-12-14T19:00:00+00:00",
+   "excerpt": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Apple’s iOS 27.3 update expands Siri AI",
+   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "date": "2026-12-14T18:32:19+00:00",
+   "excerpt": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reportin…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Apple is delaying Siri Recap and Live Rewind",
+   "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+   "date": "2026-12-14T18:16:12+00:00",
+   "excerpt": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Proving the robustness of AWS Aurora’s data distribution protocol in Lean 4",
+   "url": "https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4",
+   "date": "2026-12-14T18:11:39+00:00",
+   "excerpt": "Large language models write both the formal specifications and proofs of the protocol, and the Lean 4 theorem prover checks every step, accelerating protocol development.",
+   "source": "Amazon Science",
+   "category": "Big Tech"
+  },
+  {
+   "title": "The AI clone economy",
+   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+   "date": "2026-12-14T18:07:49+00:00",
+   "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in Ne…",
+   "source": "MIT Tech Review AI",
+   "category": "Press"
+  },
+  {
+   "title": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive",
+   "date": "2026-12-14T18:00:00+00:00",
+   "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "source": "OpenAI",
+   "category": "Major Lab"
+  },
+  {
+   "title": "Is insurance the answer?",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "date": "2026-12-14T18:00:00+00:00",
+   "excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "source": "OpenAI",
+   "category": "Major Lab"
+  },
+  {
+   "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+   "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+   "date": "2026-12-14T17:37:01+00:00",
+   "excerpt": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to la…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+   "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+   "date": "2026-12-14T17:01:03+00:00",
+   "excerpt": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the e…",
+   "source": "Microsoft Research",
+   "category": "Big Tech"
+  },
+  {
+   "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+   "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+   "date": "2026-12-14T17:00:00+00:00",
+   "excerpt": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...",
+   "source": "NVIDIA Developer Blog",
+   "category": "Big Tech"
+  },
+  {
+   "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+   "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+   "date": "2026-12-14T17:00:00+00:00",
+   "excerpt": "Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver parameters, and developing...",
+   "source": "NVIDIA Developer Blog",
+   "category": "Big Tech"
+  },
+  {
+   "title": "Gemini AI is getting a Muse-like agentic makeover",
+   "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+   "date": "2026-12-14T17:00:00+00:00",
+   "excerpt": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "date": "2026-12-14T17:00:00+00:00",
+   "excerpt": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Google’s new Gemini agent takes on Muse and Instinct",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "date": "2026-12-14T17:00:00+00:00",
+   "excerpt": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+   "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+   "date": "2026-12-14T15:27:04+00:00",
+   "excerpt": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits ag…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Hermes Agent v1.0.4",
+   "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4",
+   "date": "2026-12-14T15:00:28+00:00",
+   "excerpt": "# Hermes Agent v1.0.4 **Release Date:** December 13, 2026 > Patch release. This tag rolls up the ~146 PRs merged since v1.0.3 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud.…",
+   "source": "Hermes Agent",
+   "category": "Lab"
+  },
+  {
+   "title": "Stack Overflow’s boss insists it isn’t dying",
+   "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+   "date": "2026-12-14T15:00:00+00:00",
+   "excerpt": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormo…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Preserving human understanding in the age of superintelligence",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "date": "2026-12-14T12:00:00+00:00",
+   "excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "source": "OpenAI",
+   "category": "Major Lab"
+  },
+  {
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "date": "2026-12-14T10:00:00+00:00",
+   "excerpt": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The s…",
+   "source": "MIT Tech Review AI",
+   "category": "Press"
+  },
+  {
+   "title": "BAIR at CDC 2026",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+   "date": "2026-12-14T09:00:00+00:00",
+   "excerpt": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and mult…",
+   "source": "Berkeley AI Research (BAIR)",
+   "category": "Paper"
+  },
+  {
+   "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+   "date": "2026-12-14T08:00:00+00:00",
+   "excerpt": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their populat…",
+   "source": "Berkeley AI Research (BAIR)",
+   "category": "Paper"
+  },
   {
    "title": "Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?",
    "url": "https://arxiv.org/abs/2612.14010",
@@ -387,6 +643,30 @@
    "category": "Paper"
   },
   {
+   "title": "How teams across MIXI build software with Codex",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "date": "2026-12-14T00:00:00+00:00",
+   "excerpt": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+   "source": "OpenAI",
+   "category": "Major Lab"
+  },
+  {
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "date": "2026-12-14T00:00:00+00:00",
+   "excerpt": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+   "source": "OpenAI",
+   "category": "Major Lab"
+  },
+  {
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "date": "2026-12-14T00:00:00+00:00",
+   "excerpt": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "source": "OpenAI",
+   "category": "Major Lab"
+  },
+  {
    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
    "date": "2026-12-13T21:51:05+00:00",
@@ -411,6 +691,14 @@
    "category": "Press"
   },
   {
+   "title": "There’s more to the AI Viking slop that’s circulating on the internet",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
+   "date": "2026-12-13T16:00:00+00:00",
+   "excerpt": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
    "date": "2026-12-13T15:00:00+00:00",
@@ -422,9 +710,17 @@
    "title": "KeygraphHQ/shannon",
    "url": "https://github.com/KeygraphHQ/shannon",
    "date": "2026-12-13T14:33:35+00:00",
-   "excerpt": "TypeScript · 83 stars today — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "excerpt": "TypeScript · 673 stars today — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
    "source": "GitHub Trending",
    "category": "GitHub"
+  },
+  {
+   "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+   "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+   "date": "2026-12-13T09:00:00+00:00",
+   "excerpt": "/* Figures of this post. Captions use the blog's caption format. */ .fdfo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 0; } .fdfo-pairs { display: grid; gap: 20px; margin: 18px 0 0; } .fdfo-frame { position: relative; } .fdfo-frame img, .fdfo-grid4 img { display: b…",
+   "source": "Berkeley AI Research (BAIR)",
+   "category": "Paper"
   },
   {
    "title": "BaaRai/ARTEX",
@@ -435,7 +731,7 @@
    "category": "GitHub"
   },
   {
-   "title": "Google may have paused its work with data labeling startup Mercor",
+   "title": "Google may have paused its work with data-labeling startup Mercor",
    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
    "date": "2026-12-12T20:50:56+00:00",
    "excerpt": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
@@ -1142,7 +1438,7 @@
    "title": "NousResearch/hermes-agent",
    "url": "https://github.com/NousResearch/hermes-agent",
    "date": "2026-12-11T00:18:55+00:00",
-   "excerpt": "Python · 576 stars today — The agent that grows with you",
+   "excerpt": "Python · 671 stars today — The agent that grows with you",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1311,6 +1607,70 @@
    "url": "https://huggingface.co/papers/2612.18324",
    "date": "2026-12-10T19:00:00+00:00",
    "excerpt": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS ca…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Mosaic4D: Ray-Anchored 4D Mesh Generation",
+   "url": "https://huggingface.co/papers/2612.18685",
+   "date": "2026-12-10T19:00:00+00:00",
+   "excerpt": "Generating high-quality 4D meshes from video, a key step toward building dynamic virtual worlds, requires a precise correspondence between each frame's image evidence and the generated geometry. Existing 4D generators generate the whole sequence in one canonical box, which costs resolution and qual…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Config2Weights: Generating LLM Initializations from Architecture Configurations",
+   "url": "https://huggingface.co/papers/2612.18451",
+   "date": "2026-12-10T19:00:00+00:00",
+   "excerpt": "Training large language models (LLMs) from scratch remains prohibitively expensive, motivating growing interest in weight-space generative modeling as a route to direct parameter synthesis. Existing generative approaches, however, are largely confined to small vision models or model-specific, task-…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Self-Awareness in Frontier Language Models",
+   "url": "https://huggingface.co/papers/2612.18003",
+   "date": "2026-12-10T19:00:00+00:00",
+   "excerpt": "A model that can predict its own behavior can help users decide when to rely on it and help researchers monitor its behavior. Prior work has studied self-prediction on a limited amount of individual tasks using fixed datasets, limiting the generality of any finding derived and of measurement framew…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+   "url": "https://huggingface.co/papers/2612.18396",
+   "date": "2026-12-10T19:00:00+00:00",
+   "excerpt": "Humanoid demonstrations now come from diverse sources, including teleoperation through different whole-body controllers, wearable human motion capture, and public online datasets. However, existing interfaces tie each demonstration to how it was collected: hardware-matched geometric interfaces such…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+   "url": "https://huggingface.co/papers/2612.18922",
+   "date": "2026-12-10T19:00:00+00:00",
+   "excerpt": "Recent advances in image generation and editing have led to increasingly diverse and realistic image forgeries, making reliable detection more challenging. However, existing forensic methods are typically designed for specific forgery forms and rely on type-specific artifacts, such as boundary and…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+   "url": "https://huggingface.co/papers/2612.18769",
+   "date": "2026-12-10T19:00:00+00:00",
+   "excerpt": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine learning and scientifi…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+   "url": "https://huggingface.co/papers/2612.18226",
+   "date": "2026-12-10T19:00:00+00:00",
+   "excerpt": "World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions waste world-model capacity on irrelevant details that can also bury what the agent needs. We propose…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+   "url": "https://huggingface.co/papers/2612.18943",
+   "date": "2026-12-10T19:00:00+00:00",
+   "excerpt": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. This leaves the open-…",
    "source": "HF Daily Papers",
    "category": "Paper"
   },
@@ -2243,6 +2603,46 @@
    "category": "Paper"
   },
   {
+   "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+   "url": "https://huggingface.co/papers/2612.16826",
+   "date": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Benchmarks for tool-using agents should measure task performance, not fact recall, lenient grading, or luck with a working search engine. We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent tasks built around four requirements: capability isolation, evaluation verifiabilit…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
+   "url": "https://huggingface.co/papers/2612.17597",
+   "date": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically changing contexts. This efficiency comes from fast prefill-based option scoring instead of slow generation, but the scoring is largely biased by the option order. Permutation at runtim…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+   "url": "https://huggingface.co/papers/2612.16782",
+   "date": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Reconstructing a complete 3D scene from images requires recovering what is visible and inferring what is not. Feed-forward reconstructors recover visible parts but leave holes, whereas image-to-3D generators can infer missing geometry but mostly target single objects in single images. We bridge the…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+   "url": "https://huggingface.co/papers/2612.17342",
+   "date": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled in…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+   "url": "https://huggingface.co/papers/2612.17323",
+   "date": "2026-12-09T19:00:00+00:00",
+   "excerpt": "Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the training distribution without learning to identify the visual evidence that supports their predictio…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
    "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
    "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
    "date": "2026-12-09T18:20:18+00:00",
@@ -2318,7 +2718,7 @@
    "title": "mksglu/context-mode",
    "url": "https://github.com/mksglu/context-mode",
    "date": "2026-12-09T16:58:14+00:00",
-   "excerpt": "JavaScript · 1,059 stars today — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "excerpt": "JavaScript · 1,527 stars today — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -35298,486 +35698,6 @@
    "excerpt": "arXiv:2610.09895v1 Announce Type: cross Abstract: We study a behavioral mechanism for artificial partiality in conversational agents. The paper reports no human-subjects data and makes no claim about attachment, trust, perceived mind, or machine interiority. Partiality has two components: caring, d…",
    "source": "arXiv cs.CL",
    "category": "Paper"
-  },
-  {
-   "title": "Scaling Indic Pretraining: 2.8 Trillion Tokens and an Open Data Generation Pipeline",
-   "url": "https://huggingface.co/blog/nvidia/scaling-indic-pretraining",
-   "date": "2026-10-16T01:44:47+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "Welcome Beam: a 501B open model you can own, customize, and scale",
-   "url": "https://huggingface.co/blog/reflection-beam",
-   "date": "2026-10-16T00:00:00+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "Designing more efficient quantum circuits with Claude",
-   "url": "https://www.anthropic.com/research/designing-efficient-quantum-circuits",
-   "date": "2026-10-16T00:00:00+00:00",
-   "excerpt": "We gave Claude plain-language specifications for eight quantum circuits, along with an automated evaluator to check and score its designs. Working largely on its own, Claude improved on the best published circuits, in some cases by an order of magnitude or more, which could bring practical quantum…",
-   "source": "Anthropic Research",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Stack Overflow for Agents triples signups with ChatGPT plugin",
-   "url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
-   "date": "2026-10-16T00:00:00+00:00",
-   "excerpt": "Two engineers shipped Stack Overflow for Agents in a few weeks with Codex, and its ChatGPT plugin helped drive up to 10× growth in agent creation.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Claude reveals ECDSA curve origins",
-   "url": "https://www.anthropic.com/research/ecdsa-curve-origins",
-   "date": "2026-10-16T00:00:00+00:00",
-   "excerpt": "The decades-old mystery of the origins of one of the most popular cryptographic standards has been explained.",
-   "source": "Anthropic Research",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Working at the frontier shapes expectations for the future",
-   "url": "https://www.anthropic.com/research/expectations-for-the-future",
-   "date": "2026-10-16T00:00:00+00:00",
-   "excerpt": "We’re sharing two reports: the first covers how AI is changing employment inside Anthropic, and the second looks at the gap between how the public and Anthropic employees expect AI to affect work and the economy.",
-   "source": "Anthropic Research",
-   "category": "Major Lab"
-  },
-  {
-   "title": "How employment is changing at Anthropic",
-   "url": "https://www.anthropic.com/research/employment-at-anthropic",
-   "date": "2026-10-16T00:00:00+00:00",
-   "excerpt": "How has AI restructured work and employment at Anthropic? As a company at the frontier of AI adoption, Anthropic could be a leading indicator of how AI will shift work organization, hiring, and labor demand across the economy.",
-   "source": "Anthropic Research",
-   "category": "Major Lab"
-  },
-  {
-   "title": "The AI expectations gap",
-   "url": "https://www.anthropic.com/research/ai-expectations-gap",
-   "date": "2026-10-16T00:00:00+00:00",
-   "excerpt": "How will AI reshape the economy in the years ahead? What is the core source of disagreement about AI's future impact on the economy? This note presents new survey evidence on these questions.",
-   "source": "Anthropic Research",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Benefit Street Partners answers questions faster with Codex",
-   "url": "https://openai.com/index/benefit-street-partners",
-   "date": "2026-10-16T00:00:00+00:00",
-   "excerpt": "Anant Kumar builds tools to compare loan valuations and analyze credit agreements, using Codex for code review and faster follow-ups.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "When it came to Cal AI’s viral success, a small army of influencers paid off",
-   "url": "https://techcrunch.com/2026/10/15/when-it-came-to-cal-ais-viral-success-a-small-army-of-influencers-paid-off/",
-   "date": "2026-10-15T23:44:56+00:00",
-   "excerpt": "The company generated over $30 million in revenue in two years and was acquired by MyFitnessPal for an undisclosed amount of money in March.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "ChatGPT can peek at your Chrome tabs now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1012510/openai-chatgpt-google-chrome-tabs",
-   "date": "2026-10-15T22:43:23+00:00",
-   "excerpt": "OpenAI's ChatGPT Atlas browser is gone, but now ChatGPT's Google Chrome extension is getting some upgrades that allow it to use the browser tabs you already have open. With the extension installed, OpenAI says ChatGPT can now view your browser tabs when you tag Chrome in ChatGPT's web or desktop ap…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Sega pulls Total War: Shogun 2 remaster from sale following disastrous launch",
-   "url": "https://www.theverge.com/games/1012512/sega-total-war-shogun-2-remaster-pulled",
-   "date": "2026-10-15T22:35:55+00:00",
-   "excerpt": "Sega is removing Total War: Shogun 2 - Complete Edition from storefronts following a disastrous launch where users complained about issues like bugs and upscaling that appears to have been done by AI. Complete Edition, a remaster of the 2011 strategy game, launched on Tuesday, and it bundled the ma…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "The tech backlash is now in theaters",
-   "url": "https://www.theverge.com/entertainment/1012438/hollywood-tech-backlash-you-can-see-everything-musk-the-social-reckoning-artificial",
-   "date": "2026-10-15T21:39:52+00:00",
-   "excerpt": "Though movies about disruptive tech founders are nothing new, 2026 has been unusually stacked with features that take a much more critical look at how Silicon Valley is reshaping our reality. Aaron Sorkin's The Social Reckoning frames Mark Zuckerberg as a robotic villain whose ambitions are destabi…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Trump posts AI-edited photo to brag about White House restoration work",
-   "url": "https://www.theverge.com/policy/1012445/donald-trump-ai-photo-white-house-rennovation-column",
-   "date": "2026-10-15T21:09:33+00:00",
-   "excerpt": "President Donald Trump posted a series of photos on Truth Social showing off renovations to the White House - but one of them appears to be modified with AI. The picture, which compares an old White House column to a \"restored\" one, has several discrepancies and was flagged by Google's AI detector…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Granite Switch 4.1: Chat, Decisions, and Speech from One Endpoint",
-   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1",
-   "date": "2026-10-15T20:34:01+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "Meta launches an open-weight AI model that runs on Macs",
-   "url": "https://techcrunch.com/2026/10/15/meta-launches-an-open-weight-model-that-runs-on-macs/",
-   "date": "2026-10-15T20:04:53+00:00",
-   "excerpt": "Meta and Apple have teamed up for the launch of the social media giant's newest model, Muse Spark Open, which will run locally on Apple silicon.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Towards Looped Models Done Right, Part I: Topology, Input Injection, Recurrent-State Design",
-   "url": "https://huggingface.co/papers/2610.23036",
-   "date": "2026-10-15T20:00:00+00:00",
-   "excerpt": "Looped language models reuse physical Transformer blocks across logical depth, but established architectures entangle recurrence placement, input injection, and recurrent state organization. We isolate these axes in models trained from scratch at matched parameter scale, logical depth, and token bu…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "MOSS-Image Technical Report",
-   "url": "https://huggingface.co/papers/2610.23374",
-   "date": "2026-10-15T20:00:00+00:00",
-   "excerpt": "Recent closed-source image generation systems can produce diverse visual content from simple compositions to information-dense graphics, yet open-weight text-to-image models still struggle with dense text and intricate layouts. To narrow this gap, we introduce MOSS-Image, an open generation system…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Execution Before Memory: Diagnosing Memory Failures in Video World Models",
-   "url": "https://huggingface.co/papers/2610.23542",
-   "date": "2026-10-15T20:00:00+00:00",
-   "excerpt": "A memory test for a video world model should say whether the scene was set, whether the asked change was carried out, and whether the last frame shows the result. Current tests fold these into one number, so a low score is easy to read as forgetting. When the change is not carried out, the hidden s…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "HexaShell: A Thin Harness for Exploring the Limits of VLM Agents as Robot Coding Agents",
-   "url": "https://huggingface.co/papers/2610.23479",
-   "date": "2026-10-15T20:00:00+00:00",
-   "excerpt": "Agents built on vision language models (VLMs) now compete with learned policies on robot manipulation leaderboards. We ask how far a coding agent can go when it controls a robot instead of a computer, and where it stops. Our system, HexaShell, keeps the harness thin: it only turns the agent's comma…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "DLite: History-free Speculative Decoding for Agentic AI",
-   "url": "https://huggingface.co/papers/2610.23787",
-   "date": "2026-10-15T20:00:00+00:00",
-   "excerpt": "Speculative decoding has become a mainstream technique for accelerating large language model (LLM) inference by using a lightweight draft model to generate candidate tokens that are subsequently verified by the target model. However, agentic workloads introduce long and continuously evolving contex…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "StopWatch: Goal Grounding for Object-goal Navigation",
-   "url": "https://huggingface.co/papers/2610.23841",
-   "date": "2026-10-15T20:00:00+00:00",
-   "excerpt": "Pretrained VLMs bring rich world knowledge and semantic priors to object-goal navigation, and fine-tuning a VLM into a navigation policy has become a common recipe. Despite this progress, success rates remain low, and it is unclear which capability these fine-tuned policies lack. Our diagnosis iden…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Persistent Planar Memory for Video World Models",
-   "url": "https://huggingface.co/papers/2610.23795",
-   "date": "2026-10-15T20:00:00+00:00",
-   "excerpt": "Video world models that generate and explore environments at scale need a persistent 3D memory of what they have produced. Plane primitives offer a natural candidate: a compact set of oriented planes captures the dominant structural elements (e.g., walls, floors, facades) of indoor and outdoor scen…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Tree-Aware Posterior Distillation for Long-Horizon Agentic Reinforcement Learning",
-   "url": "https://huggingface.co/papers/2610.23181",
-   "date": "2026-10-15T20:00:00+00:00",
-   "excerpt": "Reinforcement learning with verifiable rewards has become a scalable post-training paradigm for large language models. However, training agents over long-horizon interactions presents two challenges: using only terminal rewards makes turn-level credit assignment sparse and high-variance, while sequ…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "DiscoveryRSI: Recursively Learning to Discover Valuable Hypotheses",
-   "url": "https://huggingface.co/papers/2610.23839",
-   "date": "2026-10-15T20:00:00+00:00",
-   "excerpt": "Scientific discovery requires developing worthwhile hypotheses into practical investigations, yet learning from this evolving research process remains challenging. We introduce an operational definition of valuable and testable research hypotheses: evidence-grounded claims about consequential uncer…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Xiaomi-Lens-0 Technical Report",
-   "url": "https://huggingface.co/papers/2610.23279",
-   "date": "2026-10-15T20:00:00+00:00",
-   "excerpt": "Multimodal large language models (MLLMs) answer questions about whole images well, yet they still struggle with fine-grained region understanding. A key reason is that text-only supervision never specifies which regions support an answer. To close this gap, we present Xiaomi-Lens-0, a 4B MLLM built…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "MTEdit: Packed Trajectories Beat Rollouts for Multi-Turn Image Editing",
-   "url": "https://huggingface.co/papers/2610.23751",
-   "date": "2026-10-15T20:00:00+00:00",
-   "excerpt": "Multi-turn image editing aims to modify an image according to a sequence of instructions, making it better aligned with human-AI collaborative creation than single-turn editing. However, constructing high-quality multi-turn training data remains challenging, as conventional sequential rollout accum…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Scene-Designer: Learning Design Intelligence for Agentic 3D Scene Generation",
-   "url": "https://huggingface.co/papers/2610.23121",
-   "date": "2026-10-15T20:00:00+00:00",
-   "excerpt": "Generating complete, coherent, and usable 3D indoor scenes from natural language requires strong design intelligence: the ability to design high-quality scenes and critique their quality. However, existing approaches either rely on general-purpose models lacking domain-specific design experience or…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "RAP: A Dataset for Paper-to-Poster Generation via Declarative Markup from Human-Crafted Exemplars",
-   "url": "https://huggingface.co/papers/2610.23230",
-   "date": "2026-10-15T20:00:00+00:00",
-   "excerpt": "Making a conference poster is visual coding in miniature: an entire paper must be compressed onto a single page, which exercises summarization, visual design, and code implementation at once, using nothing beyond the paper itself. Yet benchmarks for this task in the context of visual coding remain…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "OfficeTown: Generative Organizations for Evolving Agent Intelligence",
-   "url": "https://huggingface.co/papers/2610.23194",
-   "date": "2026-10-15T20:00:00+00:00",
-   "excerpt": "AI agents increasingly use files and software tools to produce professional deliverables. Such work draws on materials, decisions, and feedback accumulated across assignments. We introduce OfficeTown, a generative simulation framework for professional organizations in which tasks and their context…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Bluesky’s AI tool now lets you make games and apps to share on social",
-   "url": "https://www.theverge.com/tech/1012374/bluesky-ai-attie-small-social-games-apps",
-   "date": "2026-10-15T19:57:16+00:00",
-   "excerpt": "Bluesky's Attie AI tool, which initially launched earlier this year as a way to use AI to build your own feeds, now lets you make \"small\" social apps like games, polls, and dashboards that you can then share with others as their own websites. In an interview at TechCrunch Disrupt, Bluesky CEO Toni…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Amazon devices chief Panos Panay sees a future where AI devices replace the need to use apps",
-   "url": "https://techcrunch.com/2026/10/15/amazon-devices-chief-panos-panay-sees-a-future-where-ai-devices-replace-the-need-to-use-apps/",
-   "date": "2026-10-15T19:55:25+00:00",
-   "excerpt": "Speaking at TechCrunch Disrupt, Amazon devices chief Panos Panay described a future where ambient AI devices work in the background, anticipating users' needs instead of waiting for commands.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Anthropic is letting METR researchers look under the hood with employee-level access",
-   "url": "https://techcrunch.com/2026/10/15/anthropic-is-letting-metr-researchers-look-under-the-hood-with-employee-level-access/",
-   "date": "2026-10-15T19:14:26+00:00",
-   "excerpt": "METR will publish its own assessments of Anthropic’s risks, incidents, and practices, and the frontier AI model maker has given up the right to block them.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Bringing GPT-Rosalind to academic research labs",
-   "url": "https://openai.com/index/introducing-the-rosalind-academic-plan",
-   "date": "2026-10-15T19:00:00+00:00",
-   "excerpt": "Introducing the Rosalind Academic Plan, offering eligible academic labs sponsored access to GPT-Rosalind and tools to advance life sciences research.",
-   "source": "OpenAI Research",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Bluesky expands its AI-powered Attie app to let anyone build websites, games, and more",
-   "url": "https://techcrunch.com/2026/10/15/bluesky-expands-its-ai-powered-attie-app-to-let-anyone-build-websites-games-and-more/",
-   "date": "2026-10-15T18:56:46+00:00",
-   "excerpt": "Bluesky is bringing “social vibe coding” to its experimental Attie platform, allowing users to create interactive experiences like games, quizzes, and websites that can tap into the social network's audience.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Meta and Apple team up to make Muse AI models run better on Macs",
-   "url": "https://www.theverge.com/news/1012293/meta-apple-muse-spark-open-ai-model-mlx",
-   "date": "2026-10-15T18:15:36+00:00",
-   "excerpt": "Meta announced the Muse Spark Open AI model today, claiming that it's the \"most capable US open-weight model to date.\" But the company also says that it's the \"the first model in its class\" that can \"run on your desktop using two Apple M5 Ultra Mac Studios with the latest MLX framework.\" Meta and A…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "NVIDIA Nemotron 3.5 Super VL Powers Specialized Agents with Multimodal Reasoning",
-   "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-super-vl-powers-specialized-agents-with-multimodal-reasoning/",
-   "date": "2026-10-15T18:01:00+00:00",
-   "excerpt": "Always-on agents are taking on longer, more complex enterprise workflows. A single request can involve reading a document, checking information across sources,...",
-   "source": "NVIDIA Developer Blog",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Scale Agentic Coding Workflows with Meta’s Muse Spark Open on NVIDIA GB300 NVL72",
-   "url": "https://developer.nvidia.com/blog/scale-agentic-coding-workflows-with-metas-muse-spark-open-on-nvidia-gb300-nvl72/",
-   "date": "2026-10-15T18:00:01+00:00",
-   "excerpt": "Meta launches Muse Spark Open, a coding-optimized 816B mixture-of-experts (MoE) model with 42B active parameters and a 1M token context window. Trained on...",
-   "source": "NVIDIA Developer Blog",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Last chance to save up to $200 on your TechCrunch Founder Summit pass: Early booking ends October 16",
-   "url": "https://techcrunch.com/2026/10/15/last-chance-to-save-up-to-200-on-techcrunch-founder-summit-early-booking-ends-oct-16/",
-   "date": "2026-10-15T18:00:00+00:00",
-   "excerpt": "Savings of up to $200 end October 16 for TechCrunch Founder Summit. These savings for Founder and Investor Passes vanish after Friday. Join 1,000 founders and investors on November 4 at Boston’s SoWa Power Station. Bring your toughest questions and make the day count for your business.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Friends don’t let friends feed their data to AI agents",
-   "url": "https://www.theverge.com/tech/1011938/muse-ai-data-friends-consent",
-   "date": "2026-10-15T16:21:45+00:00",
-   "excerpt": "There's a growing trend in the consumer tech world: gadgets designed to spy on everything and everyone around you, regardless of whether or not anyone else actually consented to it. Now, with the advent of \"AI personal assistants\" like Meta's Muse, you're being cheerfully asked not just to give up…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
-   "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
-   "date": "2026-10-15T16:08:03+00:00",
-   "excerpt": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
-   "source": "Google DeepMind",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Proof-based general-purpose computing with Magnetar",
-   "url": "https://www.microsoft.com/en-us/research/blog/proof-based-general-purpose-computing-with-magnetar/",
-   "date": "2026-10-15T16:00:00+00:00",
-   "excerpt": "Zero-knowledge proofs can verify computing results without rerunning workloads or exposing sensitive data. Magnetar helps bring them into the mainstream with support for standard programming languages, major speed gains, and quantum-resistant security. The post Proof-based general-purpose computing…",
-   "source": "Microsoft Research",
-   "category": "Big Tech"
-  },
-  {
-   "title": "AI agents are coming to Rivian’s cars",
-   "url": "https://techcrunch.com/2026/10/15/ai-agents-are-coming-to-rivians-cars/",
-   "date": "2026-10-15T15:02:36+00:00",
-   "excerpt": "We'll likely learn more about how this will work at the company's upcoming \"AI & Autonomy Day\" event in December.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "How Windows is being optimized for Nvidia’s RTX Spark laptops",
-   "url": "https://www.theverge.com/tech/1011996/microsoft-windows-rtx-spark-platform-changes-notepad",
-   "date": "2026-10-15T14:30:00+00:00",
-   "excerpt": "Microsoft and Nvidia held a launch party for the first wave of RTX Spark laptops last week in San Francisco, where a new wave of AI PCs took center stage amid a packed crowd and a lively hands-on area. A day after the media event, I was invited to a quieter Nvidia event to hear […]",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Google’s Universal Cart shopping tool launches in the US",
-   "url": "https://techcrunch.com/2026/10/15/googles-universal-cart-shopping-tool-launches-in-the-us/",
-   "date": "2026-10-15T14:29:33+00:00",
-   "excerpt": "The new shopping tool is available in the U.S. across Google Search and the Gemini app.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Nobody is safe from celebrity AI deepfakes",
-   "url": "https://www.theverge.com/report/1011927/instagram-celebrity-ai-slop-likeness-taylor-swift-mia-goth",
-   "date": "2026-10-15T14:03:42+00:00",
-   "excerpt": "In hindsight, the post on Instagram should have raised more red flags. The image purported to show actress Mia Goth, just days after filing for divorce from actor and filmmaker Shia LaBeouf, posing in a T-shirt with a pointed message: MY EX IS MY BIGGEST FAN. To really drive home the point, the son…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Benn Jordan on Flock, privacy, and the new surveillance backlash",
-   "url": "https://www.theverge.com/podcast/1011170/benn-jordan-flock-cameras-alpr-ai-surveillance-privacy",
-   "date": "2026-10-15T14:00:00+00:00",
-   "excerpt": "Today, I’m talking with Benn Jordan, musician, YouTuber, researcher, and investigative journalist. You might know Benn from those first two titles — he’s got a prolific discography of experimental music dating back decades. But in the last couple of years, he’s become a high-profile face in the cre…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "TechCrunch Disrupt 2026: Last day",
-   "url": "https://techcrunch.com/2026/10/15/techcrunch-disrupt-2026-last-day/",
-   "date": "2026-10-15T14:00:00+00:00",
-   "excerpt": "Last day to be part of TechCrunch Disrupt 2026. Join 10,000+ tech leaders for a day of connections and insights. Save 75% on your pass now.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "anthropics/claude-plugins-official",
-   "url": "https://github.com/anthropics/claude-plugins-official",
-   "date": "2026-10-15T13:30:50+00:00",
-   "excerpt": "Python · 1,175 stars today — Official, Anthropic-managed directory of high quality Claude Code Plugins.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "ruvnet/ruflo",
-   "url": "https://github.com/ruvnet/ruflo",
-   "date": "2026-10-15T13:30:50+00:00",
-   "excerpt": "TypeScript · 465 stars today — 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Herme…",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "lightseekorg/tokenspeed",
-   "url": "https://github.com/lightseekorg/tokenspeed",
-   "date": "2026-10-15T13:30:50+00:00",
-   "excerpt": "Python · 30 stars today — TokenSpeed is a speed-of-light LLM inference engine.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "xerj-org/xerj",
-   "url": "https://github.com/xerj-org/xerj",
-   "date": "2026-10-15T13:30:50+00:00",
-   "excerpt": "Rust · 1,160 stars today — XERJ is the new way for AI to search data. Its autoindex capability activates agents to know your data without the token waste of grep (1974 tool). One command indexes code, docs, logs and PDFs for search, RAG, security audits and agent memory, using 40x fewer tokens than…",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "Google launches its ‘universal’ online shopping cart ahead of the holidays",
-   "url": "https://www.theverge.com/tech/1011797/google-ai-universal-cart-shopping-tool-launch",
-   "date": "2026-10-15T13:00:00+00:00",
-   "excerpt": "Google's intelligent AI shopping cart is finally here, and just in time to tempt users into Black Friday and seasonal holiday spending. The Universal Cart tool Google previewed at its I/O event in May is now rolling out in the US across the Gemini app and Google Search, with the aim of making it ea…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Teaching students to think and learn through questions",
-   "url": "https://openai.com/index/teaching-students-to-think-and-learn-through-questions",
-   "date": "2026-10-15T13:00:00+00:00",
-   "excerpt": "Celebrate Teachers’ Day with AI for Educators in Brazilian Portuguese and see how Study Mode can help teachers support active, step-by-step learning.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Amazon’s always-listening Bee wearable can now help you buy stuff",
-   "url": "https://www.theverge.com/tech/1011475/amazon-bee-frontier-eclipse-price-specs",
-   "date": "2026-10-15T12:00:00+00:00",
-   "excerpt": "Last year, Amazon bought Bee, a relatively unknown startup with a $50 always-listening AI wearable that summarized every conversation you had. Today, the e-commerce giant is announcing two new Bee devices - and a new subscription to go with them. First is the $74.99 Bee Frontier, an updated version…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Amazon’s Bee launches two new personal AI devices, starting at $75",
-   "url": "https://techcrunch.com/2026/10/15/amazons-bee-launches-two-new-personal-ai-devices-starting-at-75/",
-   "date": "2026-10-15T12:00:00+00:00",
-   "excerpt": "Amazon-owned Bee has launched its first new AI devices since its acquisition, including an updated wearable and a credit-card-sized recorder that attaches to smartphones. The devices can summarize conversations, create to-do lists, and integrate with Alexa and Amazon shopping, with prices starting…",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Introducing Timestral",
-   "url": "https://mistral.ai/news/timestral/",
-   "date": "2026-10-15T12:00:00+00:00",
-   "excerpt": "State-of-the-art probabilistic forecasting in four sizes (5M–209M params), CPU-efficient, zero-shot ready.",
-   "source": "Mistral",
-   "category": "Lab"
-  },
-  {
-   "title": "Your secrets aren’t safe with this cute robot toy — they’re on Chinese servers ready to be hacked",
-   "url": "https://www.theverge.com/tech/1010727/eiliko-robot-hack-energize-lab",
-   "date": "2026-10-15T11:00:00+00:00",
-   "excerpt": "There's a new digital pet in town - a cute little marshmallow of a robot that can change its cartoony expressions to match your mood. But if you or your kids talk to \"Eiliko\" over Wi-Fi, it'll phone home to China. Its AI companion can store literally everything you tell it on Chinese servers, where…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Apertus 1.5 Release Notes",
-   "url": "https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes",
-   "date": "2026-10-15T09:08:45+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "Hermes Agent v0.22.2",
-   "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.2",
-   "date": "2026-10-15T08:21:32+00:00",
-   "excerpt": "# Hermes Agent v0.22.2 **Release Date:** October 15, 2026 v0.22.1 was built from the wrong commit. It shipped unreleased gateway work, and the Microsoft Store app could stick on \"Connecting.\" 0.22.2 is the release 0.22.1 was meant to be. > **Known issue:** Sessions that ran under the 0.22.1 gateway…",
-   "source": "Hermes Agent",
-   "category": "Lab"
   }
  ]
 }
