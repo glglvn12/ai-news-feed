@@ -1,12 +1,92 @@
 {
- "updated": "2026-12-16T19:57:29+00:00",
+ "updated": "2026-12-17T01:27:19+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "date": "2026-12-17T01:09:22+00:00",
+   "excerpt": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "date": "2026-12-17T00:21:58+00:00",
+   "excerpt": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Hermes Agent v1.0.6",
+   "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6",
+   "date": "2026-12-16T23:03:13+00:00",
+   "excerpt": "# Hermes Agent v1.0.6 ## Mobile push notifications on Hermes Cloud Pairing could succeed while Team Gateway left push notifications disconnected. Restarting the gateway didn’t help. Hermes now keeps outgoing push notifications available in relay mode and remembers the result of a restart even when…",
+   "source": "Hermes Agent",
+   "category": "Lab"
+  },
+  {
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "date": "2026-12-16T22:01:11+00:00",
+   "excerpt": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Building planetary resilience against disease outbreaks",
+   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+   "date": "2026-12-16T21:50:44+00:00",
+   "excerpt": "Earth AI",
+   "source": "Google Research",
+   "category": "Major Lab"
+  },
+  {
+   "title": "Trusting the bytes: Automated formal verification at the machine code level",
+   "url": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
+   "date": "2026-12-16T21:39:50+00:00",
+   "excerpt": "LLMs are transforming formal verification into a tool that can validate code quickly and at scale, at both programming-language and machine level.",
+   "source": "Amazon Science",
+   "category": "Big Tech"
+  },
+  {
+   "title": "State AGs say they don’t need new laws to rein in frontier AI",
+   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "date": "2026-12-16T20:48:54+00:00",
+   "excerpt": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "date": "2026-12-16T20:40:00+00:00",
+   "excerpt": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Muse arrives on Meta AI glasses in the US",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "date": "2026-12-16T20:38:07+00:00",
+   "excerpt": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "date": "2026-12-16T20:03:38+00:00",
+   "excerpt": "",
+   "source": "Google DeepMind",
+   "category": "Major Lab"
+  },
   {
    "title": "shanraisshan/claude-code-best-practice",
    "url": "https://github.com/shanraisshan/claude-code-best-practice",
    "date": "2026-12-16T19:57:29+00:00",
-   "excerpt": "HTML · 899 stars today — from vibe coding to agentic engineering - practice makes claude perfect",
+   "excerpt": "HTML · 753 stars today — from vibe coding to agentic engineering - practice makes claude perfect",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -14,7 +94,7 @@
    "title": "Zaneris/passenger",
    "url": "https://github.com/Zaneris/passenger",
    "date": "2026-12-16T19:57:29+00:00",
-   "excerpt": "C# · 521 stars today — An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+   "excerpt": "C# · 523 stars today — An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -22,7 +102,7 @@
    "title": "jamwithai/production-agentic-rag-course",
    "url": "https://github.com/jamwithai/production-agentic-rag-course",
    "date": "2026-12-16T19:57:29+00:00",
-   "excerpt": "Python · 170 stars today —",
+   "excerpt": "Python · 173 stars today —",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -659,6 +739,22 @@
    "category": "Lab"
   },
   {
+   "title": "PhotoPeel: Decomposing Photos into Multiple Layers",
+   "url": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
+   "date": "2026-12-16T00:00:00+00:00",
+   "excerpt": "Image layer decomposition converts an image into editable RGBA foreground layers and a background image. However, pretrained diffusion models typically use VAEs that encode only RGB images. Most decomposition methods therefore train a specialized RGBA-VAE or an additional alpha decoder, which adds…",
+   "source": "Apple Machine Learning Research",
+   "category": "Big Tech"
+  },
+  {
+   "title": "Jev 1.16: One small step for model number, one giant leap for prod - TypeSafe AI Blog",
+   "url": "https://typesafe.ai/blog/jev-1-16",
+   "date": "2026-12-16T00:00:00+00:00",
+   "excerpt": "TypeSafe AI is an AI lab building machine-native intelligence infrastructure for automation, designed to make decisions within software. Try our first System One Model, Jev, in early access.",
+   "source": "TypeSafe (Jev)",
+   "category": "Lab"
+  },
+  {
    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
    "date": "2026-12-15T23:48:41+00:00",
@@ -678,7 +774,7 @@
    "title": "openai/plugins",
    "url": "https://github.com/openai/plugins",
    "date": "2026-12-15T21:48:45+00:00",
-   "excerpt": "JavaScript · 621 stars today — OpenAI Plugins",
+   "excerpt": "JavaScript · 620 stars today — OpenAI Plugins",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -709,7 +805,7 @@
   {
    "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
    "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
-   "date": "2026-12-15T20:59:02+00:00",
+   "date": "2026-12-15T20:59:00+00:00",
    "excerpt": "Algorithms & Theory",
    "source": "Google Research",
    "category": "Major Lab"
@@ -1398,7 +1494,7 @@
    "title": "heygen-com/hyperframes",
    "url": "https://github.com/heygen-com/hyperframes",
    "date": "2026-12-15T02:04:53+00:00",
-   "excerpt": "TypeScript · 2,126 stars today — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "excerpt": "TypeScript · 2,118 stars today — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1663,6 +1759,22 @@
    "url": "https://huggingface.co/papers/2612.25078",
    "date": "2026-12-14T19:00:00+00:00",
    "excerpt": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment's configuration differs from the training data, and…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+   "url": "https://huggingface.co/papers/2612.24939",
+   "date": "2026-12-14T19:00:00+00:00",
+   "excerpt": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible. We introduce RehearseBot, a multi-agent framework that reconstructs observed scenes into physical sandboxes, environments isolated from the…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+   "url": "https://huggingface.co/papers/2612.25016",
+   "date": "2026-12-14T19:00:00+00:00",
+   "excerpt": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes. Vision-language models of…",
    "source": "HF Daily Papers",
    "category": "Paper"
   },
@@ -2391,6 +2503,14 @@
    "url": "https://huggingface.co/papers/2612.21257",
    "date": "2026-12-13T19:00:00+00:00",
    "excerpt": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+   "url": "https://huggingface.co/papers/2612.22634",
+   "date": "2026-12-13T19:00:00+00:00",
+   "excerpt": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness, but an agent-nativ…",
    "source": "HF Daily Papers",
    "category": "Paper"
   },
@@ -7151,7 +7271,7 @@
    "title": "BitterSecurity/Decepticon",
    "url": "https://github.com/BitterSecurity/Decepticon",
    "date": "2026-12-05T04:26:37+00:00",
-   "excerpt": "Python · 2,615 stars today — Autonomous Hacking Agent for Red Team",
+   "excerpt": "Python · 2,614 stars today — Autonomous Hacking Agent for Red Team",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -36874,38 +36994,6 @@
    "excerpt": "Python · 939 stars today — The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
    "source": "GitHub Trending",
    "category": "GitHub"
-  },
-  {
-   "title": "Investing in the public benefit",
-   "url": "https://www.anthropic.com/news/public-benefit-fund",
-   "date": "2026-10-18T00:00:00+00:00",
-   "excerpt": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
-   "source": "Anthropic",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Meta removes language that raised scraping and AI training concerns",
-   "url": "https://techcrunch.com/2026/10/17/meta-removes-language-that-raised-scraping-and-ai-training-concerns/",
-   "date": "2026-10-17T21:31:32+00:00",
-   "excerpt": "A Meta spokesperson insisted that the updated terms did not reflect a change in the way Meta crawls the web.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Anthropic says its workforce has become less junior and is spending more time in meetings",
-   "url": "https://techcrunch.com/2026/10/17/anthropic-says-its-workforce-has-become-less-junior-and-is-spending-more-time-in-meetings/",
-   "date": "2026-10-17T20:21:19+00:00",
-   "excerpt": "The composition of Anthropic’s workforce and the type of work getting done have changed significantly in the past year.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Vision as Proprioception: Estimating Humanoid Robot Pose from Video",
-   "url": "https://huggingface.co/papers/2610.25288",
-   "date": "2026-10-17T20:00:00+00:00",
-   "excerpt": "Estimating a humanoid robot's internal state from video has a wide range of real-world applications but remains unexplored. During interactions with a robot, its onboard state information may be unavailable due to privacy, ownership, or communication constraints. Meanwhile, online and AI-generated…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
   }
  ]
 }
