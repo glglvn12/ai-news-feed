@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-17T08:34:15+00:00",
+ "updated": "2026-12-17T15:52:21+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "google-gemini/gemini-skills",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "date": "2026-12-17T15:52:21+00:00",
+   "excerpt": "Python · 242 stars today — Skills for the Gemini API, SDK and model/agent interactions",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "commaai/openpilot",
+   "url": "https://github.com/commaai/openpilot",
+   "date": "2026-12-17T15:52:21+00:00",
+   "excerpt": "Python · 264 stars today — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+   "date": "2026-12-17T15:21:16+00:00",
+   "excerpt": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Programmatic inference: compiling requests into self-verifying programs",
+   "url": "https://research.ibm.com/blog/programmatic-inference-compiling-requests-into-self-verifying-programs?utm_medium=rss&utm_source=rss",
+   "date": "2026-12-17T15:00:00+00:00",
+   "excerpt": "",
+   "source": "IBM Research",
+   "category": "Big Tech"
+  },
+  {
+   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+   "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+   "date": "2026-12-17T15:00:00+00:00",
+   "excerpt": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "date": "2026-12-17T14:30:22+00:00",
+   "excerpt": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "date": "2026-12-17T13:30:00+00:00",
+   "excerpt": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institution…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "World models and the rise of physical AI for industry",
+   "url": "https://research.ibm.com/blog/world-models-and-the-rise-of-physical-ai-for-industry?utm_medium=rss&utm_source=rss",
+   "date": "2026-12-17T13:00:00+00:00",
+   "excerpt": "IBM researchers are teaching AI to reason about the machines that keep industry running.",
+   "source": "IBM Research",
+   "category": "Big Tech"
+  },
+  {
+   "title": "These 10 charts show what changed in AI in 2026",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "date": "2026-12-17T09:40:09+00:00",
+   "excerpt": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with Chin…",
+   "source": "MIT Tech Review AI",
+   "category": "Press"
+  },
   {
    "title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
    "url": "https://arxiv.org/abs/2612.12436",
@@ -459,6 +531,22 @@
    "category": "Press"
   },
   {
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "date": "2026-12-17T00:00:00+00:00",
+   "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "source": "OpenAI",
+   "category": "Major Lab"
+  },
+  {
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "date": "2026-12-17T00:00:00+00:00",
+   "excerpt": "",
+   "source": "Hugging Face",
+   "category": "Lab"
+  },
+  {
    "title": "Hermes Agent v1.0.6",
    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6",
    "date": "2026-12-16T23:03:13+00:00",
@@ -526,7 +614,7 @@
    "title": "shanraisshan/claude-code-best-practice",
    "url": "https://github.com/shanraisshan/claude-code-best-practice",
    "date": "2026-12-16T19:57:29+00:00",
-   "excerpt": "HTML · 753 stars today — from vibe coding to agentic engineering - practice makes claude perfect",
+   "excerpt": "HTML · 1,270 stars today — from vibe coding to agentic engineering - practice makes claude perfect",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -534,7 +622,7 @@
    "title": "Zaneris/passenger",
    "url": "https://github.com/Zaneris/passenger",
    "date": "2026-12-16T19:57:29+00:00",
-   "excerpt": "C# · 523 stars today — An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+   "excerpt": "C# · 388 stars today — A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -729,6 +817,22 @@
    "excerpt": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own grocerie…",
    "source": "The Verge AI",
    "category": "Press"
+  },
+  {
+   "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
+   "url": "https://huggingface.co/papers/2612.26861",
+   "date": "2026-12-16T11:05:24+00:00",
+   "excerpt": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually query one general web search engine, although many websites run their own search, which reaches pages that the general engine misses. We propose to use these site search engines for f…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Implicit Neural Tokenizers",
+   "url": "https://huggingface.co/papers/2612.26601",
+   "date": "2026-12-16T08:53:58+00:00",
+   "excerpt": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in DTP and H-Net), INTs are compatible with the architecture…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
   },
   {
    "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
@@ -1214,7 +1318,7 @@
    "title": "openai/plugins",
    "url": "https://github.com/openai/plugins",
    "date": "2026-12-15T21:48:45+00:00",
-   "excerpt": "JavaScript · 620 stars today — OpenAI Plugins",
+   "excerpt": "JavaScript · 1,238 stars today — OpenAI Plugins",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1383,6 +1487,22 @@
    "url": "https://huggingface.co/papers/2612.26079",
    "date": "2026-12-15T19:00:00+00:00",
    "excerpt": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+   "url": "https://huggingface.co/papers/2612.27220",
+   "date": "2026-12-15T19:00:00+00:00",
+   "excerpt": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "NanoRelive: Interactive Video Replay in Real Time",
+   "url": "https://huggingface.co/papers/2612.27224",
+   "date": "2026-12-15T19:00:00+00:00",
+   "excerpt": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and com…",
    "source": "HF Daily Papers",
    "category": "Paper"
   },
@@ -7831,7 +7951,7 @@
    "title": "BitterSecurity/Decepticon",
    "url": "https://github.com/BitterSecurity/Decepticon",
    "date": "2026-12-05T04:26:37+00:00",
-   "excerpt": "Python · 2,614 stars today — Autonomous Hacking Agent for Red Team",
+   "excerpt": "Python · 1,432 stars today — Autonomous Hacking Agent for Red Team",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -7983,7 +8103,7 @@
    "title": "mattpocock/skills",
    "url": "https://github.com/mattpocock/skills",
    "date": "2026-12-04T14:59:53+00:00",
-   "excerpt": "Shell · 1,313 stars today — Skills for Real Engineers. Straight from my .agents directory.",
+   "excerpt": "Shell · 1,341 stars today — Skills for Real Engineers. Straight from my .agents directory.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -8959,7 +9079,7 @@
    "title": "obra/superpowers",
    "url": "https://github.com/obra/superpowers",
    "date": "2026-12-03T05:11:26+00:00",
-   "excerpt": "Shell · 588 stars today — An agentic skills framework & software development methodology that works.",
+   "excerpt": "Shell · 576 stars today — An agentic skills framework & software development methodology that works.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -37522,22 +37642,6 @@
    "excerpt": "The filing also says that the “vast majority” of Character.AI employees who were offered jobs at Disney accepted them. However, this is a stalking horse bid, so another company could come forward with a higher offer.",
    "source": "TechCrunch AI",
    "category": "Press"
-  },
-  {
-   "title": "mlabonne/llm-course",
-   "url": "https://github.com/mlabonne/llm-course",
-   "date": "2026-10-18T11:19:27+00:00",
-   "excerpt": "81 stars today — Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "Comfy-Org/ComfyUI",
-   "url": "https://github.com/Comfy-Org/ComfyUI",
-   "date": "2026-10-18T11:19:27+00:00",
-   "excerpt": "Python · 939 stars today — The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
   }
  ]
 }
