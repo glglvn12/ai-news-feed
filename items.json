@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-18T06:43:50+00:00",
+ "updated": "2026-12-18T13:59:21+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "date": "2026-12-18T13:59:21+00:00",
+   "excerpt": "TypeScript · 812 stars today — Cinematic launch films and motion design from code, directed by your coding agent.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "unitycatalog/unitycatalog",
+   "url": "https://github.com/unitycatalog/unitycatalog",
+   "date": "2026-12-18T13:59:21+00:00",
+   "excerpt": "Java · 137 stars today — Open, Multi-modal Catalog for Data & AI",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "date": "2026-12-18T13:59:21+00:00",
+   "excerpt": "Rust · 16 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "NVIDIA/physicsnemo",
+   "url": "https://github.com/NVIDIA/physicsnemo",
+   "date": "2026-12-18T13:59:21+00:00",
+   "excerpt": "Python · 37 stars today — PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "date": "2026-12-18T13:00:03+00:00",
+   "excerpt": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post publ…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Hermes Agent v1.0.7",
+   "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7",
+   "date": "2026-12-18T07:05:25+00:00",
+   "excerpt": "# Hermes Agent v1.0.7 **Release Date:** December 17, 2026 > Patch release. This tag rolls up the 148 PRs merged since v1.0.6 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. F…",
+   "source": "Hermes Agent",
+   "category": "Lab"
+  },
   {
    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -451,7 +499,7 @@
    "category": "Press"
   },
   {
-   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "title": "Thinking Machines launches its real-time AI model in limited preview",
    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
    "date": "2026-12-18T01:32:25+00:00",
    "excerpt": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
@@ -465,6 +513,14 @@
    "excerpt": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
    "source": "TechCrunch AI",
    "category": "Press"
+  },
+  {
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "date": "2026-12-18T00:00:00+00:00",
+   "excerpt": "",
+   "source": "Hugging Face",
+   "category": "Lab"
   },
   {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -635,7 +691,7 @@
    "category": "Big Tech"
   },
   {
-   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+   "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
    "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
    "date": "2026-12-17T17:00:00+00:00",
    "excerpt": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
@@ -662,7 +718,7 @@
    "title": "google-gemini/gemini-skills",
    "url": "https://github.com/google-gemini/gemini-skills",
    "date": "2026-12-17T15:52:21+00:00",
-   "excerpt": "Python · 265 stars today — Skills for the Gemini API, SDK and model/agent interactions",
+   "excerpt": "Python · 711 stars today — Skills for the Gemini API, SDK and model/agent interactions",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -670,7 +726,7 @@
    "title": "commaai/openpilot",
    "url": "https://github.com/commaai/openpilot",
    "date": "2026-12-17T15:52:21+00:00",
-   "excerpt": "Python · 218 stars today — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "excerpt": "Python · 715 stars today — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -707,10 +763,42 @@
    "category": "Press"
   },
   {
+   "title": "AMoMo: The Future as a Query for World Motion Models",
+   "url": "https://huggingface.co/papers/2612.29449",
+   "date": "2026-12-17T13:59:59+00:00",
+   "excerpt": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the o…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+   "url": "https://huggingface.co/papers/2612.29446",
+   "date": "2026-12-17T13:59:57+00:00",
+   "excerpt": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Joint Discrete Diffusion",
+   "url": "https://huggingface.co/papers/2612.29437",
+   "date": "2026-12-17T13:59:35+00:00",
+   "excerpt": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
    "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
    "url": "https://huggingface.co/papers/2612.29408",
    "date": "2026-12-17T13:54:49+00:00",
    "excerpt": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introd…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+   "url": "https://huggingface.co/papers/2612.29360",
+   "date": "2026-12-17T13:41:32+00:00",
+   "excerpt": "Depth pruning removes whole transformer blocks and then repairs the model. Existing criteria choose the blocks by the damage a removal does before repair. But they cannot tell which of two equally damaging removals repair will undo, because that depends on whether the remaining layers can still lea…",
    "source": "HF Daily Papers",
    "category": "Paper"
   },
@@ -721,6 +809,22 @@
    "excerpt": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institution…",
    "source": "The Verge AI",
    "category": "Press"
+  },
+  {
+   "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+   "url": "https://huggingface.co/papers/2612.29327",
+   "date": "2026-12-17T13:27:25+00:00",
+   "excerpt": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well th…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+   "url": "https://huggingface.co/papers/2612.29300",
+   "date": "2026-12-17T13:13:16+00:00",
+   "excerpt": "About 250 poisoned documents backdoor language models regardless of corpus size, but in that finding the trigger never occurs in clean text. We vary counter-evidence: clean documents in which the trigger is followed by ordinary text. Pretraining models from 70M to 1B parameters from scratch, we rep…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
   },
   {
    "title": "World models and the rise of physical AI for industry",
@@ -763,6 +867,22 @@
    "category": "Lab"
   },
   {
+   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+   "url": "https://huggingface.co/papers/2612.29132",
+   "date": "2026-12-17T11:56:37+00:00",
+   "excerpt": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better impro…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+   "url": "https://huggingface.co/papers/2612.29130",
+   "date": "2026-12-17T11:53:57+00:00",
+   "excerpt": "Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key observation is that…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
    "title": "PEAR-Go: Learning to Use Robots Efficiently",
    "url": "https://huggingface.co/papers/2612.29072",
    "date": "2026-12-17T11:26:37+00:00",
@@ -791,6 +911,38 @@
    "url": "https://huggingface.co/papers/2612.28983",
    "date": "2026-12-17T10:52:42+00:00",
    "excerpt": "Scaling embodied intelligence requires extensive interaction with the physical world, yet collecting robot experiences and repeatedly executing candidate behaviors in real environments remain costly. Generative world models offer a complementary route to scalable interaction, but extending them fro…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+   "url": "https://huggingface.co/papers/2612.28870",
+   "date": "2026-12-17T10:03:22+00:00",
+   "excerpt": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they collide. Our key idea is to construct a compact latent space from a pretrained visual encoder for…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
+   "url": "https://huggingface.co/papers/2612.28819",
+   "date": "2026-12-17T09:41:16+00:00",
+   "excerpt": "Latent chain-of-thought (CoT) reasoning methods train LLMs to reason with continuous latent states, reducing language CoT tokens to a small fixed budget. However, many latent reasoning methods rely solely on outcome-rewarding objectives which mainly supervise whether the latent chain reaches an ans…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+   "url": "https://huggingface.co/papers/2612.28817",
+   "date": "2026-12-17T09:40:56+00:00",
+   "excerpt": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+   "url": "https://huggingface.co/papers/2612.28814",
+   "date": "2026-12-17T09:40:18+00:00",
+   "excerpt": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility, without verifying whether profile claims are supported by user histories or accurately capture the evolution of user i…",
    "source": "HF Daily Papers",
    "category": "Paper"
   },
@@ -1398,7 +1550,7 @@
    "title": "shanraisshan/claude-code-best-practice",
    "url": "https://github.com/shanraisshan/claude-code-best-practice",
    "date": "2026-12-16T19:57:29+00:00",
-   "excerpt": "HTML · 1,265 stars today — from vibe coding to agentic engineering - practice makes claude perfect",
+   "excerpt": "HTML · 1,179 stars today — from vibe coding to agentic engineering - practice makes claude perfect",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -2158,7 +2310,7 @@
    "title": "openai/plugins",
    "url": "https://github.com/openai/plugins",
    "date": "2026-12-15T21:48:45+00:00",
-   "excerpt": "JavaScript · 1,248 stars today — OpenAI Plugins",
+   "excerpt": "JavaScript · 1,117 stars today — OpenAI Plugins",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -8935,7 +9087,7 @@
    "title": "mattpocock/skills",
    "url": "https://github.com/mattpocock/skills",
    "date": "2026-12-04T14:59:53+00:00",
-   "excerpt": "Shell · 1,347 stars today — Skills for Real Engineers. Straight from my .agents directory.",
+   "excerpt": "Shell · 1,242 stars today — Skills for Real Engineers. Straight from my .agents directory.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -9911,7 +10063,7 @@
    "title": "obra/superpowers",
    "url": "https://github.com/obra/superpowers",
    "date": "2026-12-03T05:11:26+00:00",
-   "excerpt": "Shell · 571 stars today — An agentic skills framework & software development methodology that works.",
+   "excerpt": "Shell · 715 stars today — An agentic skills framework & software development methodology that works.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -37849,70 +38001,6 @@
    "date": "2026-10-19T14:30:00+00:00",
    "excerpt": "Today, I’m talking with Illinois Gov. JB Pritzker, who has a lot of thoughts about AI, tech, and privacy. If you’ve been listening to the show, you know that one of my running theories is that those issues are driving a big and maybe kind of unexpected political realignment — and with the midterms…",
    "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "A hacker broke into John Deere and SharkNinja with an army of AI agents",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1013643/ai-agents-hack-john-deere-shark-ninja-cummins",
-   "date": "2026-10-19T13:58:41+00:00",
-   "excerpt": "A hacker broke into more than 100 websites using an army of AI agents that mostly operated on their own, according to findings from the AI security firm Norforge. Though Norforge doesn't name the targets, Reuters reports that the victims included companies like John Deere, SharkNinja, and Cummins.…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Laplace Intelligence red-teams robots and self-driving cars before they hit the real world",
-   "url": "https://techcrunch.com/2026/10/19/laplace-intelligence-red-teams-robots-and-self-driving-cars-before-they-hit-the-real-world/",
-   "date": "2026-10-19T12:30:00+00:00",
-   "excerpt": "University of Michigan spinout Laplace Intelligence uses AI agents and interactive simulation to stress-test robots and self-driving vehicles before deployment. The profitable startup is competing in Startup Battlefield at TechCrunch Disrupt, October 13-15 in San Francisco.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "New course teaches how AI models run on modern accelerators",
-   "url": "https://research.ibm.com/blog/coursera-dataflow-accelerator-architecture-specialization?utm_medium=rss&utm_source=rss",
-   "date": "2026-10-19T12:00:00+00:00",
-   "excerpt": "'Dataflow Architectures for AI' is a 6-course specialization from IBM Research that compares leading accelerator architectures through hands-on labs.",
-   "source": "IBM Research",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Democrats think cracking down on AI could give them an edge",
-   "url": "https://www.theverge.com/policy/1013113/democrats-ai-midterms",
-   "date": "2026-10-19T12:00:00+00:00",
-   "excerpt": "Democrats could win back control of Congress this November, and if they do, they'll need to decide how to approach one of the country's newest and thorniest political issues: AI. Polls predict Democrats will flip at least one chamber of Congress in the midterm elections, which would put committee l…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Advancing coding in low‑resource programming languages",
-   "url": "https://openai.com/index/low-resource-programming-languages",
-   "date": "2026-10-19T12:00:00+00:00",
-   "excerpt": "Learn how OpenAI is improving ChatGPT across low-resource programming languages, with new evaluations for software engineering, SQLite, and COBOL migration.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "headroomlabs-ai/headroom",
-   "url": "https://github.com/headroomlabs-ai/headroom",
-   "date": "2026-10-19T10:53:09+00:00",
-   "excerpt": "Python · 474 stars today — Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "shiyu-coder/Kronos",
-   "url": "https://github.com/shiyu-coder/Kronos",
-   "date": "2026-10-19T10:53:09+00:00",
-   "excerpt": "Python · 76 stars today — Kronos: A Foundation Model for the Language of Financial Markets",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "AI researchers stranded Claude on a virtual desert island. It started to “play.”",
-   "url": "https://www.technologyreview.com/2026/10/19/1147095/ai-stranded-claude-virtual-desert-island-play/",
-   "date": "2026-10-19T09:08:05+00:00",
-   "excerpt": "What do AI agents do if you don’t tell them to do anything? The answer looks a lot like play. Researchers repeatedly stranded them alone on a virtual desert island for 30 hours in an experiment reminiscent of the movies Cast Away or Home Alone. The agents—copies of Claude Opus 4.7 nicknamed Eko—wer…",
-   "source": "MIT Tech Review AI",
    "category": "Press"
   }
  ]
