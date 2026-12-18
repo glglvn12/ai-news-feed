@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-17T20:37:43+00:00",
+ "updated": "2026-12-18T00:45:07+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "date": "2026-12-17T22:51:03+00:00",
+   "excerpt": "",
+   "source": "Hugging Face",
+   "category": "Lab"
+  },
+  {
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "date": "2026-12-17T22:16:36+00:00",
+   "excerpt": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Congress found a guy they’re madder at than Jensen Huang",
+   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+   "date": "2026-12-17T21:56:23+00:00",
+   "excerpt": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Mercor acknowledges customers paused projects after security incident",
+   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "date": "2026-12-17T20:58:38+00:00",
+   "excerpt": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "date": "2026-12-17T20:52:29+00:00",
+   "excerpt": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
   {
    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
@@ -158,7 +198,7 @@
    "title": "google-gemini/gemini-skills",
    "url": "https://github.com/google-gemini/gemini-skills",
    "date": "2026-12-17T15:52:21+00:00",
-   "excerpt": "Python · 242 stars today — Skills for the Gemini API, SDK and model/agent interactions",
+   "excerpt": "Python · 265 stars today — Skills for the Gemini API, SDK and model/agent interactions",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -166,7 +206,7 @@
    "title": "commaai/openpilot",
    "url": "https://github.com/commaai/openpilot",
    "date": "2026-12-17T15:52:21+00:00",
-   "excerpt": "Python · 264 stars today — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "excerpt": "Python · 218 stars today — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -731,6 +771,14 @@
    "category": "Lab"
   },
   {
+   "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
+   "url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+   "date": "2026-12-17T00:00:00+00:00",
+   "excerpt": "Mixture-of-Experts (MoE) models are increasingly deployed alongside Speculative Decoding (SD) to accelerate inference, but combining the two is challenging. SD improves the inference speed of dense models by verifying groups of tokens in parallel. However, the inference speedup for SD with MoEs dep…",
+   "source": "Apple Machine Learning Research",
+   "category": "Big Tech"
+  },
+  {
    "title": "Hermes Agent v1.0.6",
    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6",
    "date": "2026-12-16T23:03:13+00:00",
@@ -798,7 +846,7 @@
    "title": "shanraisshan/claude-code-best-practice",
    "url": "https://github.com/shanraisshan/claude-code-best-practice",
    "date": "2026-12-16T19:57:29+00:00",
-   "excerpt": "HTML · 1,270 stars today — from vibe coding to agentic engineering - practice makes claude perfect",
+   "excerpt": "HTML · 1,265 stars today — from vibe coding to agentic engineering - practice makes claude perfect",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -806,7 +854,7 @@
    "title": "Zaneris/passenger",
    "url": "https://github.com/Zaneris/passenger",
    "date": "2026-12-16T19:57:29+00:00",
-   "excerpt": "C# · 388 stars today — A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+   "excerpt": "C# · 386 stars today — A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1515,10 +1563,18 @@
    "category": "Press"
   },
   {
+   "title": "Tensor Restriction and Next-Token Response in Power Law Graph Attention",
+   "url": "https://huggingface.co/papers/2612.25854",
+   "date": "2026-12-15T23:09:21+00:00",
+   "excerpt": "Power Law Graph Attention forms a query Gram matrix by contracting the token index. We use OpenAI's Euclidean and arithmetic tensor geometries to study how to recover X^T Y from the polarized Gram map for matrices with sge 2 rows and dge 3 columns. For regrouped N-fold tensor powers with Nge 1, the…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
    "title": "openai/plugins",
    "url": "https://github.com/openai/plugins",
    "date": "2026-12-15T21:48:45+00:00",
-   "excerpt": "JavaScript · 1,238 stars today — OpenAI Plugins",
+   "excerpt": "JavaScript · 1,248 stars today — OpenAI Plugins",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -8151,7 +8207,7 @@
    "title": "BitterSecurity/Decepticon",
    "url": "https://github.com/BitterSecurity/Decepticon",
    "date": "2026-12-05T04:26:37+00:00",
-   "excerpt": "Python · 1,432 stars today — Autonomous Hacking Agent for Red Team",
+   "excerpt": "Python · 1,419 stars today — Autonomous Hacking Agent for Red Team",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -8303,7 +8359,7 @@
    "title": "mattpocock/skills",
    "url": "https://github.com/mattpocock/skills",
    "date": "2026-12-04T14:59:53+00:00",
-   "excerpt": "Shell · 1,341 stars today — Skills for Real Engineers. Straight from my .agents directory.",
+   "excerpt": "Shell · 1,347 stars today — Skills for Real Engineers. Straight from my .agents directory.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -9279,7 +9335,7 @@
    "title": "obra/superpowers",
    "url": "https://github.com/obra/superpowers",
    "date": "2026-12-03T05:11:26+00:00",
-   "excerpt": "Shell · 576 stars today — An agentic skills framework & software development methodology that works.",
+   "excerpt": "Shell · 571 stars today — An agentic skills framework & software development methodology that works.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -37514,14 +37570,6 @@
    "excerpt": "arXiv:2610.23284v1 Announce Type: cross Abstract: Every study of why LLM agents fail begins by labelling traces by hand, and every such study builds its own throwaway tool. Observability platforms record agent traces but offer no structured labelling; annotation tools label text but have no notion…",
    "source": "arXiv cs.CL",
    "category": "Paper"
-  },
-  {
-   "title": "TorchNeuron: running HF models on AWS Trainium is easier than ever",
-   "url": "https://huggingface.co/blog/hf-torchneuron",
-   "date": "2026-10-19T00:00:00+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
   }
  ]
 }
