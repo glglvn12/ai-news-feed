@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-19T19:09:15+00:00",
+ "updated": "2026-12-19T22:16:58+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "date": "2026-12-19T20:43:28+00:00",
+   "excerpt": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "date": "2026-12-19T20:05:57+00:00",
+   "excerpt": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
   {
    "title": "sickn33/agentic-awesome-skills",
    "url": "https://github.com/sickn33/agentic-awesome-skills",
@@ -37130,278 +37146,6 @@
    "excerpt": "Before you share the Netflix documentary \"AI Gone Rogue,\" take note. Clem Delangue, Hugging Face's co-founder who is featured in the film, says it went \"full doomer mode\" and isn't accurate.",
    "source": "TechCrunch AI",
    "category": "Press"
-  },
-  {
-   "title": "Google’s more personalized Gemini AI is heading to your car",
-   "url": "https://www.theverge.com/tech/1014999/google-gemini-ai-cars-android-auto",
-   "date": "2026-10-20T22:11:34+00:00",
-   "excerpt": "Google is bringing Personal Intelligence to Gemini AI in your car. With this update, Gemini in Android Auto and cars with Google built-in can tap into your information across Google apps, including Gmail, Calendar, Maps, Photos, YouTube, and Search. As an example, Google says you can ask Gemini abo…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Anthropic’s cloud partnerships are getting messy",
-   "url": "https://techcrunch.com/2026/10/20/anthropics-cloud-partnerships-are-getting-messy/",
-   "date": "2026-10-20T21:25:22+00:00",
-   "excerpt": "Anthropic is reportedly struggling to secure enough compute from cloud providers that increasingly view it as a competitor, even as its infrastructure spending balloons ahead of a planned November IPO.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "SpaceX’s AI business is beating expectations",
-   "url": "https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/",
-   "date": "2026-10-20T20:40:41+00:00",
-   "excerpt": "SpaceX hit profitability in the third quarter, with net income of $4.4 billion. AI was the engine.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "OpenAI acquires startup Orchestra Bio⁠ to beef up its biotech business",
-   "url": "https://techcrunch.com/2026/10/20/openai-acquires-startup-orchestra-bio%e2%81%a0-to-beef-up-its-biotech-business/",
-   "date": "2026-10-20T20:35:10+00:00",
-   "excerpt": "OpenAI says it's adding Orchestra's team and technology to work on Rosalind, its AI model for life sciences research, and to its related Rosalind Workbench tool, a harness that aims to help researchers plan experiments and analyze results.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "From VLM Planners to Robotic Agents: Self-Evolving Harnesses for History-Dependent Manipulation",
-   "url": "https://huggingface.co/papers/2610.29560",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Vision-language-action (VLA) models achieve strong performance across embodied manipulation tasks by unifying visual understanding, language conditioning, and action generation. However, long-horizon tasks can involve non-Markovian dependencies: successful decisions may require retaining task progr…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "PACE: Periodic and Channel-Aligned Encoding of Four-Bit Recurrent States",
-   "url": "https://huggingface.co/papers/2610.29545",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Linear-attention language models keep their context in a recurrent state of fixed size, where an inference system stores one copy of this state for every sequence it decodes at the same time. Storing the state at lower precision therefore lets more sequences share an accelerator. Existing state qua…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "RealMe: Immersive Volumetric Video from Minimal Captures",
-   "url": "https://huggingface.co/papers/2610.30023",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "This paper addresses the problem of creating immersive volumetric videos from sparse and low-resolution capture resources. Conventional dense multi-view reconstruction methods can produce high-quality volumetric videos, but their reliance on costly capture setups makes them impractical in real-worl…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Think Harder Where It Matters: Item-Level Adaptive Recursion for Sequential Recommendation",
-   "url": "https://huggingface.co/papers/2610.30128",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Existing sequential recommenders usually allocate a fixed computational budget to every item in a user's interaction history, regardless of the item's contribution to the final prediction. We challenge this de facto design with two diagnostic findings. (1) Non-uniform computational need: items with…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Multimodal Embodied Agents: A Unified Capability-centric Perspective from Computer-Use to Robot-Use",
-   "url": "https://huggingface.co/papers/2610.30108",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Multimodal agents (MMAs) sustain interaction through reasoning, memory, tools, and feedback, most visibly as computer-use agents, while robotic systems (RSs) couple sensing and actuation under physical dynamics. We define multimodal embodied agents (MMEAs) as goal-directed systems that couple multi…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "DONIC: Generalist Dexterous Bimanual Tracking Control from Human Demonstrations",
-   "url": "https://huggingface.co/papers/2610.29997",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Despite recent progress in dexterous reference tracking, existing models focus primarily on single-hand manipulation and a limited range of interactions, leaving the bimanual dexterous behaviors common in real life unaddressed. The scarcity of contact-rich bimanual manipulation data and the increas…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "SpatialBrain: Spatial Intelligence Growing from Experience",
-   "url": "https://huggingface.co/papers/2610.29317",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Spatial reasoning requires more than access to geometric tools: a reasoner must decide when direct observation is sufficient and when to reconstruct, measure, or change reference frames. We present SpatialBrain, a framework that retains experience about these decisions while keeping its vision-lang…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "TraceForge: Distilling with Your Own Thinking",
-   "url": "https://huggingface.co/papers/2610.29680",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Using an LLM to generate training data for another is among the most general ways to train one, and it remains common practice. Some frontier teams have closed that route for their own models: what comes back is an answer, or a short summary, without the detailed reasoning trace behind it. That is…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Evolving with Open Worlds: Towards Recursive Self-Improvement for Future Forecasting",
-   "url": "https://huggingface.co/papers/2610.29784",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Most contemporary artificial intelligence (AI) systems are released with frozen parameters and improve through external updates, whereas an ideal system would keep improving from its own experience, a capacity we call recursive self-improvement (RSI). Yet studying RSI requires an environment that i…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Agentic World Action Models",
-   "url": "https://huggingface.co/papers/2610.30136",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Recent world action models provide visual foresight and future prediction for robot manipulation, but lack explicit mechanisms for compositional skill reuse. Agentic robotics combines code-based planning and reasoning with reusable skills, but often lacks predictive grounding in physical dynamics.…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "CulturalRiddles: A Multicultural Benchmark of Riddles",
-   "url": "https://huggingface.co/papers/2610.29968",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "As LLMs expand their language coverage, evaluating how well they understand and represent diverse cultures becomes increasingly important. However, many benchmarks remain English-centric, with limited cultural coverage and a focus on factual knowledge over its application in real-world cultural con…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Memory-Centric Continual Learning for AI Agents",
-   "url": "https://huggingface.co/papers/2610.29357",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Autonomous agents powered by foundation models can reason, plan, and use tools, but their fixed weights and context limits hinder sustained learning from experience over long-term deployment. While external memory systems attempt to bridge this gap, they mostly act as passive retrieval caches, eval…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Sparsity Should Be ALLOTted by Output: Training-Free Allocation of Block-Sparse Attention for Video Diffusion Transformers",
-   "url": "https://huggingface.co/papers/2610.29441",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Full 3D attention is costly in video Diffusion Transformers. Block-sparse attention reduces this cost by computing only selected attention blocks. However, existing methods either overlook the potential to optimize sparsity allocation or rely on heuristic rules or local metrics to guide it. In this…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Looking Ahead: Modeling Future Evolution in Autoregressive Video Generation",
-   "url": "https://huggingface.co/papers/2610.29989",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Autoregressive video diffusion models generate videos chunk by chunk, yet producing plausible continuations does not guarantee that they capture how scenes evolve. Under teacher forcing, strong temporal redundancy may allow local visual continuity to serve as a shortcut for current-chunk denoising,…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "RubatoCodec: Budgeted Adaptive Speech Tokenization with Streaming Decoding",
-   "url": "https://huggingface.co/papers/2610.29434",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Neural speech codecs provide discrete tokens for speech generation. Lower frame rates shorten token sequences, but each token must then carry more linguistic and acoustic information. Variable-frame-rate codecs address this trade-off by adapting token allocation to speech content, but threshold-bas…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "ALPS: Visual State Encoders for World Models",
-   "url": "https://huggingface.co/papers/2610.30120",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "World models turn visual representations into predictions and actions. We argue that their visual foundation should combine physical-state information, native language alignment, and pixel reconstruction, so that a single representation can support prediction, instruction, and inspection. However,…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "VX-One: Typed, Calibrated Decision Heads for Real-Time Perimeter Triage - An empirical study of unknown-attack honesty, cascade gray zones, and calibration under drift",
-   "url": "https://huggingface.co/papers/2610.30090",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Perimeter triage faces a latency/semantics trade-off: signature engines are fast and format-safe but blind to unseen attacks, while generative models are semantic but slow and produce unparseable output. In late 2026 a class of commercial System One decision models (TypeSafe Jev; Microsoft-Decision…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Harness Scaling for Generalizable Agentic Reinforcement Learning",
-   "url": "https://huggingface.co/papers/2610.29458",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Agent harnesses have become a central component of modern agentic systems, shaping how models use tools, manage context, and coordinate long-horizon interaction. Realizing the benefits of these harnesses depends on how effectively the underlying model can make use of them, motivating reinforcement…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Retrieval Augmented Generation Compositionality",
-   "url": "https://huggingface.co/papers/2610.29722",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Retrieval Augmented Generation (RAG) grounds large language models in external knowledge. Modern pipelines combine embedding, chunking, retrieval, reranking, query augmentation, context compression, and agentic verification, yet these techniques are typically evaluated one at a time. It remains unc…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Looped Uniform Diffusion Language Models",
-   "url": "https://huggingface.co/papers/2610.30066",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Uniform diffusion language models (UDLMs) generate text by iteratively denoising sequences of ordinary vocabulary tokens, any of which may be corrupted and subsequently revised. During training, UDLMs must denoise from a context that may itself be unreliable, whereas masked diffusion language model…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Quant-Arena: Benchmarking LLM Agents for Quantitative Trading Research",
-   "url": "https://huggingface.co/papers/2610.30113",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Quantitative research is an iterative loop: a researcher proposes a market hypothesis, implements it as an executable signal, tests it on historical data, and decides what to keep. Existing benchmarks score formulas, code, or individual trading decisions, leaving open whether large language models…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "ToM2Vec: Continuous Theory-of-Mind Tokens for Multi-Agent Coordination",
-   "url": "https://huggingface.co/papers/2610.29934",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Forming an accurate theory-of-mind (ToM) is key to successful multi-agent collaboration and requires reasoning under uncertainty to capture multiple possible partner states. This is hard to do in the text representation space native to large language model (LLM) agents, which more easily describe a…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "FrontierCS 2: A Benchmark for Computer Science R&D",
-   "url": "https://huggingface.co/papers/2610.29932",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Can LLM agents make contributions to frontier computer science R&D? We introduce FrontierCS 2, a benchmark of 48 open-ended tasks. We take a paper and the code its authors released and delete the paper's contribution. The deleted code becomes the human reference that sets the bar. Earlier open-ende…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Self-Distilling Future Video Representations for World Action Models",
-   "url": "https://huggingface.co/papers/2610.30320",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "World Action Models (WAMs) have emerged as a promising approach to learning generalist robot policies using rich spatiotemporal priors from pre-trained video diffusion models. A recent line of WAMs improves inference efficiency by conditioning a separate action decoder on intermediate future video…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Toward Recursive Self-Improvement in Physical AI",
-   "url": "https://huggingface.co/papers/2610.29677",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Recursive self-improvement (RSI) describes a system that improves not only its behavior but also the process by which it improves. Recent digital agents test this idea by rewriting their own code and checking each version with executable tests. Bringing these mechanisms into the physical world requ…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Foundation4D: Towards a unified perception and reconstruction model for autonomous vehicles",
-   "url": "https://huggingface.co/papers/2610.30340",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "We introduce Foundation4D, a unified feed-forward model for geometry estimation, 3D detection, semantic occupancy, and Gaussian reconstruction from multi-camera driving video. A shared backbone uses factorized spatiotemporal attention to efficiently combine observations across cameras and time. Our…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "LaLa-World: Scaling Latent World Models with Natural Language Actions",
-   "url": "https://huggingface.co/papers/2610.27851",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "This paper shows that JEPA-style latent world models (LWMs) can learn across diverse domains and data sources by adopting the language-conditioned interface of video generation models. We establish this approach as an effective and efficient basis for planning with imagination and downstream policy…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "SplatLab: Autonomous Scientific Discovery for 3DGS Research",
-   "url": "https://huggingface.co/papers/2610.30468",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Reproducing a published 3DGS paper takes weeks of expert engineering before any extension can be proposed. Prior autonomous-research systems read papers, draft hypotheses, and write code, but are limited by short fixed templates, low executability, and weak traceability, and none has been demonstra…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Agent Mosaic: Recognizing Confidentiality Leaks in Agentic LLM Systems",
-   "url": "https://huggingface.co/papers/2610.30418",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Modern LLM agents can retrieve information from accessible documents, and then disclose a sensitive conclusion assembled from them. This mosaic effect creates a critical risk for agents operating over confidential data. We quantify its realization with 30 synthetic cybersecurity, medical, and milit…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "TARSphere: A Robot-Oriented Full-Stack Framework for Long-Horizon Embodied Agents in Evolving Physical and Social Environments",
-   "url": "https://huggingface.co/papers/2610.30043",
-   "date": "2026-10-20T20:00:00+00:00",
-   "excerpt": "Robots must act under physical and social constraints while adapting to changes in their environment and human needs. Existing embodied-agent systems often focus on specified goals or abstract execution into symbolic actions, limiting evaluation in an evolving world. We introduce TARSphere, a robot…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
   }
  ]
 }
