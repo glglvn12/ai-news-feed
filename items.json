@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T22:52:25+00:00",
+ "updated": "2026-12-19T02:17:25+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "date": "2026-12-18T23:43:27+00:00",
+   "excerpt": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "date": "2026-12-18T23:04:08+00:00",
+   "excerpt": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature init…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
   {
    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
@@ -86,7 +102,7 @@
    "title": "Leonxlnx/cinetic",
    "url": "https://github.com/Leonxlnx/cinetic",
    "date": "2026-12-18T13:59:21+00:00",
-   "excerpt": "TypeScript · 768 stars today — Cinematic launch films and motion design from code, directed by your coding agent.",
+   "excerpt": "TypeScript · 677 stars today — Cinematic launch films and motion design from code, directed by your coding agent.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -94,7 +110,7 @@
    "title": "unitycatalog/unitycatalog",
    "url": "https://github.com/unitycatalog/unitycatalog",
    "date": "2026-12-18T13:59:21+00:00",
-   "excerpt": "Java · 112 stars today — Open, Multi-modal Catalog for Data & AI",
+   "excerpt": "Java · 68 stars today — Open, Multi-modal Catalog for Data & AI",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -102,7 +118,7 @@
    "title": "fastrepl/anarlog",
    "url": "https://github.com/fastrepl/anarlog",
    "date": "2026-12-18T13:59:21+00:00",
-   "excerpt": "Rust · 16 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "excerpt": "Rust · 24 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -110,7 +126,7 @@
    "title": "NVIDIA/physicsnemo",
    "url": "https://github.com/NVIDIA/physicsnemo",
    "date": "2026-12-18T13:59:21+00:00",
-   "excerpt": "Python · 37 stars today — PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+   "excerpt": "Python · 38 stars today — PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -651,6 +667,22 @@
    "category": "Major Lab"
   },
   {
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "date": "2026-12-18T00:00:00+00:00",
+   "excerpt": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "source": "OpenAI",
+   "category": "Major Lab"
+  },
+  {
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "date": "2026-12-18T00:00:00+00:00",
+   "excerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "source": "OpenAI",
+   "category": "Major Lab"
+  },
+  {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
    "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
    "date": "2026-12-17T22:51:03+00:00",
@@ -766,7 +798,7 @@
    "title": "Claude will now let you trigger tasks and write emails by voice",
    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
    "date": "2026-12-17T18:00:08+00:00",
-   "excerpt": "Claude can also now live translate a conversation with another person",
+   "excerpt": "Claude can also now live translate a conversation with another person.",
    "source": "TechCrunch AI",
    "category": "Press"
   },
@@ -846,7 +878,7 @@
    "title": "google-gemini/gemini-skills",
    "url": "https://github.com/google-gemini/gemini-skills",
    "date": "2026-12-17T15:52:21+00:00",
-   "excerpt": "Python · 711 stars today — Skills for the Gemini API, SDK and model/agent interactions",
+   "excerpt": "Python · 718 stars today — Skills for the Gemini API, SDK and model/agent interactions",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -854,7 +886,7 @@
    "title": "commaai/openpilot",
    "url": "https://github.com/commaai/openpilot",
    "date": "2026-12-17T15:52:21+00:00",
-   "excerpt": "Python · 715 stars today — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "excerpt": "Python · 719 stars today — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1694,7 +1726,7 @@
    "title": "shanraisshan/claude-code-best-practice",
    "url": "https://github.com/shanraisshan/claude-code-best-practice",
    "date": "2026-12-16T19:57:29+00:00",
-   "excerpt": "HTML · 1,179 stars today — from vibe coding to agentic engineering - practice makes claude perfect",
+   "excerpt": "HTML · 1,184 stars today — from vibe coding to agentic engineering - practice makes claude perfect",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -2454,7 +2486,7 @@
    "title": "openai/plugins",
    "url": "https://github.com/openai/plugins",
    "date": "2026-12-15T21:48:45+00:00",
-   "excerpt": "JavaScript · 1,117 stars today — OpenAI Plugins",
+   "excerpt": "JavaScript · 1,136 stars today — OpenAI Plugins",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -9239,7 +9271,7 @@
    "title": "mattpocock/skills",
    "url": "https://github.com/mattpocock/skills",
    "date": "2026-12-04T14:59:53+00:00",
-   "excerpt": "Shell · 1,242 stars today — Skills for Real Engineers. Straight from my .agents directory.",
+   "excerpt": "Shell · 1,243 stars today — Skills for Real Engineers. Straight from my .agents directory.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -10215,7 +10247,7 @@
    "title": "obra/superpowers",
    "url": "https://github.com/obra/superpowers",
    "date": "2026-12-03T05:11:26+00:00",
-   "excerpt": "Shell · 715 stars today — An agentic skills framework & software development methodology that works.",
+   "excerpt": "Shell · 712 stars today — An agentic skills framework & software development methodology that works.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -37754,62 +37786,6 @@
    "excerpt": "arXiv:2610.24873v1 Announce Type: new Abstract: Can one sentence manipulate an agent's belief by targeting a single implicit warrant linking evidence to a conclusion? In this paper, we introduce the one-relation attack (ORA), a novel cognitive attack on this inferential relation. ORA localizes a cr…",
    "source": "arXiv cs.AI",
    "category": "Paper"
-  },
-  {
-   "title": "Mamdani says feds have abdicated on AI, urges New Yorkers to push back",
-   "url": "https://techcrunch.com/2026/10/19/mamdani-says-feds-have-abdicated-on-ai-urges-new-yorkers-to-push-back/",
-   "date": "2026-10-20T01:27:03+00:00",
-   "excerpt": "Mayor Zohran Mamdani said Monday night that New Yorkers must resist the narrative that an AI takeover is inevitable and demand regulations that protect the public and put power back in their hands.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms",
-   "url": "https://huggingface.co/blog/anylanguagemodel-1-0",
-   "date": "2026-10-20T00:00:00+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "MPS in PyTorch 2.15",
-   "url": "https://huggingface.co/blog/mps-pytorch-2-15",
-   "date": "2026-10-20T00:00:00+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "OpenAI acquires Orchestra Bio",
-   "url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
-   "date": "2026-10-20T00:00:00+00:00",
-   "excerpt": "OpenAI is acquiring Orchestra Bio to bring AI-powered operations to life sciences R&D, helping biopharma teams accelerate drug development and advance new treatments.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "How Claude designed protein binders against scorpion neurotoxins",
-   "url": "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design",
-   "date": "2026-10-20T00:00:00+00:00",
-   "excerpt": "We asked an internal research Claude model to design minibinders (small proteins that attach tightly to a target) against scorpion neurotoxins.",
-   "source": "Anthropic Research",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
-   "url": "https://huggingface.co/blog/hf-torchtpu",
-   "date": "2026-10-20T00:00:00+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "Nscale and Anthropic are reportedly in talks for yet another $45B compute deal",
-   "url": "https://techcrunch.com/2026/10/19/nscale-and-anthropic-are-reportedly-in-talks-for-yet-another-45-billion-compute-deal/",
-   "date": "2026-10-19T23:39:38+00:00",
-   "excerpt": "If the deal goes through, it would be the latest in a long string of giant compute deals Anthropic has struck over the past year.",
-   "source": "TechCrunch AI",
-   "category": "Press"
   }
  ]
 }
