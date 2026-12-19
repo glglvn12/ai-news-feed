@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-19T08:11:07+00:00",
+ "updated": "2026-12-19T14:18:08+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "google/GNM",
+   "url": "https://github.com/google/GNM",
+   "date": "2026-12-19T14:18:08+00:00",
+   "excerpt": "Python · 329 stars today — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "HiveForensics-AI/knolo-core",
+   "url": "https://github.com/HiveForensics-AI/knolo-core",
+   "date": "2026-12-19T14:18:08+00:00",
+   "excerpt": "JavaScript · 12 stars today — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "antirez/ds4",
+   "url": "https://github.com/antirez/ds4",
+   "date": "2026-12-19T14:18:08+00:00",
+   "excerpt": "C · 75 stars today — DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "0x4m4/hexstrike-ai",
+   "url": "https://github.com/0x4m4/hexstrike-ai",
+   "date": "2026-12-19T14:18:08+00:00",
+   "excerpt": "Python · 654 stars today — HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-w…",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "HKUDS/Vibe-Trading",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "date": "2026-12-19T14:18:08+00:00",
+   "excerpt": "Python · 62 stars today — \"Vibe-Trading: Your Personal Trading Agent\"",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "Our favorite Installer things of 2026",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "date": "2026-12-19T13:00:00+00:00",
+   "excerpt": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
   {
    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -102,7 +150,7 @@
    "title": "Leonxlnx/cinetic",
    "url": "https://github.com/Leonxlnx/cinetic",
    "date": "2026-12-18T13:59:21+00:00",
-   "excerpt": "TypeScript · 677 stars today — Cinematic launch films and motion design from code, directed by your coding agent.",
+   "excerpt": "TypeScript · 1,319 stars today — Cinematic launch films and motion design from code, directed by your coding agent.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -118,7 +166,7 @@
    "title": "fastrepl/anarlog",
    "url": "https://github.com/fastrepl/anarlog",
    "date": "2026-12-18T13:59:21+00:00",
-   "excerpt": "Rust · 24 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "excerpt": "Rust · 598 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -126,7 +174,7 @@
    "title": "NVIDIA/physicsnemo",
    "url": "https://github.com/NVIDIA/physicsnemo",
    "date": "2026-12-18T13:59:21+00:00",
-   "excerpt": "Python · 38 stars today — PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+   "excerpt": "Python · 305 stars today — PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -886,7 +934,7 @@
    "title": "google-gemini/gemini-skills",
    "url": "https://github.com/google-gemini/gemini-skills",
    "date": "2026-12-17T15:52:21+00:00",
-   "excerpt": "Python · 718 stars today — Skills for the Gemini API, SDK and model/agent interactions",
+   "excerpt": "Python · 464 stars today — Skills for the Gemini API, SDK and model/agent interactions",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -894,7 +942,7 @@
    "title": "commaai/openpilot",
    "url": "https://github.com/commaai/openpilot",
    "date": "2026-12-17T15:52:21+00:00",
-   "excerpt": "Python · 719 stars today — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "excerpt": "Python · 383 stars today — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -9279,7 +9327,7 @@
    "title": "mattpocock/skills",
    "url": "https://github.com/mattpocock/skills",
    "date": "2026-12-04T14:59:53+00:00",
-   "excerpt": "Shell · 1,243 stars today — Skills for Real Engineers. Straight from my .agents directory.",
+   "excerpt": "Shell · 1,170 stars today — Skills for Real Engineers. Straight from my .agents directory.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -37441,126 +37489,6 @@
    "date": "2026-10-20T14:18:37+00:00",
    "excerpt": "Spotify says it has removed more than 50 million songs considered AI-generated slop or spam from user recommendations over the past year. That's according to an announcement on Tuesday that says Spotify has also made changes to its recommendation system to highlight more music made by human artists…",
    "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Figma co-founder Dylan Field thinks MCP is not a perfect protocol",
-   "url": "https://techcrunch.com/2026/10/20/figma-co-founder-dylan-field-thinks-mcp-is-not-a-perfect-protocol/",
-   "date": "2026-10-20T14:13:32+00:00",
-   "excerpt": "Figma said it plans to support as many standards as possible without exposing all of its data.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Graphify-Labs/graphify",
-   "url": "https://github.com/Graphify-Labs/graphify",
-   "date": "2026-10-20T13:38:06+00:00",
-   "excerpt": "Python · 1,408 stars today — Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "YuJunZhiXue/dsh-purge",
-   "url": "https://github.com/YuJunZhiXue/dsh-purge",
-   "date": "2026-10-20T13:38:06+00:00",
-   "excerpt": "JavaScript · 1,168 stars today — DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "sickn33/agentic-awesome-skills",
-   "url": "https://github.com/sickn33/agentic-awesome-skills",
-   "date": "2026-10-20T13:38:06+00:00",
-   "excerpt": "Python · 83 stars today — AAS Core is the local, agent-first control plane for complete catalog discovery, agent-owned selection, stack validation, and planning, backed by 2,600+ agentic skills. Includes CLI, local MCP, catalog, plugins, and Workbench.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "vllm-project/vllm",
-   "url": "https://github.com/vllm-project/vllm",
-   "date": "2026-10-20T13:38:06+00:00",
-   "excerpt": "Python · 441 stars today — A high-throughput and memory-efficient inference and serving engine for LLMs",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "US orders federal agencies to remove China’s DeepSeek AI from their systems",
-   "url": "https://techcrunch.com/2026/10/20/us-orders-federal-agencies-to-remove-chinas-deepseek-ai-from-their-systems/",
-   "date": "2026-10-20T13:07:24+00:00",
-   "excerpt": "The U.S. has ordered federal civilian agencies to remove DeepSeek products and third-party services built using its technology, citing national security concerns.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Adobe Lightroom mobile can now open closed eyes in photos with a simple tap",
-   "url": "https://www.theverge.com/tech/1014246/adobe-lightroom-mobile-ai-quick-action-open-eyes-closed-blink-repair",
-   "date": "2026-10-20T13:06:44+00:00",
-   "excerpt": "Adobe announced yesterday that the mobile version of Lightroom, available for iOS, iPadOS, and Android, can now open closed eyes in photos using generative AI with just a single tap. When the app detects a person, or a group of people, have their eyes closed in a photo it will automatically present…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Eka is worth $1.45B thanks to a physical AI model that has experts raving",
-   "url": "https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/",
-   "date": "2026-10-20T13:00:00+00:00",
-   "excerpt": "Eka Robotics may be the first robotic arm that is actually good at picking up a wide range of objects, and it is so smooth and human-like, it is wowing the industry.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Voxtral 3",
-   "url": "https://mistral.ai/news/voxtral-3/",
-   "date": "2026-10-20T12:00:22+00:00",
-   "excerpt": "Voxtral 3: Mistral's voice agent SDK for real-time speech in 50+ languages, accurate transcription, emotional TTS, deep tool use.",
-   "source": "Mistral",
-   "category": "Lab"
-  },
-  {
-   "title": "llm-d 1.0 hardens open-source AI inference for production",
-   "url": "https://research.ibm.com/blog/llmd-1-0-is-ready-for-production-inference-serving?utm_medium=rss&utm_source=rss",
-   "date": "2026-10-20T12:00:00+00:00",
-   "excerpt": "The distributed inference framework makes serving large models on your own infrastructure reliable and affordable for the agentic era.",
-   "source": "IBM Research",
-   "category": "Big Tech"
-  },
-  {
-   "title": "AI adoption by industry shows what other sectors can learn",
-   "url": "https://www.technologyreview.com/2026/10/20/1145423/ai-adoption-by-industry-shows-what-other-sectors-can-learn/",
-   "date": "2026-10-20T12:00:00+00:00",
-   "excerpt": "The current narrative around artificial intelligence in the workplace is largely driven by Silicon Valley. But treating the tech sector as an island misses the actual trends in technology adoption–tech is just the first industry in line. As generative AI and automation tools mature, the shifts curr…",
-   "source": "MIT Tech Review AI",
-   "category": "Press"
-  },
-  {
-   "title": "Otter AI raises $320M from General Catalyst’s growth fund for its meeting tool",
-   "url": "https://techcrunch.com/2026/10/20/otter-ai-raises-320-million-from-general-catalysts-growth-fund-for-its-meeting-tool/",
-   "date": "2026-10-20T11:00:00+00:00",
-   "excerpt": "Otter.ai said that it will use these funds for enterprise growth, go-to-market strategy, international expansion, and product innovation.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Yelp can now call on your behalf to check wait times at a restaurant",
-   "url": "https://techcrunch.com/2026/10/20/yelp-can-now-call-on-your-behalf-to-check-wait-times-at-a-restaurant/",
-   "date": "2026-10-20T11:00:00+00:00",
-   "excerpt": "Yelp is embedding numerous new AI features into its app that can do everything from call to check on restaurant wait times to create personalized recommendations that remember your preferences.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Franchisee reconciles cash in 94% less time with ChatGPT Work",
-   "url": "https://openai.com/index/ted-taylor-restaurant",
-   "date": "2026-10-20T10:00:00+00:00",
-   "excerpt": "An independent Schlotzsky’s and Cinnabon franchisee cut menu repricing time by 95% and built a workflow that could free up $100K in cash flow.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "A visit to Samsung’s massive new semiconductor hub",
-   "url": "https://www.technologyreview.com/2026/10/20/1145916/dispatch-visit-to-samsung-massive-new-semiconductor-hub/",
-   "date": "2026-10-20T09:00:00+00:00",
-   "excerpt": "Generative AI models run on powerful chips known as GPUs, which depend on stacks of specialized memory chips packaged with the processor. To meet growing demand for memory, Samsung is building a massive new semiconductor manufacturing complex in Pyeongtaek, South Korea. Three fabs already operate a…",
-   "source": "MIT Tech Review AI",
    "category": "Press"
   }
  ]
