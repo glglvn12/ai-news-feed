@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-19T14:18:08+00:00",
+ "updated": "2026-12-19T19:09:15+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "date": "2026-12-19T19:09:15+00:00",
+   "excerpt": "Python · 83 stars today — 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "The year AI got better, and the backlash got worse",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "date": "2026-12-19T15:00:00+00:00",
+   "excerpt": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
   {
    "title": "google/GNM",
    "url": "https://github.com/google/GNM",
@@ -22,7 +38,7 @@
    "title": "antirez/ds4",
    "url": "https://github.com/antirez/ds4",
    "date": "2026-12-19T14:18:08+00:00",
-   "excerpt": "C · 75 stars today — DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+   "excerpt": "C · 95 stars today — DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -30,7 +46,7 @@
    "title": "0x4m4/hexstrike-ai",
    "url": "https://github.com/0x4m4/hexstrike-ai",
    "date": "2026-12-19T14:18:08+00:00",
-   "excerpt": "Python · 654 stars today — HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-w…",
+   "excerpt": "Python · 334 stars today — HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-w…",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -38,9 +54,17 @@
    "title": "HKUDS/Vibe-Trading",
    "url": "https://github.com/HKUDS/Vibe-Trading",
    "date": "2026-12-19T14:18:08+00:00",
-   "excerpt": "Python · 62 stars today — \"Vibe-Trading: Your Personal Trading Agent\"",
+   "excerpt": "Python · 241 stars today — \"Vibe-Trading: Your Personal Trading Agent\"",
    "source": "GitHub Trending",
    "category": "GitHub"
+  },
+  {
+   "title": "Of course AI can’t make GTA VI",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "date": "2026-12-19T14:00:00+00:00",
+   "excerpt": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make…",
+   "source": "The Verge AI",
+   "category": "Press"
   },
   {
    "title": "Our favorite Installer things of 2026",
@@ -37378,118 +37402,6 @@
    "excerpt": "Robots must act under physical and social constraints while adapting to changes in their environment and human needs. Existing embodied-agent systems often focus on specified goals or abstract execution into symbolic actions, limiting evaluation in an evolving world. We introduce TARSphere, a robot…",
    "source": "HF Daily Papers",
    "category": "Paper"
-  },
-  {
-   "title": "Google has joined Amazon in attacking Nvidia’s stronghold with AI app developers",
-   "url": "https://techcrunch.com/2026/10/20/google-has-joined-amazon-in-attacking-nvidias-stronghold-with-ai-app-developers/",
-   "date": "2026-10-20T18:38:24+00:00",
-   "excerpt": "Google has joined Amazon in releasing a developer tool that makes it easy for PyTorch users to move their apps off Nvidia GPUs.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "ChatGPT now lets you lock your chats",
-   "url": "https://techcrunch.com/2026/10/20/chatgpt-now-lets-you-lock-your-chats/",
-   "date": "2026-10-20T18:36:53+00:00",
-   "excerpt": "The company says the feature is designed for situations where users might be discussing something personal or planning a surprise and want to keep those conversations private when handing their device to friends or family to show them something in another chat.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "NVIDIA Cosmos3-H-Dreams: Bringing Clinical Surgery to Life Through Generative Simulation",
-   "url": "https://huggingface.co/blog/nvidia/cosmos3-h-dreams",
-   "date": "2026-10-20T18:17:47+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "Meta pauses Muse sharing after researchers find AI chats on the web",
-   "url": "https://www.theverge.com/tech/1014627/meta-muse-ai-sharing-ai-chats",
-   "date": "2026-10-20T18:07:34+00:00",
-   "excerpt": "Meta says it paused a Muse feature that lets you share conversations with the AI assistant after researchers found the URLs publicly available on the web, as reported by Ars Technica. In a report published this week, researchers at the security firm Claroc say they found more than 6,800 Muse links…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Strengthening AI safety evaluation through independent third-party review",
-   "url": "https://www.amazon.science/blog/strengthening-ai-safety-evaluation-through-independent-third-party-review",
-   "date": "2026-10-20T17:57:55+00:00",
-   "excerpt": "How Amazon partnered with AVERI to independently assess — and improve — our internal safety testing of Amazon models.",
-   "source": "Amazon Science",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Eric Schmidt reportedly owns about half as much of Anthropic as CEO Dario Amodei",
-   "url": "https://techcrunch.com/2026/10/20/eric-schmidt-reportedly-owns-about-half-as-much-of-anthropic-as-ceo-dario-amodei/",
-   "date": "2026-10-20T17:55:12+00:00",
-   "excerpt": "Eric Schmidt’s fortune is about to get even bigger.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Meta’s Muse hits 10M US downloads in 40 days, a milestone reached by only 11 other apps",
-   "url": "https://techcrunch.com/2026/10/20/metas-muse-hits-10m-u-s-downloads-in-40-days-a-milestone-reached-by-only-11-other-apps/",
-   "date": "2026-10-20T17:12:48+00:00",
-   "excerpt": "New data also shows Muse is retaining users at higher rates than its AI rivals.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Ex-Nvidia-turned-VC Amulya Vishwanath: ‘Physical AI is in its LEGO era’",
-   "url": "https://techcrunch.com/2026/10/20/ex-nvidia-turned-vc-amulya-vishwanath-physical-ai-is-in-its-lego-era/",
-   "date": "2026-10-20T16:20:06+00:00",
-   "excerpt": "It’s the moment everyone is waiting for — the ChatGPT moment for robotics, Amulya Vishwanath explained to TechCrunch’s Equity.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "FairStress: A deeper evaluation of fairness in LLM decision-making",
-   "url": "https://huggingface.co/blog/allenai/fairstress",
-   "date": "2026-10-20T16:09:19+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "Called to serve: Tech, research, and positive impact",
-   "url": "https://www.microsoft.com/en-us/research/podcast/called-to-serve-tech-research-and-positive-impact-with-chris-white/",
-   "date": "2026-10-20T16:00:00+00:00",
-   "excerpt": "Lab Director Chris White has worked on research challenges with real-world implications—from new approaches to wartime data analysis to tools for combating human trafficking. He talks to program manager Weishung Liu about the influences that led to the work and more. The post Called to serve: Tech,…",
-   "source": "Microsoft Research",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Plants can speak using electricity, so this startup built an AI model to decipher their language",
-   "url": "https://techcrunch.com/2026/10/20/plants-can-speak-using-electricity-so-this-startup-built-an-ai-model-to-decipher-their-language/",
-   "date": "2026-10-20T16:00:00+00:00",
-   "excerpt": "Electric Plant has built an AI-powered translator to help humans listen to what plants are saying with the subtle electricity coursing through their stems.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "The new economics of enterprise AI",
-   "url": "https://www.technologyreview.com/2026/10/20/1146937/the-new-economics-of-enterprise-ai/",
-   "date": "2026-10-20T15:20:25+00:00",
-   "excerpt": "Imagine your company just discovered electricity. At first only a few machines run on it, and nobody worries about efficiency — consumption is low and the value is obvious. But once electricity becomes infrastructure, every process depends on it, and the question changes from “can we use it?” to “h…",
-   "source": "MIT Tech Review AI",
-   "category": "Press"
-  },
-  {
-   "title": "ALTK-Evolve: How learned memory tops the τ²-bench leaderboard on customer service tasks without a frontier model",
-   "url": "https://huggingface.co/blog/ibm-research/altk-evolve-bc",
-   "date": "2026-10-20T15:19:48+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "Spotify pulled 50 million AI slop and spam tracks from its recommendations",
-   "url": "https://www.theverge.com/entertainment/1014284/spotify-ai-slop-spam-songs-removed",
-   "date": "2026-10-20T14:18:37+00:00",
-   "excerpt": "Spotify says it has removed more than 50 million songs considered AI-generated slop or spam from user recommendations over the past year. That's according to an announcement on Tuesday that says Spotify has also made changes to its recommendation system to highlight more music made by human artists…",
-   "source": "The Verge AI",
-   "category": "Press"
   }
  ]
 }
