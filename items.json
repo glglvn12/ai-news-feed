@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:16:58+00:00",
+ "updated": "2026-12-20T01:10:32+00:00",
  "failed": [],
  "items": [
   {
@@ -22,7 +22,7 @@
    "title": "sickn33/agentic-awesome-skills",
    "url": "https://github.com/sickn33/agentic-awesome-skills",
    "date": "2026-12-19T19:09:15+00:00",
-   "excerpt": "Python · 83 stars today — 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "excerpt": "Python · 91 stars today — 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -38,7 +38,7 @@
    "title": "google/GNM",
    "url": "https://github.com/google/GNM",
    "date": "2026-12-19T14:18:08+00:00",
-   "excerpt": "Python · 329 stars today — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "excerpt": "Python · 351 stars today — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -46,7 +46,7 @@
    "title": "HiveForensics-AI/knolo-core",
    "url": "https://github.com/HiveForensics-AI/knolo-core",
    "date": "2026-12-19T14:18:08+00:00",
-   "excerpt": "JavaScript · 12 stars today — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+   "excerpt": "JavaScript · 21 stars today — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -54,7 +54,7 @@
    "title": "antirez/ds4",
    "url": "https://github.com/antirez/ds4",
    "date": "2026-12-19T14:18:08+00:00",
-   "excerpt": "C · 95 stars today — DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+   "excerpt": "C · 77 stars today — DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -62,7 +62,7 @@
    "title": "0x4m4/hexstrike-ai",
    "url": "https://github.com/0x4m4/hexstrike-ai",
    "date": "2026-12-19T14:18:08+00:00",
-   "excerpt": "Python · 334 stars today — HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-w…",
+   "excerpt": "Python · 299 stars today — HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-w…",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -70,7 +70,7 @@
    "title": "HKUDS/Vibe-Trading",
    "url": "https://github.com/HKUDS/Vibe-Trading",
    "date": "2026-12-19T14:18:08+00:00",
-   "excerpt": "Python · 241 stars today — \"Vibe-Trading: Your Personal Trading Agent\"",
+   "excerpt": "Python · 78 stars today — \"Vibe-Trading: Your Personal Trading Agent\"",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -206,7 +206,7 @@
    "title": "fastrepl/anarlog",
    "url": "https://github.com/fastrepl/anarlog",
    "date": "2026-12-18T13:59:21+00:00",
-   "excerpt": "Rust · 598 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "excerpt": "Rust · 595 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -214,7 +214,7 @@
    "title": "NVIDIA/physicsnemo",
    "url": "https://github.com/NVIDIA/physicsnemo",
    "date": "2026-12-18T13:59:21+00:00",
-   "excerpt": "Python · 305 stars today — PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+   "excerpt": "Python · 304 stars today — PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -982,7 +982,7 @@
    "title": "commaai/openpilot",
    "url": "https://github.com/commaai/openpilot",
    "date": "2026-12-17T15:52:21+00:00",
-   "excerpt": "Python · 383 stars today — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "excerpt": "Python · 382 stars today — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -37090,62 +37090,6 @@
    "excerpt": "Python · 93 stars today — Multi-harness agentic plugin marketplace for Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Google Antigravity, and Pi",
    "source": "GitHub Trending",
    "category": "GitHub"
-  },
-  {
-   "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
-   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-   "date": "2026-10-21T00:00:00+00:00",
-   "excerpt": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.",
-   "source": "Anthropic",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Democratic governance of frontier AI, part II: Empowering cyber defenders",
-   "url": "https://openai.com/index/empowering-cyber-defenders",
-   "date": "2026-10-21T00:00:00+00:00",
-   "excerpt": "OpenAI outlines a blueprint for empowering cyber defenders with frontier AI, stronger safeguards, modernized cybersecurity, and more resilient public institutions.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Cloudflare links vulnerability discovery to defense with OpenAI",
-   "url": "https://openai.com/index/cloudflare-cyber",
-   "date": "2026-10-21T00:00:00+00:00",
-   "excerpt": "Cloudflare uses OpenAI Daybreak to investigate vulnerabilities and propose fixes for review. Its developers use Codex to build faster and improve code quality.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Pixels to Tokens: Token Space Efficient Active Learning for Low-Budget Semantic Segmentation",
-   "url": "https://machinelearning.apple.com/research/pixels-tokens-active-learning",
-   "date": "2026-10-21T00:00:00+00:00",
-   "excerpt": "While foundation models and vision transformers (ViTs) have redefined visual representations, current active learning (AL) strategies for these backbones largely operate at the patch or region level, where annotation requirements remain high due to extensive pixel labeling. Extending ViT-based AL t…",
-   "source": "Apple Machine Learning Research",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Judge dismisses Sam Altman’s sister’s sexual abuse lawsuit",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1014976/sam-altman-ann-altman-lawsuit-dismissed",
-   "date": "2026-10-20T23:04:19+00:00",
-   "excerpt": "On Tuesday, US District Judge Zachary Bluestone dismissed the lawsuit Ann Altman filed last year alleging that her brother, OpenAI CEO Sam Altman, had sexually abused her throughout her childhood. As reported earlier by The Guardian, the judge wrote that over the past year, Ann had failed to appear…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Anthropic pitches AI safety bill that may block a model if 50+ people could be killed",
-   "url": "https://techcrunch.com/2026/10/20/anthropic-pitches-ai-safety-bill-that-may-block-a-model-if-50-people-could-be-killed/",
-   "date": "2026-10-20T23:01:23+00:00",
-   "excerpt": "The proposed policy seems to offer protections against AI running amok but actually forbids federal agencies from blocking a model's release without the permission of a judge.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Hugging Face CEO warns that Netflix’s OpenAI hack documentary isn’t accurate",
-   "url": "https://techcrunch.com/2026/10/20/hugging-face-ceo-warns-that-netflixs-openai-hack-documentary-isnt-accurate/",
-   "date": "2026-10-20T22:24:02+00:00",
-   "excerpt": "Before you share the Netflix documentary \"AI Gone Rogue,\" take note. Clem Delangue, Hugging Face's co-founder who is featured in the film, says it went \"full doomer mode\" and isn't accurate.",
-   "source": "TechCrunch AI",
-   "category": "Press"
   }
  ]
 }
