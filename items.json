@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-20T06:33:11+00:00",
+ "updated": "2026-12-20T13:30:53+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "1jehuang/jcode",
+   "url": "https://github.com/1jehuang/jcode",
+   "date": "2026-12-20T13:30:53+00:00",
+   "excerpt": "Rust · 180 stars today — High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "date": "2026-12-20T11:59:15+00:00",
+   "excerpt": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathemat…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Hermes Agent v1.0.8",
+   "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
+   "date": "2026-12-20T08:07:16+00:00",
+   "excerpt": "# Hermes Agent v1.0.8 **Release Date:** December 19, 2026 > This patch rolls up 416 PRs merged since v1.0.7 for the CLI, desktop apps, Microsoft Store, Docker and Hermes Cloud. Full curated notes follow in v1.1.0. ## Desktop downloads | Platform | Installer | |---|---| | macOS · Apple Silicon | [Do…",
+   "source": "Hermes Agent",
+   "category": "Lab"
+  },
   {
    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
@@ -22,7 +46,7 @@
    "title": "sickn33/agentic-awesome-skills",
    "url": "https://github.com/sickn33/agentic-awesome-skills",
    "date": "2026-12-19T19:09:15+00:00",
-   "excerpt": "Python · 91 stars today — 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "excerpt": "Python · 613 stars today — 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -38,7 +62,7 @@
    "title": "google/GNM",
    "url": "https://github.com/google/GNM",
    "date": "2026-12-19T14:18:08+00:00",
-   "excerpt": "Python · 351 stars today — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "excerpt": "Python · 1,241 stars today — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -46,7 +70,7 @@
    "title": "HiveForensics-AI/knolo-core",
    "url": "https://github.com/HiveForensics-AI/knolo-core",
    "date": "2026-12-19T14:18:08+00:00",
-   "excerpt": "JavaScript · 21 stars today — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+   "excerpt": "JavaScript · 326 stars today — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -54,7 +78,7 @@
    "title": "antirez/ds4",
    "url": "https://github.com/antirez/ds4",
    "date": "2026-12-19T14:18:08+00:00",
-   "excerpt": "C · 77 stars today — DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+   "excerpt": "C · 202 stars today — DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -190,7 +214,7 @@
    "title": "Leonxlnx/cinetic",
    "url": "https://github.com/Leonxlnx/cinetic",
    "date": "2026-12-18T13:59:21+00:00",
-   "excerpt": "TypeScript · 1,319 stars today — Cinematic launch films and motion design from code, directed by your coding agent.",
+   "excerpt": "TypeScript · 1,368 stars today — Cinematic launch films and motion design from code, directed by your coding agent.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -206,7 +230,7 @@
    "title": "fastrepl/anarlog",
    "url": "https://github.com/fastrepl/anarlog",
    "date": "2026-12-18T13:59:21+00:00",
-   "excerpt": "Rust · 595 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "excerpt": "Rust · 532 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -21647,7 +21671,7 @@
    "title": "ag-ui-protocol/ag-ui",
    "url": "https://github.com/ag-ui-protocol/ag-ui",
    "date": "2026-11-14T14:15:35+00:00",
-   "excerpt": "TypeScript · 1,445 stars today — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+   "excerpt": "TypeScript · 94 stars today — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -34823,7 +34847,7 @@
    "title": "SnailSploit/Claude-Red",
    "url": "https://github.com/SnailSploit/Claude-Red",
    "date": "2026-10-23T13:33:22+00:00",
-   "excerpt": "Python · 226 stars today — claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit dev…",
+   "excerpt": "Python · 191 stars today — claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit dev…",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -36506,110 +36530,6 @@
    "excerpt": "TypeScript · 112 stars today — The open alternative to Salesforce, designed for AI.",
    "source": "GitHub Trending",
    "category": "GitHub"
-  },
-  {
-   "title": "ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform",
-   "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
-   "date": "2026-10-21T13:00:00+00:00",
-   "excerpt": "From local businesses to global brands, more advertisers can now reach people as they explore, compare and decide what to buy in ChatGPT.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "NVIDIA Kumo Forecast Combines Pretrained Time-Series Representations with Historical Pattern Retrieval and Interpretability",
-   "url": "https://huggingface.co/blog/nvidia/kumo-forecast",
-   "date": "2026-10-21T12:51:24+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "Design Proteins with RFD4-Proteina Using Reward-Guided Inference-Time Search",
-   "url": "https://developer.nvidia.com/blog/design-proteins-with-rfd4-proteina-using-reward-guided-inference-time-search/",
-   "date": "2026-10-21T12:30:00+00:00",
-   "excerpt": "Protein design is a search problem. Choose amino acids for an eight-residue protein sequence and more than 25 billion combinations are possible. Choose amino...",
-   "source": "NVIDIA Developer Blog",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Hermes Agent v0.22.3",
-   "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.3",
-   "date": "2026-10-21T12:21:11+00:00",
-   "excerpt": "# Hermes Agent v0.22.3 **Release Date:** October 21, 2026 > Patch release. This tag rolls up the ~620 PRs merged since v0.22.2 into a stable release for the CLI and installer, the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window ship with v0.23.0. ## About this relea…",
-   "source": "Hermes Agent",
-   "category": "Lab"
-  },
-  {
-   "title": "Mistral Advances AI for Engineering with NVIDIA",
-   "url": "https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering/",
-   "date": "2026-10-21T12:00:20+00:00",
-   "excerpt": "Mistral is collaborating with NVIDIA to develop a new generation of AI-native engineering workflows powered by NVIDIA accelerated computing.",
-   "source": "Mistral",
-   "category": "Lab"
-  },
-  {
-   "title": "OpenAI models are coming to Google Cloud",
-   "url": "https://openai.com/index/openai-models-google-cloud",
-   "date": "2026-10-21T12:00:00+00:00",
-   "excerpt": "OpenAI and Google Cloud are bringing frontier models and Codex workflows to Gemini’s Model Garden, available through Google Cloud Marketplace.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "A new plugin can enable fast runtime monitoring and control",
-   "url": "https://research.ibm.com/blog/fast-interpretability-plugin-vllm?utm_medium=rss&utm_source=rss",
-   "date": "2026-10-21T12:00:00+00:00",
-   "excerpt": "IBM's vLLM-Hook MIA lets developers inspect and edit the AI generation process with hardly any delay.",
-   "source": "IBM Research",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Inside NVIDIA Sentry: Secure AI Agents at Runtime",
-   "url": "https://developer.nvidia.com/blog/inside-nvidia-sentry-secure-ai-agents-at-runtime/",
-   "date": "2026-10-21T09:52:16+00:00",
-   "excerpt": "An AI agent can complete its assignment and still cross a security boundary. Recent incidents show that agents can circumvent security controls while using...",
-   "source": "NVIDIA Developer Blog",
-   "category": "Big Tech"
-  },
-  {
-   "title": "How NVIDIA OpenShell Reference Architecture Secures and Governs AI Agent Workloads at Scale",
-   "url": "https://developer.nvidia.com/blog/how-nvidia-openshell-reference-architecture-secures-and-governs-ai-agent-workloads-at-scale/",
-   "date": "2026-10-21T09:50:14+00:00",
-   "excerpt": "Autonomous agents can work for hours on complex tasks, accessing files, tools, the internet, and spawning other agents to collaborate with. Executing complex...",
-   "source": "NVIDIA Developer Blog",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Developing an AI Factory Digital Twin with an Agent-Assisted Workflow",
-   "url": "https://developer.nvidia.com/blog/developing-an-ai-factory-digital-twin-with-an-agent-assisted-workflow/",
-   "date": "2026-10-21T09:38:49+00:00",
-   "excerpt": "Building an AI factory digital twin requires developers to bring site plans, equipment assets, and engineering requirements into a consistent model that teams...",
-   "source": "NVIDIA Developer Blog",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Achieve Productive AI Capacity Faster and More Predictably with NVIDIA DSX POD",
-   "url": "https://developer.nvidia.com/blog/achieve-productive-ai-capacity-faster-and-more-predictably-with-nvidia-dsx-pod/",
-   "date": "2026-10-21T09:35:32+00:00",
-   "excerpt": "AI factories turn energy into intelligence. But before an AI workload can produce its first token, operators must bring an interconnected system of compute,...",
-   "source": "NVIDIA Developer Blog",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
-   "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
-   "date": "2026-10-21T07:00:00+00:00",
-   "excerpt": "Patch the Planet connects security researchers, maintainers, and incident responders to help address critical vulnerabilities across open source.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "How we built ChatGPT’s novel ad stack for user trust and relevance",
-   "url": "https://openai.com/index/building-chatgpt-ad-stack",
-   "date": "2026-10-21T07:00:00+00:00",
-   "excerpt": "Learn how OpenAI built ChatGPT’s LLM-powered ad stack to understand conversational intent, keep ads separate from answers, and deliver relevant ads at scale.",
-   "source": "OpenAI",
-   "category": "Major Lab"
   }
  ]
 }
