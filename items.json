@@ -1,7 +1,175 @@
 {
- "updated": "2026-12-21T10:49:48+00:00",
+ "updated": "2026-12-21T20:18:37+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "date": "2026-12-21T20:14:47+00:00",
+   "excerpt": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "date": "2026-12-21T19:30:00+00:00",
+   "excerpt": "Pricing will remain the same for both models.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Why biologists sense an AI reckoning ahead",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "date": "2026-12-21T19:26:41+00:00",
+   "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated th…",
+   "source": "MIT Tech Review AI",
+   "category": "Press"
+  },
+  {
+   "title": "Extremely sparse supervision in LLM post-training",
+   "url": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
+   "date": "2026-12-21T19:08:37+00:00",
+   "excerpt": "In on-policy distillation of reasoning models, keeping the teacher's feedback on just one or two tokens per trajectory can match or beat feedback on every token.",
+   "source": "Amazon Science",
+   "category": "Big Tech"
+  },
+  {
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "date": "2026-12-21T19:00:00+00:00",
+   "excerpt": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Amazon Research Awards recipients announced",
+   "url": "https://www.amazon.science/research-awards/latest-news/spring-2026-amazon-research-awards-recipients-announced",
+   "date": "2026-12-21T18:22:09+00:00",
+   "excerpt": "Awardees represent more than 33 universities in 5 countries. Recipients have access to Amazon public datasets, along with AWS AI/ML services and tools.",
+   "source": "Amazon Science",
+   "category": "Big Tech"
+  },
+  {
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "date": "2026-12-21T18:13:37+00:00",
+   "excerpt": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "date": "2026-12-21T18:12:39+00:00",
+   "excerpt": "",
+   "source": "Hugging Face",
+   "category": "Lab"
+  },
+  {
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "date": "2026-12-21T18:05:35+00:00",
+   "excerpt": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "date": "2026-12-21T17:42:29+00:00",
+   "excerpt": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "date": "2026-12-21T17:08:49+00:00",
+   "excerpt": "",
+   "source": "Hugging Face",
+   "category": "Lab"
+  },
+  {
+   "title": "BLIP-Live-MoD: Teaching Ambient AI Not Just When to Speak, But What to Observe",
+   "url": "https://www.salesforce.com/blog/blip-live-mod/",
+   "date": "2026-12-21T17:06:11+00:00",
+   "excerpt": "Picture a network technician leaning into a dense server rack wearing AI-powered smart glasses. A standard RGB camera captures dozens of cables, ports, and labels all at once. Without gaze sensors, also known…",
+   "source": "Salesforce AI Research",
+   "category": "Big Tech"
+  },
+  {
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "date": "2026-12-21T17:00:00+00:00",
+   "excerpt": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "date": "2026-12-21T16:42:11+00:00",
+   "excerpt": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+   "date": "2026-12-21T15:00:00+00:00",
+   "excerpt": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our gue…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "date": "2026-12-21T14:52:36+00:00",
+   "excerpt": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "date": "2026-12-21T14:34:10+00:00",
+   "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "date": "2026-12-21T14:00:00+00:00",
+   "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "source": "OpenAI",
+   "category": "Major Lab"
+  },
+  {
+   "title": "Instinct is the first AI agent given access to Amazon listings",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "date": "2026-12-21T14:00:00+00:00",
+   "excerpt": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its plat…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "How a new hypernetwork enables LLMs to get answers by voting",
+   "url": "https://research.ibm.com/blog/how-a-new-hypernetwork-enables-llms-to-get-answers-by-voting?utm_medium=rss&utm_source=rss",
+   "date": "2026-12-21T13:00:00+00:00",
+   "excerpt": "The “distributional hypernetwork” allows models to temporarily create different versions of themselves to answer an input on the fly, without retraining.",
+   "source": "IBM Research",
+   "category": "Big Tech"
+  },
+  {
+   "title": "When we look at AI all we see is ourselves",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+   "date": "2026-12-21T12:00:00+00:00",
+   "excerpt": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
   {
    "title": "NVIDIA/garak",
    "url": "https://github.com/NVIDIA/garak",
@@ -14,7 +182,7 @@
    "title": "affaan-m/ECC",
    "url": "https://github.com/affaan-m/ECC",
    "date": "2026-12-21T10:49:48+00:00",
-   "excerpt": "JavaScript · 630 stars today — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "excerpt": "JavaScript · 605 stars today — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -22,7 +190,7 @@
    "title": "deepseek-ai/3FS",
    "url": "https://github.com/deepseek-ai/3FS",
    "date": "2026-12-21T10:49:48+00:00",
-   "excerpt": "C++ · 86 stars today — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+   "excerpt": "C++ · 482 stars today — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -30,9 +198,25 @@
    "title": "MengTo/Skills",
    "url": "https://github.com/MengTo/Skills",
    "date": "2026-12-21T10:49:48+00:00",
-   "excerpt": "HTML · 462 stars today — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+   "excerpt": "HTML · 550 stars today — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
    "source": "GitHub Trending",
    "category": "GitHub"
+  },
+  {
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "date": "2026-12-21T06:00:00+00:00",
+   "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "source": "OpenAI",
+   "category": "Major Lab"
+  },
+  {
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "date": "2026-12-21T05:44:00+00:00",
+   "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "source": "OpenAI",
+   "category": "Major Lab"
   },
   {
    "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
@@ -483,6 +667,22 @@
    "category": "Press"
   },
   {
+   "title": "Updating Claude’s constitution",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "date": "2026-12-21T00:00:00+00:00",
+   "excerpt": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+   "source": "Anthropic",
+   "category": "Major Lab"
+  },
+  {
+   "title": "Sharing our current approach to aligning Claude",
+   "url": "https://www.anthropic.com/research/aligning-claude",
+   "date": "2026-12-21T00:00:00+00:00",
+   "excerpt": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+   "source": "Anthropic Research",
+   "category": "Major Lab"
+  },
+  {
    "title": "‘Dune’ director says ‘there’s no AI in the film’",
    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
    "date": "2026-12-20T21:48:42+00:00",
@@ -518,7 +718,7 @@
    "title": "1jehuang/jcode",
    "url": "https://github.com/1jehuang/jcode",
    "date": "2026-12-20T13:30:53+00:00",
-   "excerpt": "Rust · 180 stars today — High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "excerpt": "Rust · 454 stars today — High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -574,7 +774,7 @@
    "title": "google/GNM",
    "url": "https://github.com/google/GNM",
    "date": "2026-12-19T14:18:08+00:00",
-   "excerpt": "Python · 1,240 stars today — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "excerpt": "Python · 1,826 stars today — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -582,7 +782,7 @@
    "title": "HiveForensics-AI/knolo-core",
    "url": "https://github.com/HiveForensics-AI/knolo-core",
    "date": "2026-12-19T14:18:08+00:00",
-   "excerpt": "JavaScript · 327 stars today — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+   "excerpt": "JavaScript · 471 stars today — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -606,7 +806,7 @@
    "title": "HKUDS/Vibe-Trading",
    "url": "https://github.com/HKUDS/Vibe-Trading",
    "date": "2026-12-19T14:18:08+00:00",
-   "excerpt": "Python · 659 stars today — \"Vibe-Trading: Your Personal Trading Agent\"",
+   "excerpt": "Python · 302 stars today — \"Vibe-Trading: Your Personal Trading Agent\"",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -726,7 +926,7 @@
    "title": "Leonxlnx/cinetic",
    "url": "https://github.com/Leonxlnx/cinetic",
    "date": "2026-12-18T13:59:21+00:00",
-   "excerpt": "TypeScript · 1,369 stars today — Cinematic launch films and motion design from code, directed by your coding agent.",
+   "excerpt": "TypeScript · 1,919 stars today — Cinematic launch films and motion design from code, directed by your coding agent.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -742,7 +942,7 @@
    "title": "fastrepl/anarlog",
    "url": "https://github.com/fastrepl/anarlog",
    "date": "2026-12-18T13:59:21+00:00",
-   "excerpt": "Rust · 533 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "excerpt": "Rust · 791 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1483,6 +1683,30 @@
    "category": "Paper"
   },
   {
+   "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+   "url": "https://huggingface.co/papers/2612.31221",
+   "date": "2026-12-17T19:00:00+00:00",
+   "excerpt": "We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning text, image, audio, video and mixed modalities (MTEB Multiling…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
+   "url": "https://huggingface.co/papers/2612.04365",
+   "date": "2026-12-17T19:00:00+00:00",
+   "excerpt": "Synthetic instruction-tuning data is usually written by another language model. We study the opposite extreme, multi-hop deduction problems and solutions written by a short program, which are correct by construction and contain no world knowledge. Replacing 5-40% of an instruction-tuning mixture wi…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+   "url": "https://huggingface.co/papers/2612.31328",
+   "date": "2026-12-17T19:00:00+00:00",
+   "excerpt": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajec…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
    "title": "The Three Shifts That Will Define Enterprise AI Next Year",
    "url": "https://www.salesforce.com/blog/three-shifts-enterprise-ai-2027/",
    "date": "2026-12-17T18:56:58+00:00",
@@ -1663,6 +1887,14 @@
    "url": "https://huggingface.co/papers/2612.29449",
    "date": "2026-12-17T13:59:59+00:00",
    "excerpt": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the o…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+   "url": "https://huggingface.co/papers/2612.29448",
+   "date": "2026-12-17T13:59:58+00:00",
+   "excerpt": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and t…",
    "source": "HF Daily Papers",
    "category": "Paper"
   },
@@ -35768,350 +36000,6 @@
    "url": "https://www.theverge.com/tech/1017066/meta-muse-sharing-back-on-artifiacts",
    "date": "2026-10-22T20:24:04+00:00",
    "excerpt": "Meta has re-enabled Muse sharing after security researchers had reported that public conversation links could be easy to find. The researchers said they had been able to find Muse pages like a marketing company's internal revenue review and a small business owner's loan application. Researchers at…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Easy-3Dfy: Object-Level Geometric Composition for Single-Image 3D Scene Construction",
-   "url": "https://huggingface.co/papers/2610.32250",
-   "date": "2026-10-22T20:00:00+00:00",
-   "excerpt": "Single-image 3D scene construction is a fundamental problem in 3D vision. Recent methods such as SAM-3Dfy enable end-to-end reconstruction of 3D assets and their scene layouts, but still struggle with fine-grained scene geometry and asset quality. Meanwhile, specialized 3D object generators provide…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "RSIHub: A Composable Framework for Agent-Evolution Methods",
-   "url": "https://huggingface.co/papers/2610.32253",
-   "date": "2026-10-22T20:00:00+00:00",
-   "excerpt": "Agent-evolution methods use execution feedback to improve prompts, skills, tools, and orchestration, but their implementations often rebuild the same experimental machinery. We present RSIHub, an open-source framework for building, comparing, and extending these methods on shared infrastructure. Re…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "RynnUnify: Towards Unified Embodied Brain",
-   "url": "https://huggingface.co/papers/2610.32965",
-   "date": "2026-10-22T20:00:00+00:00",
-   "excerpt": "We introduce RynnUnify, a 16B unified embodied model that combines strong embodied understanding with long-horizon visual planning through interleaved video--language reasoning. With capabilities spanning spatial reasoning, physical prediction, and grounding, RynnUnify connects an understanding of…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "HoloBoxing: A Simple Recipe for Humanoid Boxing with 7 Minutes of Single-GPU Training",
-   "url": "https://huggingface.co/papers/2610.32909",
-   "date": "2026-10-22T20:00:00+00:00",
-   "excerpt": "HoloBoxing presents a simple recipe for learning humanoid boxing by building on a pretrained whole-body controller. The recipe separates reusable motor skills from task decisions: a compact planner requests future body-point targets, while the frozen controller handles joint-level execution. A lear…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "A path-following framework on fiber bundle for variational inequalities",
-   "url": "https://huggingface.co/papers/2606.00778",
-   "date": "2026-10-22T20:00:00+00:00",
-   "excerpt": "Developing general-purpose algorithms with global asymptotic convergence guarantees for variational inequalities (VIs) remains a longstanding challenge. This paper proposes a path-following framework for finite-dimensional VIs with arbitrary continuous mappings and polytope domains. The approach fi…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "The fixed-point bundle method over product-of-simplex domains arising from game equilibria",
-   "url": "https://huggingface.co/papers/2609.16158",
-   "date": "2026-10-22T20:00:00+00:00",
-   "excerpt": "Developing general-purpose algorithms with global asymptotic convergence guarantees for Nash equilibria of general-sum games remains a longstanding challenge. This paper extends the fixed-point bundle framework for finite-dimensional variational inequalities (VIs) from simplex domains to product-of…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "On-Policy Self-Training: Data-Free Self-Improvement in Large Language Models",
-   "url": "https://huggingface.co/papers/2610.32770",
-   "date": "2026-10-22T20:00:00+00:00",
-   "excerpt": "On-policy self-distillation enables post-training foundation models without relying on stronger external teachers. However, existing approaches rely on ground-truth question-answer pairs, human-curated problem sets, or other supervised signals. In this work, we reformulate on-policy self-distillati…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "LoCA: Enabling Multi-Modality in Geospatial Location Encoders",
-   "url": "https://huggingface.co/papers/2610.32894",
-   "date": "2026-10-22T20:00:00+00:00",
-   "excerpt": "Location encoders map geographic coordinates to high-dimensional descriptors through contrastive alignment with paired Earth Observation imagery. We prove that this construction is structurally limited: any Lipschitz location encoder produces an output of intrinsic dimension at most 2, regardless o…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Principia: Test-Time Hypotheses to Principle Construction for Scientific Discovery",
-   "url": "https://huggingface.co/papers/2610.32195",
-   "date": "2026-10-22T20:00:00+00:00",
-   "excerpt": "Scientific discovery requires identifying the scientific principles underlying observed phenomena to guide further investigation. As these empirical principles are often unknown in complex discovery processes, they are constructed via a hypotheses-to-principle pipeline to obtain recurring causaliti…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "World-in-Context: Interactive Video World Modeling with In-Context Conditioning",
-   "url": "https://huggingface.co/papers/2610.33169",
-   "date": "2026-10-22T20:00:00+00:00",
-   "excerpt": "Interactive video world models require coordinated control over viewing perspectives, character actions, and camera motion. Existing methods typically leave view modes implicit in text captions, conflate action with camera motion, and inject controls through fragmented architectural pathways that c…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Sure, let’s smoosh SpaceX and Tesla together, who cares",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1016879/spacex-tesla-cursed-katamari",
-   "date": "2026-10-22T19:45:00+00:00",
-   "excerpt": "Oh sure, SpaceX's credit risk is pretty high because it's about to borrow another $40 billion to spend on Nvidia chips, but who cares about that? SpaceX and Tesla have formed special committees to discuss a merger! The degree to which you find this merger compelling likely has to do with the degree…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "The science behind TorchNeuron, Amazon’s new PyTorch backend for AWS Trainium chips",
-   "url": "https://www.amazon.science/blog/the-science-behind-torchneuron-amazons-new-pytorch-backend-for-aws-trainium-chips",
-   "date": "2026-10-22T19:36:42+00:00",
-   "excerpt": "Runtime optimizations and a thorough evaluation process driven by agentic AI help ensure that models written in PyTorch will execute efficiently and reliably on Trainium systems.",
-   "source": "Amazon Science",
-   "category": "Big Tech"
-  },
-  {
-   "title": "1Password launches a way for AI agents to log in on your behalf without seeing your password",
-   "url": "https://techcrunch.com/2026/10/22/1password-launches-a-way-for-ai-agents-to-log-in-on-your-behalf-without-seeing-your-password/",
-   "date": "2026-10-22T19:07:09+00:00",
-   "excerpt": "The new feature allows agents to log into a customer's personal accounts while still protecting the private credentials that secure those accounts.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Build more responsive apps with the Decisions API",
-   "url": "https://openai.com/index/decisions-api",
-   "date": "2026-10-22T19:00:00+00:00",
-   "excerpt": "Fast, focused, low-cost decisions for any application.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Canva releases its first image generation model",
-   "url": "https://techcrunch.com/2026/10/22/canva-releases-its-first-image-generation-model/",
-   "date": "2026-10-22T19:00:00+00:00",
-   "excerpt": "Canva is making its new image model available to all users, promising better, more customizable performance at lower costs.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "OpenAI makes its Jev competitor widely available as decision model competition heats up",
-   "url": "https://techcrunch.com/2026/10/22/openai-makes-its-jev-competitor-widely-available-as-decision-model-competition-heats-up/",
-   "date": "2026-10-22T19:00:00+00:00",
-   "excerpt": "OpenAI is launching its decision model to the world. Can it compete with the original Jev?",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Discord now formats Markdown previews right",
-   "url": "https://www.theverge.com/news/1017012/discord-markdown-previews-organize-servers-channels",
-   "date": "2026-10-22T18:58:19+00:00",
-   "excerpt": "Discord's latest update released today has a big improvement for Markdown previews: they should now render correctly instead of with \"a bunch of symbols,\" according to the company. LLMs and AI agents often rely on Markdown files for instructions and context, so these improved previews could be help…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "The Foundations of Scalable AI",
-   "url": "https://www.technologyreview.com/2026/10/22/1146103/the-foundations-of-scalable-ai/",
-   "date": "2026-10-22T18:48:04+00:00",
-   "excerpt": "A scalable AI system requires a strong foundation. Data, engineering, platforms, operating models, and governance must converge to work as one. This session from MIT Technology Review’s EmTech Future conference explores what it takes to build that foundation in a highly regulated environment and ho…",
-   "source": "MIT Tech Review AI",
-   "category": "Press"
-  },
-  {
-   "title": "Microsoft’s Mustafa Suleyman says its AI outperforms doctors on hard cases as he chases ‘medical superintelligence’",
-   "url": "https://techcrunch.com/2026/10/22/microsofts-mustafa-suleyman-says-its-ai-outperforms-doctors-on-hard-cases-as-he-chases-medical-superintelligence/",
-   "date": "2026-10-22T18:43:53+00:00",
-   "excerpt": "Microsoft’s new AI diagnostic system beat generalist doctors on hard cases, according to a study in Science. But most of the improvement seems to come from the AI models underneath, not from Microsoft’s system itself.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "In Meta’s version of the future, I’ll have my Muse call your Muse",
-   "url": "https://www.theverge.com/tech/1016905/meta-earnings-fall-2026-muse-network",
-   "date": "2026-10-22T18:15:00+00:00",
-   "excerpt": "Mark Zuckerberg is barrelling toward a future in which an autonomous network of AI agents will run our lives - shopping for us, working for us, talking to other people's AI agents for us. Are humans ready for this very specific and unrelenting vision of a life in which we communicate primarily thro…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Microsoft says its AI tool is better than doctors at diagnosing conditions",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1016690/suleyman-microsoft-diagnostic-orchestrator-science-medical-superintelligence",
-   "date": "2026-10-22T18:00:00+00:00",
-   "excerpt": "For years, AI leaders have touted healthcare as one of the clearest examples of where their technology will improve lives. Now \"it is finally here,\" Microsoft AI CEO Mustafa Suleyman tells The Verge. The company claims to have developed an AI-powered tool it says can diagnose conditions up to four…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Someone hacked the Switch 2 by using an old game and AI",
-   "url": "https://www.theverge.com/games/1016862/nintendo-switch-2-jailbreak-ai",
-   "date": "2026-10-22T17:21:31+00:00",
-   "excerpt": "The Nintendo Switch 2 has apparently been jailbroken, and a modder has already shown the console running a custom version of Mario Kart World featuring new playable characters like Cinnamoroll, the red Angry Bird, Peter Griffin, and Steve from Minecraft. OpenAI's Codex helped make this \"ns2jb\" jail…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Chinese hackers spied on thousands of companies after breaching IT giant ConnectWise",
-   "url": "https://techcrunch.com/2026/10/22/chinese-hackers-spied-on-thousands-of-companies-after-breaching-it-giant-connectwise/",
-   "date": "2026-10-22T16:47:17+00:00",
-   "excerpt": "Microsoft points the blame for ConnectWise's breach at a China-aligned hacker, which relied on AI agents to rapidly hack into thousands of its customers.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "How to Read Data into GPU Memory in Python with NVIDIA GPUDirect Storage",
-   "url": "https://developer.nvidia.com/blog/how-to-read-data-into-gpu-memory-in-python-with-nvidia-gpudirect-storage/",
-   "date": "2026-10-22T16:39:09+00:00",
-   "excerpt": "GPU applications are processing ever-growing datasets with increasingly powerful accelerators. According to the 2025 Stanford AI Index, compute for notable AI...",
-   "source": "NVIDIA Developer Blog",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Wildwood’s director says AI is ‘antithetical to everything that we are at this studio’",
-   "url": "https://www.theverge.com/entertainment/1016647/wildwood-travis-knight-interview-ai-laika-stop-motion",
-   "date": "2026-10-22T16:16:15+00:00",
-   "excerpt": "Wildwood is the most ambitious film yet from Laika, the stop-motion studio best known for the likes of Coraline and ParaNorman. It's a sprawling fantasy adventure that took five years to complete. The process involved more 230 puppets - including 36 of the main character Prue alone - which were bro…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "OlmoEarth v1.3: State-of-the-art embeddings for the whole planet",
-   "url": "https://huggingface.co/blog/allenai/olmoearth-v1-3",
-   "date": "2026-10-22T16:11:31+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "Flint-interactive: A language for creating interactive data visualizations",
-   "url": "https://www.microsoft.com/en-us/research/blog/flint-interactive-a-language-for-creating-interactive-data-visualizations/",
-   "date": "2026-10-22T16:00:00+00:00",
-   "excerpt": "Flint-interactive gives AI agents a language for creating interactive visualizations. Click a chart, filter data, highlight related content, and explore beyond the view the author originally chose. The post Flint-interactive: A language for creating interactive data visualizations appeared first on…",
-   "source": "Microsoft Research",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Running Frontier-Class AI Models Across 8 NVIDIA DGX Spark Nodes",
-   "url": "https://developer.nvidia.com/blog/running-frontier-class-ai-models-across-8-nvidia-dgx-spark-nodes/",
-   "date": "2026-10-22T16:00:00+00:00",
-   "excerpt": "AI developers aren’t just running a single model anymore—they’re orchestrating multiple models in parallel, chaining inference calls, and experimenting...",
-   "source": "NVIDIA Developer Blog",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Uber puts all 30,000 employees on ChatGPT Work",
-   "url": "https://techcrunch.com/2026/10/22/uber-puts-all-30000-employees-on-chatgpt-work/",
-   "date": "2026-10-22T16:00:00+00:00",
-   "excerpt": "The ride-share giant previously deployed a much smaller pilot for ChatGPT Work but is now taking the enterprise agent company-wide.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "OpenAI, Anthropic, and Nvidia had record lobbying quarters",
-   "url": "https://www.theverge.com/policy/1016585/openai-anthropic-nvidia-lobbying-records",
-   "date": "2026-10-22T15:50:30+00:00",
-   "excerpt": "It was a busy summer for AI lobbyists. Anthropic, OpenAI, and Nvidia each had their highest-spending lobbying quarter between July and September, federal disclosures show. Nvidia spent the most of the group at $2.2 million, followed by Anthropic's $2.1 million and OpenAI's $1.5 million. Compared to…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "PHP: The three little letters wreaking havoc across the web",
-   "url": "https://www.theverge.com/tech/1016574/php2shell-security-vulnerability-websites-down",
-   "date": "2026-10-22T15:12:27+00:00",
-   "excerpt": "Two vulnerabilities found in the programming language PHP put enormous swaths of the internet in danger. By some accounts, up to 70 percent of websites use PHP in some capacity. It powers Wikipedia, WordPress, Drupal, and a host of other popular sites and platforms, including DeviantArt and 4Chan,…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Spotify’s current AI bet is about being the music service that agents choose",
-   "url": "https://techcrunch.com/2026/10/22/spotifys-current-ai-bet-is-about-being-the-music-service-that-agents-choose/",
-   "date": "2026-10-22T15:03:58+00:00",
-   "excerpt": "Spotify co-CEO Gustav Söderström explains why the rise of AI agents could be good news for the music service.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Beyond tree cover: mapping the world’s forest types",
-   "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
-   "date": "2026-10-22T14:30:24+00:00",
-   "excerpt": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
-   "source": "Google DeepMind",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Bill Gates says to prepare for 20 years of ‘tumultuous’ AI disruption",
-   "url": "https://www.theverge.com/podcast/1015408/bill-gates-ai-interview-microsoft-openai-anthropic-risk-policy-regulation",
-   "date": "2026-10-22T14:00:00+00:00",
-   "excerpt": "Today, I’m talking to Bill Gates, cofounder and former CEO of Microsoft and chairman of the Gates Foundation. You may have noticed Bill in the news more lately — he’s been on something of a tour for the past few months, ever since publishing an essay in late August titled “The turbulent AI era is […",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Claude Duet app is Anthropic’s bet on agents",
-   "url": "https://techcrunch.com/2026/10/22/claude-duet-app-is-anthropics-bet-on-agents/",
-   "date": "2026-10-22T13:53:26+00:00",
-   "excerpt": "Claude Duet is available through waitlist for Pro and Max plan users.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "luongnv89/claude-howto",
-   "url": "https://github.com/luongnv89/claude-howto",
-   "date": "2026-10-22T13:52:58+00:00",
-   "excerpt": "Python · 392 stars today — A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "Nirva raises $33M for a pendant that only listens to you",
-   "url": "https://techcrunch.com/2026/10/22/nirva-raises-33m-for-a-pendant-that-only-listens-to-you/",
-   "date": "2026-10-22T13:26:52+00:00",
-   "excerpt": "Nirva will ship its $249 ambient AI pendant by the end of the year.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Rethinking Sequence Compression with Test-time Regression",
-   "url": "https://huggingface.co/papers/2610.31574",
-   "date": "2026-10-22T13:14:38+00:00",
-   "excerpt": "Sequence compression is a fundamental operation and a critical information bottleneck in efficient language and multimodal models, and yet prevailing approaches based on pooling or learned projections remain underperforming. We revisit sequence compression through the lens of test-time regression:…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "DeepSeek reportedly raises $15B days after US restrictions",
-   "url": "https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions/",
-   "date": "2026-10-22T13:11:13+00:00",
-   "excerpt": "DeepSeek has reportedly raised $15 billion in one of China's largest funding rounds, just days after the U.S. ordered federal agencies to remove its technology over national security concerns.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "1Password lets AI agents use your passwords without seeing them",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1016399/1password-ai-agent-password-sign-in",
-   "date": "2026-10-22T13:00:00+00:00",
-   "excerpt": "1Password is introducing a new feature that allows AI agents to sign into your accounts without actually seeing or handling your passwords. The aptly named 1Password for Agents doesn't give bots free reign to access all of your connected accounts - you'll still need to grant approval for sign-in re…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "AI agents are ready to shop. Some retailers are wary",
-   "url": "https://www.theverge.com/report/1015811/ai-shopping-agents-blocked-amazon-the-realreal-target-meta-muse",
-   "date": "2026-10-22T12:30:00+00:00",
-   "excerpt": "Using an AI agent to shop for you is a strange experience. Tech companies have marketed them as personal assistants - the democratizing of labor that ordinarily would only be available to the rich and powerful. In practice, at least for buying things, it's more like sending an anxious and apologeti…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Claude did not invent scorpion antivenom",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1016443/anthropic-claude-citrini-vibecoding-scorpion-antivenom",
-   "date": "2026-10-22T12:21:07+00:00",
-   "excerpt": "An investment research firm wanted to prove AI could revolutionize drug development. So they teamed up with Anthropic to see whether an unreleased version of Claude could make scorpion antivenom. It couldn't. It came up with some promising starting points, but nothing close to an actual drug, exper…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Eiliko maker says it’s hiring an ‘independent security firm’ after Verge report on its insecure robots",
-   "url": "https://www.theverge.com/news/1015824/eiliko-energize-lab-statement-on-robot-hack-breach",
-   "date": "2026-10-22T11:00:00+00:00",
-   "excerpt": "Eiliko, a cute robot charm you can hang on your bag with built-in AI conversations, turned out to be a security nightmare. It told owners that \"your secrets are safe with me,\" but hackers could easily read complete transcripts of everything we told the toy, and that was just the beginning. The Verg…",
    "source": "The Verge AI",
    "category": "Press"
   }
