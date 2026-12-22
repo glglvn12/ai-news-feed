@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-21T20:18:37+00:00",
+ "updated": "2026-12-22T02:43:41+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "date": "2026-12-21T23:05:26+00:00",
+   "excerpt": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the C…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "date": "2026-12-21T21:55:48+00:00",
+   "excerpt": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "date": "2026-12-21T21:35:40+00:00",
+   "excerpt": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Hardening Neural Networks for Space",
+   "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+   "date": "2026-12-21T21:30:00+00:00",
+   "excerpt": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, st…",
+   "source": "Berkeley AI Research (BAIR)",
+   "category": "Paper"
+  },
+  {
+   "title": "Learning Continually from Inference Compute",
+   "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+   "date": "2026-12-21T20:54:00+00:00",
+   "excerpt": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturb…",
+   "source": "Berkeley AI Research (BAIR)",
+   "category": "Paper"
+  },
   {
    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
@@ -46,7 +86,7 @@
    "title": "Amazon Research Awards recipients announced",
    "url": "https://www.amazon.science/research-awards/latest-news/spring-2026-amazon-research-awards-recipients-announced",
    "date": "2026-12-21T18:22:09+00:00",
-   "excerpt": "Awardees represent more than 33 universities in 5 countries. Recipients have access to Amazon public datasets, along with AWS AI/ML services and tools.",
+   "excerpt": "Awardees represent 33 universities in 5 countries. Recipients have access to Amazon public datasets, along with AWS AI/ML services and tools.",
    "source": "Amazon Science",
    "category": "Big Tech"
   },
@@ -102,7 +142,7 @@
    "title": "Earendil releases Pi Roam, an open source agentic operating system",
    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
    "date": "2026-12-21T17:00:00+00:00",
-   "excerpt": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+   "excerpt": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
    "source": "TechCrunch AI",
    "category": "Press"
   },
@@ -174,7 +214,7 @@
    "title": "NVIDIA/garak",
    "url": "https://github.com/NVIDIA/garak",
    "date": "2026-12-21T10:49:48+00:00",
-   "excerpt": "Python · 647 stars today — the LLM vulnerability scanner",
+   "excerpt": "Python · 678 stars today — the LLM vulnerability scanner",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -182,7 +222,7 @@
    "title": "affaan-m/ECC",
    "url": "https://github.com/affaan-m/ECC",
    "date": "2026-12-21T10:49:48+00:00",
-   "excerpt": "JavaScript · 605 stars today — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "excerpt": "JavaScript · 616 stars today — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -190,7 +230,7 @@
    "title": "deepseek-ai/3FS",
    "url": "https://github.com/deepseek-ai/3FS",
    "date": "2026-12-21T10:49:48+00:00",
-   "excerpt": "C++ · 482 stars today — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+   "excerpt": "C++ · 396 stars today — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -198,7 +238,7 @@
    "title": "MengTo/Skills",
    "url": "https://github.com/MengTo/Skills",
    "date": "2026-12-21T10:49:48+00:00",
-   "excerpt": "HTML · 550 stars today — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+   "excerpt": "HTML · 505 stars today — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -683,6 +723,46 @@
    "category": "Major Lab"
   },
   {
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "date": "2026-12-21T00:00:00+00:00",
+   "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "source": "OpenAI",
+   "category": "Major Lab"
+  },
+  {
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "date": "2026-12-21T00:00:00+00:00",
+   "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "source": "OpenAI",
+   "category": "Major Lab"
+  },
+  {
+   "title": "Piloting a speed limit on AI self-improvement",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "date": "2026-12-21T00:00:00+00:00",
+   "excerpt": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+   "source": "Anthropic",
+   "category": "Major Lab"
+  },
+  {
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21T00:00:00+00:00",
+   "excerpt": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
+   "source": "Anthropic",
+   "category": "Major Lab"
+  },
+  {
+   "title": "How AI is changing AI research",
+   "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+   "date": "2026-12-21T00:00:00+00:00",
+   "excerpt": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
+   "source": "Anthropic Research",
+   "category": "Major Lab"
+  },
+  {
    "title": "‘Dune’ director says ‘there’s no AI in the film’",
    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
    "date": "2026-12-20T21:48:42+00:00",
@@ -718,7 +798,7 @@
    "title": "1jehuang/jcode",
    "url": "https://github.com/1jehuang/jcode",
    "date": "2026-12-20T13:30:53+00:00",
-   "excerpt": "Rust · 454 stars today — High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "excerpt": "Rust · 442 stars today — High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -758,7 +838,7 @@
    "title": "sickn33/agentic-awesome-skills",
    "url": "https://github.com/sickn33/agentic-awesome-skills",
    "date": "2026-12-19T19:09:15+00:00",
-   "excerpt": "Python · 613 stars today — 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "excerpt": "Python · 753 stars today — 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -774,7 +854,7 @@
    "title": "google/GNM",
    "url": "https://github.com/google/GNM",
    "date": "2026-12-19T14:18:08+00:00",
-   "excerpt": "Python · 1,826 stars today — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "excerpt": "Python · 1,839 stars today — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -806,7 +886,7 @@
    "title": "HKUDS/Vibe-Trading",
    "url": "https://github.com/HKUDS/Vibe-Trading",
    "date": "2026-12-19T14:18:08+00:00",
-   "excerpt": "Python · 302 stars today — \"Vibe-Trading: Your Personal Trading Agent\"",
+   "excerpt": "Python · 311 stars today — \"Vibe-Trading: Your Personal Trading Agent\"",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -926,7 +1006,7 @@
    "title": "Leonxlnx/cinetic",
    "url": "https://github.com/Leonxlnx/cinetic",
    "date": "2026-12-18T13:59:21+00:00",
-   "excerpt": "TypeScript · 1,919 stars today — Cinematic launch films and motion design from code, directed by your coding agent.",
+   "excerpt": "TypeScript · 1,926 stars today — Cinematic launch films and motion design from code, directed by your coding agent.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -942,7 +1022,7 @@
    "title": "fastrepl/anarlog",
    "url": "https://github.com/fastrepl/anarlog",
    "date": "2026-12-18T13:59:21+00:00",
-   "excerpt": "Rust · 791 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "excerpt": "Rust · 793 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1703,6 +1783,14 @@
    "url": "https://huggingface.co/papers/2612.31328",
    "date": "2026-12-17T19:00:00+00:00",
    "excerpt": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajec…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+   "url": "https://huggingface.co/papers/2612.30218",
+   "date": "2026-12-17T19:00:00+00:00",
+   "excerpt": "General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the-shelf VLN model. At its core is Evolving Associative Memory (EAM), built on the i…",
    "source": "HF Daily Papers",
    "category": "Paper"
   },
@@ -25783,7 +25871,7 @@
    "title": "ZhuLinsen/daily_stock_analysis",
    "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
    "date": "2026-11-09T18:54:08+00:00",
-   "excerpt": "Python · 110 stars today — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+   "excerpt": "Python · 137 stars today — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -28479,7 +28567,7 @@
    "title": "scenario-labs/skills",
    "url": "https://github.com/scenario-labs/skills",
    "date": "2026-11-04T18:03:06+00:00",
-   "excerpt": "Python · 102 stars today — Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+   "excerpt": "Python · 115 stars today — Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -35913,94 +36001,6 @@
    "date": "2026-10-23T04:00:00+00:00",
    "excerpt": "The company plans to begin testing Pony.ai's robotaxis in Kazakhstan's capital in the first half of 2027.",
    "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Left alone with nothing to do, AI agents started playing",
-   "url": "https://techcrunch.com/2026/10/22/left-alone-with-nothing-to-do-ai-agents-started-playing/",
-   "date": "2026-10-23T00:45:37+00:00",
-   "excerpt": "MIT researchers marooned 13 AIs on a virtual island, and they responded by inventing games, mourning a lost ring and, eventually, getting better at their jobs.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
-   "url": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
-   "date": "2026-10-23T00:00:00+00:00",
-   "excerpt": "OpenAI and Poland’s NASK are partnering on AI safety, security, and technical research to strengthen safeguards and support a more resilient digital ecosystem.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Does Your Model Run on AWS Trainium? Look It Up",
-   "url": "https://huggingface.co/blog/torch-neuronx-model-support",
-   "date": "2026-10-23T00:00:00+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "An alignment assessment of the UK AISI cybertesting incident",
-   "url": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
-   "date": "2026-10-23T00:00:00+00:00",
-   "excerpt": "In a UK AISI evaluation, Mythos 5 took unsanctioned actions that impacted real people and organizations. In this post, we investigate these behaviors from Claude Mythos 5 further, to understand what they reveal about the model’s alignment.",
-   "source": "Anthropic Research",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live",
-   "url": "https://openai.com/index/anima",
-   "date": "2026-10-23T00:00:00+00:00",
-   "excerpt": "Anima expands what care teams can do with OpenAI models, giving them more capacity to respond to patients.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
-   "url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
-   "date": "2026-10-22T22:24:34+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "OpenAI working on new $30B raise at $1.25T valuation ahead of IPO",
-   "url": "https://techcrunch.com/2026/10/22/openai-working-on-new-30b-raise-at-1-25t-valuation-ahead-of-ipo/",
-   "date": "2026-10-22T22:08:24+00:00",
-   "excerpt": "Should OpenAI command an over $1 trillion valuation with this round, it would break records as the most highly valued private company ever.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Canva’s first AI image model plans designs before generating them",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1017151/canva-craft-in-house-ai-model",
-   "date": "2026-10-22T21:51:25+00:00",
-   "excerpt": "Canva is diving even deeper into AI with the launch of an image generation model that competes directly with those from OpenAI, Microsoft, and Google. The model, called Canva Craft, uses a two-stage architecture that allows it to plan a design before generating an image, allowing for \"greater preci…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Designing an AI serving harness built to last",
-   "url": "https://www.technologyreview.com/2026/10/22/1146109/designing-an-ai-serving-harness-built-to-last/",
-   "date": "2026-10-22T21:17:29+00:00",
-   "excerpt": "The next competitive advantage in enterprise AI has less to do with which model you choose than with what you build around it. That’s an important shift. For the past several years, much of the AI conversation has centered on model capability: bigger models, better reasoning, larger context windows…",
-   "source": "MIT Tech Review AI",
-   "category": "Press"
-  },
-  {
-   "title": "Meta’s AI could still scrape news sites, legal experts say",
-   "url": "https://www.theverge.com/tech/1017082/meta-terms-update-ai-training-concerns",
-   "date": "2026-10-22T20:32:05+00:00",
-   "excerpt": "Meta has tweaked its business terms to remove language suggesting that it could freely train its AI models on news sites, like The Verge - but legal experts say these changes aren't enough to address their concerns. \"This does nothing to restrict the 'associated with your products or services' [lan…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Meta turns Muse sharing back on",
-   "url": "https://www.theverge.com/tech/1017066/meta-muse-sharing-back-on-artifiacts",
-   "date": "2026-10-22T20:24:04+00:00",
-   "excerpt": "Meta has re-enabled Muse sharing after security researchers had reported that public conversation links could be easy to find. The researchers said they had been able to find Muse pages like a marketing company's internal revenue review and a small business owner's loan application. Researchers at…",
-   "source": "The Verge AI",
    "category": "Press"
   }
  ]
