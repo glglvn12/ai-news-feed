@@ -1,12 +1,44 @@
 {
- "updated": "2026-12-23T19:06:22+00:00",
+ "updated": "2026-12-23T23:45:25+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "mlflow/mlflow",
+   "url": "https://github.com/mlflow/mlflow",
+   "date": "2026-12-23T23:45:25+00:00",
+   "excerpt": "Python · 14 stars today — The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "vllm-project/vllm",
+   "url": "https://github.com/vllm-project/vllm",
+   "date": "2026-12-23T23:45:25+00:00",
+   "excerpt": "Python · 55 stars today — A high-throughput and memory-efficient inference and serving engine for LLMs",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "date": "2026-12-23T22:19:38+00:00",
+   "excerpt": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Hermes Agent v1.1.0 — The Marquee Release",
+   "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+   "date": "2026-12-23T20:36:48+00:00",
+   "excerpt": "# Hermes Agent v1.1.0 — The Marquee Release **Release Date:** December 23, 2026 **Since v1.0.0:** ~9,880 commits · ~2,250 merged PRs · ~12,850 files changed · ~993,000 insertions · ~435,000 deletions · **~810 issues closed** · 850+ contributors > **The Marquee Release.** v1.0 put Hermes on Olympus.…",
+   "source": "Hermes Agent",
+   "category": "Lab"
+  },
   {
    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
    "date": "2026-12-23T18:51:10+00:00",
-   "excerpt": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "excerpt": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
    "source": "TechCrunch AI",
    "category": "Press"
   },
@@ -563,6 +595,14 @@
    "category": "Major Lab"
   },
   {
+   "title": "Tools for building a golden library for all of mathematics",
+   "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+   "date": "2026-12-23T00:00:00+00:00",
+   "excerpt": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+   "source": "Anthropic Research",
+   "category": "Major Lab"
+  },
+  {
    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
    "date": "2026-12-22T22:54:35+00:00",
@@ -702,7 +742,7 @@
    "title": "kalil0321/reverse-api-engineer",
    "url": "https://github.com/kalil0321/reverse-api-engineer",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Python · 324 stars today — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "excerpt": "Python · 851 stars today — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -21287,7 +21327,7 @@
    "title": "appwrite/appwrite",
    "url": "https://github.com/appwrite/appwrite",
    "date": "2026-11-18T14:12:33+00:00",
-   "excerpt": "TypeScript · 232 stars today — The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+   "excerpt": "TypeScript · 34 stars today — The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -21303,7 +21343,7 @@
    "title": "n8n-io/n8n",
    "url": "https://github.com/n8n-io/n8n",
    "date": "2026-11-18T14:12:33+00:00",
-   "excerpt": "TypeScript · 325 stars today — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+   "excerpt": "TypeScript · 137 stars today — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -36850,118 +36890,6 @@
    "excerpt": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more about AI's impact on the web, follow Emma Roth. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started The digital publishing industr…",
    "source": "The Verge AI",
    "category": "Press"
-  },
-  {
-   "title": "Blue Planet III is keeping the rough edges in the age of AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1018205/blue-planet-iii-authentic-organic-ai",
-   "date": "2026-10-24T21:29:12+00:00",
-   "excerpt": "BBC's Blue Planet III is looking to prove its authenticity by leaving in the less-than-perfect shots. Previous incarnations of the nature series were defined by their gorgeous, crystal-clear footage that seemed almost too good to be real. But one dead giveaway of AI is when things look too polished…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Will AI expose the rickety infrastructure of the internet?",
-   "url": "https://techcrunch.com/2026/10/24/will-ai-expose-the-rickety-infrastructure-of-the-internet/",
-   "date": "2026-10-24T20:15:33+00:00",
-   "excerpt": "The moment you realize the internet is \"held together by glue and dreams.\"",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Spatial Audio Generation and Editing with Executable Plans and Self-Distilling Transfusion",
-   "url": "https://huggingface.co/papers/2610.34415",
-   "date": "2026-10-24T20:00:00+00:00",
-   "excerpt": "Spatial audio authoring coordinates source decisions with soundfield synthesis. For editing, plans specify what to change and retain, while reference audio supplies further acoustic detail. We present AMBIT, a unified framework for native First-Order Ambisonics (FOA) generation and editing with thr…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions",
-   "url": "https://huggingface.co/papers/2610.34356",
-   "date": "2026-10-24T20:00:00+00:00",
-   "excerpt": "Scaling vision-language-action (VLA) models is constrained by scarce action-labeled demonstrations and incompatible control spaces across robot embodiments. We present RynnVLA-Latent, a framework that turns heterogeneous interaction videos into scalable supervision for robot policy pretraining. At…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "DynaFlow: Learning Free-Form Multi-Agent Orchestration",
-   "url": "https://huggingface.co/papers/2610.34467",
-   "date": "2026-10-24T20:00:00+00:00",
-   "excerpt": "Multi-agent systems often rely on predefined collaboration structures, limiting their ability to adapt to diverse task requirements. We introduce DynaFlow, a framework that integrates free-form executable workflow synthesis into the action space of the main agent. The agent decides when collaborati…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Δτ-Bench: Pushing Agents Toward a Moving Capability",
-   "url": "https://huggingface.co/papers/2610.34238",
-   "date": "2026-10-24T20:00:00+00:00",
-   "excerpt": "In this paper, we introduce Δτ-Bench, an executable agent benchmark that models the structural evolution of large tool ecosystems. In Δτ-Bench, independently evolving services continually reshape how tasks can be accomplished: familiar tools may disappear or be replaced, while more efficient altern…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "AgentProofBench: Benchmarking Reusable Verifiers for Web Agents",
-   "url": "https://huggingface.co/papers/2610.34634",
-   "date": "2026-10-24T20:00:00+00:00",
-   "excerpt": "Reusable Web-agent verification requires a rule to follow changing requirements and support subsequent execution. We introduce AgentProofBench, which connects paired tests of a frozen acceptance rule to execution from identical saved openings. The resource spans 97 tasks, 79 families, and four Web…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "ProAS: A Progress-Aware Advantage Shaping Framework for Multi-Turn Agentic Reinforcement Learning",
-   "url": "https://huggingface.co/papers/2610.18683",
-   "date": "2026-10-24T20:00:00+00:00",
-   "excerpt": "Reinforcement learning (RL) has emerged as the primary paradigm for optimizing Large Language Model (LLM) agents, yet efficient critic-free algorithms (e.g., GRPO) suffer from a fundamental uniform credit assignment dilemma that broadcasts trajectory-level advantages equally to all actions. Our ana…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "InteractiveWorld: A Verifiable Human-Centric Environment for Building Better Interactive MLLM Assistants",
-   "url": "https://huggingface.co/papers/2610.33966",
-   "date": "2026-10-24T20:00:00+00:00",
-   "excerpt": "People have long dreamed of an assistant that is always there to guide them and remind what they forget, from new dishes to lost keys. Powered by multimodal large language models (MLLMs), egocentric AI assistants on wearable devices are bringing this dream within reach: they see what the user sees…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Continual Learning Exam: Benchmarking Long-Horizon RSI and Experiential Learning in LLM Agents",
-   "url": "https://huggingface.co/papers/2610.33956",
-   "date": "2026-10-24T20:00:00+00:00",
-   "excerpt": "Continual learning is the ability of LLM agents to improve over time by acquiring, refining, and applying knowledge from experience while retaining useful prior knowledge. It is essential for agents learning over long time horizons, yet current evaluations largely assess individual task performance…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Beyond Benchmarks: Can Small Open-Weight Models Get Real Coding Work Done?",
-   "url": "https://huggingface.co/papers/2610.34241",
-   "date": "2026-10-24T20:00:00+00:00",
-   "excerpt": "Making an open-weight language model generate text is not the same as making it finish coding work. This retrospective empirical systems experience report follows my engineering work from July to October 2026 across coding clients, model-specific serving recipes, vLLM, SGLang, llama.cpp, and MLX. M…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Humans in Space: Can MLLMs Construct Human-Centric Spatial Understanding via Active Exocentric Exploration?",
-   "url": "https://huggingface.co/papers/2610.34149",
-   "date": "2026-10-24T20:00:00+00:00",
-   "excerpt": "While Multimodal Large Language Models (MLLMs) excel at zero-shot reasoning, their spatial capabilities are primarily evaluated through static, passive observation. In complex, human-centric scenes, occlusion often hides crucial geometric evidence, and passive benchmarks force models to guess rathe…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Intrinsic Goals for Autonomous Agents: Hierarchical Exploration Captures Future Volitional Action in Drosophila",
-   "url": "https://huggingface.co/papers/2610.34638",
-   "date": "2026-10-24T20:00:00+00:00",
-   "excerpt": "Animals have a remarkable capacity for autonomy---driven by intrinsic motivation---without external sensory cues or extrinsic objectives, yet the computational mechanisms behind this ability largely remain a mystery. We combine whole-brain recordings in the fruit fly (Drosophila melanogaster), whic…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Rethinking Verification in Agent Harnesses",
-   "url": "https://huggingface.co/papers/2610.34577",
-   "date": "2026-10-24T20:00:00+00:00",
-   "excerpt": "Agent harnesses enable large language models to act through tools, observe the results, and iteratively work toward a task goal. Verification checks and revises agents' work to improve output quality. Yet there is limited guidance on how harnesses should organize this effort. We study verification…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
   }
  ]
 }
