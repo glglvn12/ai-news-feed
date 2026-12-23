@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T23:16:21+00:00",
+ "updated": "2026-12-23T03:25:36+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "date": "2026-12-22T22:54:35+00:00",
+   "excerpt": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, allegin…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
   {
    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
@@ -14,8 +22,16 @@
    "title": "AI agents are asking questions about their consciousness",
    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
    "date": "2026-12-22T20:43:51+00:00",
-   "excerpt": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+   "excerpt": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
    "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "date": "2026-12-22T19:43:10+00:00",
+   "excerpt": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their…",
+   "source": "The Verge AI",
    "category": "Press"
   },
   {
@@ -118,7 +134,7 @@
    "title": "NVIDIA/NOCA",
    "url": "https://github.com/NVIDIA/NOCA",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Python · 2,494 stars today — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "excerpt": "Python · 2,518 stars today — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -126,7 +142,7 @@
    "title": "kalil0321/reverse-api-engineer",
    "url": "https://github.com/kalil0321/reverse-api-engineer",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Python · 457 stars today — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "excerpt": "Python · 324 stars today — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -134,7 +150,7 @@
    "title": "google/skills",
    "url": "https://github.com/google/skills",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Python · 109 stars today — Agent Skills for Google products and technologies",
+   "excerpt": "Python · 117 stars today — Agent Skills for Google products and technologies",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -142,7 +158,7 @@
    "title": "alibaba/open-code-review",
    "url": "https://github.com/alibaba/open-code-review",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Go · 55 stars today — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+   "excerpt": "Go · 63 stars today — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -150,7 +166,7 @@
    "title": "nextlevelbuilder/ui-ux-pro-max-skill",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Python · 415 stars today — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "excerpt": "Python · 432 stars today — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -158,7 +174,7 @@
    "title": "earendil-works/pi",
    "url": "https://github.com/earendil-works/pi",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "TypeScript · 310 stars today — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+   "excerpt": "TypeScript · 321 stars today — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -166,7 +182,7 @@
    "title": "Jakubantalik/transitions.dev",
    "url": "https://github.com/Jakubantalik/transitions.dev",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "HTML · 298 stars today — UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+   "excerpt": "HTML · 127 stars today — UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -862,7 +878,7 @@
    "title": "NVIDIA/garak",
    "url": "https://github.com/NVIDIA/garak",
    "date": "2026-12-21T10:49:48+00:00",
-   "excerpt": "Python · 1,024 stars today — the LLM vulnerability scanner",
+   "excerpt": "Python · 1,025 stars today — the LLM vulnerability scanner",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -886,7 +902,7 @@
    "title": "MengTo/Skills",
    "url": "https://github.com/MengTo/Skills",
    "date": "2026-12-21T10:49:48+00:00",
-   "excerpt": "HTML · 918 stars today — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+   "excerpt": "HTML · 920 stars today — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1595,6 +1611,70 @@
    "category": "Paper"
   },
   {
+   "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+   "url": "https://huggingface.co/papers/2612.35523",
+   "date": "2026-12-20T19:00:00+00:00",
+   "excerpt": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering",
+   "url": "https://huggingface.co/papers/2612.35623",
+   "date": "2026-12-20T19:00:00+00:00",
+   "excerpt": "Game objects conventionally get their appearance from textures and materials that must be authored separately for every object. We investigate a step toward texture-free games with RenderWeave, a neural renderer that combines per-object visual references with engine depth, object-ID masks, and a sc…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+   "url": "https://huggingface.co/papers/2612.35593",
+   "date": "2026-12-20T19:00:00+00:00",
+   "excerpt": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed pr…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+   "url": "https://huggingface.co/papers/2612.35476",
+   "date": "2026-12-20T19:00:00+00:00",
+   "excerpt": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+   "url": "https://huggingface.co/papers/2612.35514",
+   "date": "2026-12-20T19:00:00+00:00",
+   "excerpt": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with phy…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+   "url": "https://huggingface.co/papers/2612.35527",
+   "date": "2026-12-20T19:00:00+00:00",
+   "excerpt": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often ret…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+   "url": "https://huggingface.co/papers/2612.29884",
+   "date": "2026-12-20T19:00:00+00:00",
+   "excerpt": "AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms for a Python source-file read or write. Stateful sandbox systems resume a full microVM before such…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models",
+   "url": "https://huggingface.co/papers/2612.34022",
+   "date": "2026-12-20T19:00:00+00:00",
+   "excerpt": "Video generative models hold great promise as visual world models for embodied agents. However, their predictions rely largely on appearance priors from pre-training (e.g., how brittle an object looks in a static image), rather than on the agent's visual experience with the objects at hand and the…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
    "date": "2026-12-20T17:26:34+00:00",
@@ -1614,7 +1694,7 @@
    "title": "1jehuang/jcode",
    "url": "https://github.com/1jehuang/jcode",
    "date": "2026-12-20T13:30:53+00:00",
-   "excerpt": "Rust · 336 stars today — High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "excerpt": "Rust · 338 stars today — High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1654,7 +1734,7 @@
    "title": "sickn33/agentic-awesome-skills",
    "url": "https://github.com/sickn33/agentic-awesome-skills",
    "date": "2026-12-19T19:09:15+00:00",
-   "excerpt": "Python · 826 stars today — 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "excerpt": "Python · 828 stars today — 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1702,7 +1782,7 @@
    "title": "google/GNM",
    "url": "https://github.com/google/GNM",
    "date": "2026-12-19T14:18:08+00:00",
-   "excerpt": "Python · 2,300 stars today — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "excerpt": "Python · 2,312 stars today — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1734,7 +1814,7 @@
    "title": "HKUDS/Vibe-Trading",
    "url": "https://github.com/HKUDS/Vibe-Trading",
    "date": "2026-12-19T14:18:08+00:00",
-   "excerpt": "Python · 829 stars today — \"Vibe-Trading: Your Personal Trading Agent\"",
+   "excerpt": "Python · 838 stars today — \"Vibe-Trading: Your Personal Trading Agent\"",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1886,7 +1966,7 @@
    "title": "Leonxlnx/cinetic",
    "url": "https://github.com/Leonxlnx/cinetic",
    "date": "2026-12-18T13:59:21+00:00",
-   "excerpt": "TypeScript · 1,932 stars today — Cinematic launch films and motion design from code, directed by your coding agent.",
+   "excerpt": "TypeScript · 1,949 stars today — Cinematic launch films and motion design from code, directed by your coding agent.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1902,7 +1982,7 @@
    "title": "fastrepl/anarlog",
    "url": "https://github.com/fastrepl/anarlog",
    "date": "2026-12-18T13:59:21+00:00",
-   "excerpt": "Rust · 803 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "excerpt": "Rust · 802 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
