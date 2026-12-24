@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-24T06:19:52+00:00",
+ "updated": "2026-12-24T14:54:46+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "google-gemini/demolab",
+   "url": "https://github.com/google-gemini/demolab",
+   "date": "2026-12-24T14:54:46+00:00",
+   "excerpt": "JavaScript · 550 stars today — Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "date": "2026-12-24T14:54:46+00:00",
+   "excerpt": "TypeScript · 3,007 stars today — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "f/prompts.chat",
+   "url": "https://github.com/f/prompts.chat",
+   "date": "2026-12-24T14:54:46+00:00",
+   "excerpt": "MDX · 146 stars today — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "BerriAI/litellm",
+   "url": "https://github.com/BerriAI/litellm",
+   "date": "2026-12-24T14:54:46+00:00",
+   "excerpt": "Python · 80 stars today — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "pingdotgg/t3code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "date": "2026-12-24T14:54:46+00:00",
+   "excerpt": "TypeScript · 1,050 stars today — The best way to control Claude Code, Codex and more from any computer or phone",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "pydantic/monty",
+   "url": "https://github.com/pydantic/monty",
+   "date": "2026-12-24T14:54:46+00:00",
+   "excerpt": "Rust · 124 stars today — A secure Python sandbox, written in Rust, for code written by AI.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "date": "2026-12-24T13:08:03+00:00",
+   "excerpt": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A vari…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "The night sky is not your server farm",
+   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "date": "2026-12-24T12:00:00+00:00",
+   "excerpt": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, havin…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "date": "2026-12-24T10:50:37+00:00",
+   "excerpt": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" Op…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "AI is giving people an extreme case of future shock",
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "date": "2026-12-24T10:00:00+00:00",
+   "excerpt": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-per…",
+   "source": "MIT Tech Review AI",
+   "category": "Press"
+  },
   {
    "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
    "url": "https://arxiv.org/abs/2612.37838",
@@ -1187,6 +1267,86 @@
    "category": "Paper"
   },
   {
+   "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+   "url": "https://huggingface.co/papers/2612.38888",
+   "date": "2026-12-22T19:00:00+00:00",
+   "excerpt": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Prev…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+   "url": "https://huggingface.co/papers/2612.39004",
+   "date": "2026-12-22T19:00:00+00:00",
+   "excerpt": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential w…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+   "url": "https://huggingface.co/papers/2612.39690",
+   "date": "2026-12-22T19:00:00+00:00",
+   "excerpt": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomo…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "url": "https://huggingface.co/papers/2612.39766",
+   "date": "2026-12-22T19:00:00+00:00",
+   "excerpt": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearanc…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT",
+   "url": "https://huggingface.co/papers/2612.39322",
+   "date": "2026-12-22T19:00:00+00:00",
+   "excerpt": "Transformers such as the Physics-Informed Token Transformer (PITT) are increasingly applied to time-dependent PDEs, yet what their attention actually does, or whether it is even used, is rarely tested. Attention maps offer only correlational evidence: a model can achieve comparable accuracy while i…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
+   "url": "https://huggingface.co/papers/2612.38632",
+   "date": "2026-12-22T19:00:00+00:00",
+   "excerpt": "Models for spatial intelligence are largely built per task, yet they share one computation: they encode images into a latent scene memory and read it out. Since many of these tasks depend on camera motion and metric 3D structure, we ask: can pose and geometry pretraining alone produce one memory th…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+   "url": "https://huggingface.co/papers/2612.39604",
+   "date": "2026-12-22T19:00:00+00:00",
+   "excerpt": "Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynamics, and multi-step planning implicitly into neural weights. As a result, they…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+   "url": "https://huggingface.co/papers/2612.39200",
+   "date": "2026-12-22T19:00:00+00:00",
+   "excerpt": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple materials, carry decisions across stages, and produce structured…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+   "url": "https://huggingface.co/papers/2612.38446",
+   "date": "2026-12-22T19:00:00+00:00",
+   "excerpt": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of tokens before every move, so a single round takes seconds even on a datacenter G…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset",
+   "url": "https://huggingface.co/papers/2612.39286",
+   "date": "2026-12-22T19:00:00+00:00",
+   "excerpt": "Endoscopic polyp segmentation models are commonly trained as still-image segmenters, yet their clinical deployment faces video-style failures caused by camera displacement, motion blur, transient defocus, and quality fluctuation. Static augmentation can diversify appearances, but it still treats ea…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
    "date": "2026-12-22T16:41:50+00:00",
@@ -1278,7 +1438,7 @@
    "title": "NVIDIA/NOCA",
    "url": "https://github.com/NVIDIA/NOCA",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Python · 2,957 stars today — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "excerpt": "Python · 1,654 stars today — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1294,7 +1454,7 @@
    "title": "google/skills",
    "url": "https://github.com/google/skills",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Python · 430 stars today — Agent Skills for Google products and technologies",
+   "excerpt": "Python · 265 stars today — Agent Skills for Google products and technologies",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1302,7 +1462,7 @@
    "title": "alibaba/open-code-review",
    "url": "https://github.com/alibaba/open-code-review",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Go · 414 stars today — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+   "excerpt": "Go · 440 stars today — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1310,7 +1470,7 @@
    "title": "nextlevelbuilder/ui-ux-pro-max-skill",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Python · 1,249 stars today — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "excerpt": "Python · 1,267 stars today — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1318,7 +1478,7 @@
    "title": "earendil-works/pi",
    "url": "https://github.com/earendil-works/pi",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "TypeScript · 526 stars today — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+   "excerpt": "TypeScript · 424 stars today — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -3350,7 +3510,7 @@
    "title": "fastrepl/anarlog",
    "url": "https://github.com/fastrepl/anarlog",
    "date": "2026-12-18T13:59:21+00:00",
-   "excerpt": "Rust · 648 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "excerpt": "Rust · 378 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -30863,7 +31023,7 @@
    "title": "Thysrael/Horizon",
    "url": "https://github.com/Thysrael/Horizon",
    "date": "2026-11-04T18:03:06+00:00",
-   "excerpt": "Python · 121 stars today — 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+   "excerpt": "Python · 360 stars today — 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -34119,7 +34279,7 @@
    "title": "anthropics/skills",
    "url": "https://github.com/anthropics/skills",
    "date": "2026-10-30T13:07:23+00:00",
-   "excerpt": "Python · 1,679 stars today — Public repository for Agent Skills",
+   "excerpt": "Python · 417 stars today — Public repository for Agent Skills",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -37433,46 +37593,6 @@
    "date": "2026-10-25T16:57:32+00:00",
    "excerpt": "\"Despite massive investments and widespread hype around artificial intelligence, the technology has delivered zero financial payoff to corporate America outside of tech.\"",
    "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "The hottest AI wearables and gadgets you should know about",
-   "url": "https://techcrunch.com/2026/10/25/the-hottest-ai-wearables-and-gadgets-you-should-know-about/",
-   "date": "2026-10-25T14:10:00+00:00",
-   "excerpt": "We compiled a list of all the hottest AI wearables, including Muse Charm, Bee, Friend, Plaud, and more.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "r/opensource just banned AI, non-English speakers, and more",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1018217/reddit-opensource-ai-ban",
-   "date": "2026-10-25T13:25:32+00:00",
-   "excerpt": "The mods at r/opensource posted new submission rules that, among other things, banned projects that use AI. The post made Saturday evening opens by saying, \"If your project uses AI, is made by AI, or is intended for AI, it's not welcome on r/opensource. AI, as it exists today, is incongruent to thi…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "TauricResearch/TradingAgents",
-   "url": "https://github.com/TauricResearch/TradingAgents",
-   "date": "2026-10-25T12:37:11+00:00",
-   "excerpt": "TypeScript · 215 stars today — TradingAgents: Towards Agentic Finance Research",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "AgriciDaniel/claude-seo",
-   "url": "https://github.com/AgriciDaniel/claude-seo",
-   "date": "2026-10-25T12:37:11+00:00",
-   "excerpt": "Python · 197 stars today — Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting.…",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "Google’s AI search changes upended online publishing",
-   "url": "https://www.theverge.com/column/1017983/google-ai-search-online-publishing",
-   "date": "2026-10-25T12:00:00+00:00",
-   "excerpt": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more about AI's impact on the web, follow Emma Roth. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started The digital publishing industr…",
-   "source": "The Verge AI",
    "category": "Press"
   }
  ]
