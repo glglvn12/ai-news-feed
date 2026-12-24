@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-24T14:54:46+00:00",
+ "updated": "2026-12-24T20:42:10+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "date": "2026-12-24T18:00:00+00:00",
+   "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septemb…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Why tech made us feel insane this year",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "date": "2026-12-24T16:01:28+00:00",
+   "excerpt": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "date": "2026-12-24T15:00:00+00:00",
+   "excerpt": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
   {
    "title": "google-gemini/demolab",
    "url": "https://github.com/google-gemini/demolab",
@@ -14,7 +38,7 @@
    "title": "stablyai/orca",
    "url": "https://github.com/stablyai/orca",
    "date": "2026-12-24T14:54:46+00:00",
-   "excerpt": "TypeScript · 3,007 stars today — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "excerpt": "TypeScript · 3,015 stars today — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1343,6 +1367,14 @@
    "url": "https://huggingface.co/papers/2612.39286",
    "date": "2026-12-22T19:00:00+00:00",
    "excerpt": "Endoscopic polyp segmentation models are commonly trained as still-image segmenters, yet their clinical deployment faces video-style failures caused by camera displacement, motion blur, transient defocus, and quality fluctuation. Static augmentation can diversify appearances, but it still treats ea…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Polyphase Looped Language Models",
+   "url": "https://huggingface.co/papers/2612.39608",
+   "date": "2026-12-22T19:00:00+00:00",
+   "excerpt": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state conv…",
    "source": "HF Daily Papers",
    "category": "Paper"
   },
@@ -37344,254 +37376,6 @@
    "url": "https://techcrunch.com/2026/10/25/grok-releases-the-first-seven-minutes-of-its-ai-generated-odyssey/",
    "date": "2026-10-25T21:31:16+00:00",
    "excerpt": "The footage looks okay, as long as you're not seeking artistry, inspiration, or human interest.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "S3AC: Stabilized, Selective, and Scalable Actor-Critic for LLM Reasoning",
-   "url": "https://huggingface.co/papers/2610.35518",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Critic-free methods are widely used in reinforcement learning with verifiable rewards (RLVR) for long chain-of-thought (CoT) reasoning, avoiding difficult and costly critic training. Common alternatives lack token-level credit assignment and typically rely on grouped rollouts to estimate prompt-spe…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Skill^{infty}: Recursive Self-Improvement for Agent Skill Optimization",
-   "url": "https://huggingface.co/papers/2610.35434",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Recursive self-improvement (RSI), in which a system also improves the way it improves, is a long-standing aspiration on the path to AGI. Language agents increasingly store procedural knowledge in reusable skills. Optimizing skills offers a direct way to achieve RSI, because the optimization procedu…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Trustworthy Recursive Self-Improvement in the Era of Large Models: Foundation, Risks, Evaluation and Open Challenges",
-   "url": "https://huggingface.co/papers/2610.35193",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "AI systems built around large models increasingly use experience and feedback to make persistent changes to models, prompts, memories, tools, and workflows. Recursive self-improvement (RSI) extends this process to inductive biases and to the mechanisms that govern future updates, which can themselv…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Work Agents: Systems, Capabilities, and Optimization",
-   "url": "https://huggingface.co/papers/2610.35845",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "As foundation models evolve from information generation to digital work execution, agents are increasingly capable of completing complex tasks across tools, applications, and workflows. However, existing research lacks a unified perspective on how agents reliably accomplish delegated work. To addre…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "StreamVibe: Proactive Video Agents for Evolving User Intent",
-   "url": "https://huggingface.co/papers/2610.34662",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Vision-language models are shifting from offline passive understanding toward online proactive interaction. However, prevailing methods largely rely on explicit requests while miss the implicit user intent (e.g., \"where should I click next?\" while a user navigate a website), meanwhile fail to updat…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "OBB-PBD: Extending Parallel Box Decoding to Oriented Bounding Boxes for Referring Expression Grounding in Aerial Imagery",
-   "url": "https://huggingface.co/papers/2610.35450",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Referring expression grounding in overhead imagery requires oriented bounding boxes rather than horizontal ones, since aerial objects appear at arbitrary orientations. Most grounding models emit box coordinates sequentially; Parallel Box Decoding (PBD) instead predicts all geometry slots in one for…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Constrained Decoding: Harmful or Beneficial? Revisiting Its Impact on LLM Performance",
-   "url": "https://huggingface.co/papers/2610.35328",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Constrained decoding guarantees that Large Language Models (LLMs) produce outputs conforming to predefined formats, but is often assumed to inherently degrade reasoning. We examine this assumption through a taxonomy of three constraint types: format constraints, which enforce output structure; vali…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "More Memory, Better Videos? A Controlled Study of Visual Memory in Long-Video Generation",
-   "url": "https://huggingface.co/papers/2610.35001",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Long-video generators increasingly retrieve past visual observations to prevent identity drift. The intuition is compelling: more access to history should make future video more consistent. But an image can be faithful to the past and wrong for the present. Does visual memory always improve the gen…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Thinking-in-Bets at Test Time Reduces Sycophantic Revisions in LLM Agents",
-   "url": "https://huggingface.co/papers/2610.34654",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Language model agents often abandon correct work when a user challenges it, yet simply telling them to stand firm makes them ignore real mistakes. Once an agent reads a complaint, it tends to discount its own earlier checks in order to agree with the user. We introduce Thinking-in-Bets, a training-…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "EmbodiedLab: Benchmarking Embodied Agents That Act to Know",
-   "url": "https://huggingface.co/papers/2610.35385",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Embodied agents are expected to accomplish real-world goals by deciding for themselves how and when to interact with their surroundings. For many such goals, changing the physical state of the world is the means rather than the end: the agent changes the state of a system through interaction, obser…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "ThinkBit: Search Codewords, Recalibrate Scales, Select by Reasoning",
-   "url": "https://huggingface.co/papers/2610.34886",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Reasoning language models generate thousands of tokens per answer, and generation speed is limited by memory bandwidth, so storing weights in two bits instead of bfloat16 can potentially make inference 8times cheaper. Two-bit methods are usually judged by perplexity and multiple-choice question-ans…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "iPrefBench: A User-Centric Benchmark for Personalized Mobile Use Agents",
-   "url": "https://huggingface.co/papers/2610.34735",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "An agent that truly knows and acts on behalf of its user has been a long-standing promise of AI assistants. Computer-use agents bring this promise within reach by capably executing fully specified tasks across apps. However, real-world user requests are often underspecified. To act correctly for th…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Did the Model Use That? Counterfactual Training Boosts Self-Attribution in Language Models",
-   "url": "https://huggingface.co/papers/2610.35295",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "A fundamental challenge for explainable and accountable language models is revealing how external information influences their answers. This paper examines whether models are self-attributive: that is, whether they indicate when -- and only when -- their responses to questions are influenced by inf…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Benchmarking Obstacle-Conditioned Safety in Household Robot Navigation",
-   "url": "https://huggingface.co/papers/2610.34674",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Safe household navigation requires robots to regulate clearance and speed according to what an obstacle is and how close it is, without unnecessary conservatism. Yet existing evaluations do not test whether semantic safety distinctions are reflected in continuous motion. To that end, we introduce O…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "The Trinity:Capability-Driven Recursive Self-Improvement for Multimodal Agents",
-   "url": "https://huggingface.co/papers/2610.36077",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Multimodal intelligence can be viewed as human-guided co-evolution between worlds and agents through interaction. However, scaling this process faces two bottlenecks: constructing heterogeneous, verifiable environments is costly, and manual Harness iteration cannot keep pace with growing task diver…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "PhysEvolve: Verifier-grounded Self-evolution for Physical Reasoning with Executable Worlds",
-   "url": "https://huggingface.co/papers/2610.34921",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Physical reasoning underpins how embodied systems understand and act in the physical world, yet vision-language models (VLMs) remain unreliable on questions about dynamics and physical causality. Progress is critically constrained by the scarcity of grounded counterfactual training data, as observa…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "MoveBench: A Rubric-Based Benchmark for Evaluating Large Language Models in Sports and Health Coaching",
-   "url": "https://huggingface.co/papers/2610.26185",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Despite rapid advances in large language models (LLMs), their deployment in the sports and health domain remains high-risk due to the absence of domain-specific evaluation benchmarks. Existing general-purpose benchmarks (e.g., MMLU and HELM) primarily assess broad knowledge and reasoning capabiliti…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Learning and Reasoning with Geometry: How Generation Helps Spatial Understanding",
-   "url": "https://huggingface.co/papers/2610.36022",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Image and video generators can produce spatially consistent visual content, but how to use this capability to improve spatial understanding remains underexplored. We study this problem from two perspectives: geometric supervision during training and explicit geometric evidence during inference. To…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "MatAnyone-E: Sparse Memory Propagation for Efficient High-Resolution Video Matting",
-   "url": "https://huggingface.co/papers/2610.35724",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "High-resolution video matting requires preserving fine details, such as hair strands and soft transparency, while maintaining consistency across frames. Memory-based methods achieve strong matting quality by matching current-frame features with information stored from earlier frames, but this proce…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Omni-InteractScope: Benchmarking Proactive and Agentic Interaction in Continuous Omnimodal Streams",
-   "url": "https://huggingface.co/papers/2610.35439",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Omnimodal large language models (Omni-LLMs) are increasingly expected to assist users while observing continuous audiovisual streams. However, existing evaluations provide limited insight into how reliably these models connect stream evidence and user needs to timely, sustained interventions. We in…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "SearchHorizonBench: A Benchmark for Search Value in AI Agents",
-   "url": "https://huggingface.co/papers/2610.34714",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "AI agents must decide when another search is worth its cost. Answer-success probabilities capture question difficulty, while this decision requires estimating the additional benefit of search. We introduce SearchHorizonBench, a benchmark for learning and evaluating search value from execution exper…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Multiscale Policy Optimization for Long-Horizon LLM Agents",
-   "url": "https://huggingface.co/papers/2610.35013",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Long-horizon LLM agents interact with their environments through complete assistant turns while generating each action token by token. We observe that critic values vary primarily across turns, motivating optimization anchored at turns with finer credit allocation among tokens. We propose Multiscal…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "The Lexical Imprint of Pre-training Data",
-   "url": "https://huggingface.co/papers/2602.10657",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "How much of zero-shot benchmark accuracy is captured by word-level alignment between a pre-training corpus and the benchmark target? We study this question through word-level unigram cross-entropy (UCE), a tokenizer-agnostic, model-free measure of lexical alignment between a reference corpus and a…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Lipi-Ghor: A Large-Scale, Diarized, Multi-Domain Bengali Speech Corpus and a Scalable Pipeline for Building It",
-   "url": "https://huggingface.co/papers/2610.36184",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Bengali, spoken by over 230 million people, remains severely under-resourced in spoken language research. Existing open Bengali ASR corpora are confined to short, read or crowd-sourced speech and lack speaker diarization and long-form audio. We present Lipi-Ghor, a large-scale weakly-supervised Ben…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "OmniShowcase: Omnidirectional Subject-Consistent Video Generation from Multi-View Images",
-   "url": "https://huggingface.co/papers/2610.35684",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Generating videos of a specific subject from a few reference images remains challenging when the camera reveals surfaces that are not visible in the input. Early subject-to-video (S2V) methods condition on a single reference image and must therefore infer the subject's unseen appearance and geometr…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "DTCA: Denoising Token Credit Assignment for Reinforcement Learning in Diffusion Language Models",
-   "url": "https://huggingface.co/papers/2610.35201",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Diffusion language models (DLMs) generate text through iterative denoising, enabling bidirectional context modeling and parallel token refinement. Recent studies have applied reinforcement learning (RL) to DLMs and improved their reasoning performance. However, the iterative denoising process makes…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Beyond the Estimate: Wiener-Informed Decoding for Easier Training of Pixel-Space Flow Models",
-   "url": "https://huggingface.co/papers/2610.36192",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Learning velocity fields directly in pixel space is difficult and slow. We show that coarse second-order image statistics can ease this task: frozen Wiener estimates improve velocity learning, with gains extending beyond the linear predictions they explicitly provide. Moreover, we observe similar b…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Evaluating DeepSeek V4.1 Flash-1017 for loss of control and harmful manipulation risks",
-   "url": "https://huggingface.co/papers/2610.35671",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "As frontier language models grow increasingly capable and autonomous, independent third-party evaluations are critical for characterizing their systemic safety risks. While closed-source releases are routinely accompanied by comprehensive system cards, open-weight models receive less scrutiny regar…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Instruction Capacity: Behavior and Degradation of Language Models under Controlled Load",
-   "url": "https://huggingface.co/papers/2610.36095",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "The quality with which language models follow instructions falls as the load grows, yet there is still no quantity that expresses the limit of a model in units of load with an uncertainty. We propose an instrument in which the load consists of rules that replace single-token words in a text without…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Co-Design Bench: Multimodal Collaborative Coding Evaluation for Agentic Models",
-   "url": "https://huggingface.co/papers/2610.35138",
-   "date": "2026-10-25T20:00:00+00:00",
-   "excerpt": "Evaluating human-AI co-design requires testing whether coding agents can translate real users' multimodal requests into working application revisions. We introduce Co-Design Bench, a reference-free benchmark of 273 tasks curated from 37,463 deduplicated queries across 26,314 real user coding sessio…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "AI delivers ‘zero financial payoff’ to most companies, Apollo economist says",
-   "url": "https://techcrunch.com/2026/10/25/ai-delivers-zero-financial-payoff-to-most-companies-according-to-apollo-economist/",
-   "date": "2026-10-25T16:57:32+00:00",
-   "excerpt": "\"Despite massive investments and widespread hype around artificial intelligence, the technology has delivered zero financial payoff to corporate America outside of tech.\"",
    "source": "TechCrunch AI",
    "category": "Press"
   }
