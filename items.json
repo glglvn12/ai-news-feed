@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-25T09:09:24+00:00",
+ "updated": "2026-12-25T16:40:32+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "ccch1mneyyy/dsh-Go",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "date": "2026-12-25T16:40:32+00:00",
+   "excerpt": "Dart · 2,386 stars today — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "date": "2026-12-25T16:40:32+00:00",
+   "excerpt": "Python · 127 stars today — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "date": "2026-12-25T12:00:00+00:00",
+   "excerpt": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
   {
    "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
    "url": "https://arxiv.org/abs/2612.39780",
@@ -494,7 +518,7 @@
    "title": "google-gemini/demolab",
    "url": "https://github.com/google-gemini/demolab",
    "date": "2026-12-24T14:54:46+00:00",
-   "excerpt": "JavaScript · 560 stars today — Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "excerpt": "JavaScript · 882 stars today — Skills, prompts, and scripts used to build and reproduce Gemini model demos",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -518,7 +542,7 @@
    "title": "BerriAI/litellm",
    "url": "https://github.com/BerriAI/litellm",
    "date": "2026-12-24T14:54:46+00:00",
-   "excerpt": "Python · 75 stars today — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+   "excerpt": "Python · 267 stars today — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -526,7 +550,7 @@
    "title": "pingdotgg/t3code",
    "url": "https://github.com/pingdotgg/t3code",
    "date": "2026-12-24T14:54:46+00:00",
-   "excerpt": "TypeScript · 1,051 stars today — The best way to control Claude Code, Codex and more from any computer or phone",
+   "excerpt": "TypeScript · 1,283 stars today — The best way to control Claude Code, Codex and more from any computer or phone",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -534,7 +558,7 @@
    "title": "pydantic/monty",
    "url": "https://github.com/pydantic/monty",
    "date": "2026-12-24T14:54:46+00:00",
-   "excerpt": "Rust · 118 stars today — A secure Python sandbox, written in Rust, for code written by AI.",
+   "excerpt": "Rust · 281 stars today — A secure Python sandbox, written in Rust, for code written by AI.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1006,7 +1030,7 @@
    "title": "mlflow/mlflow",
    "url": "https://github.com/mlflow/mlflow",
    "date": "2026-12-23T23:45:25+00:00",
-   "excerpt": "Python · 14 stars today — The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+   "excerpt": "Python · 95 stars today — The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1151,6 +1175,46 @@
    "url": "https://huggingface.co/papers/2612.31967",
    "date": "2026-12-23T19:00:00+00:00",
    "excerpt": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capabi…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Knowledge Distillation as Conditional Generation",
+   "url": "https://huggingface.co/papers/2507.14503",
+   "date": "2026-12-23T19:00:00+00:00",
+   "excerpt": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative pro…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "url": "https://huggingface.co/papers/2612.41450",
+   "date": "2026-12-23T19:00:00+00:00",
+   "excerpt": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+   "url": "https://huggingface.co/papers/2612.41229",
+   "date": "2026-12-23T19:00:00+00:00",
+   "excerpt": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchange…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+   "url": "https://huggingface.co/papers/2612.41084",
+   "date": "2026-12-23T19:00:00+00:00",
+   "excerpt": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+   "url": "https://huggingface.co/papers/2612.40749",
+   "date": "2026-12-23T19:00:00+00:00",
+   "excerpt": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning…",
    "source": "HF Daily Papers",
    "category": "Paper"
   },
@@ -2110,7 +2174,7 @@
    "title": "kalil0321/reverse-api-engineer",
    "url": "https://github.com/kalil0321/reverse-api-engineer",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Python · 986 stars today — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "excerpt": "Python · 1,522 stars today — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -2126,7 +2190,7 @@
    "title": "alibaba/open-code-review",
    "url": "https://github.com/alibaba/open-code-review",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Go · 444 stars today — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+   "excerpt": "Go · 455 stars today — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -2134,7 +2198,7 @@
    "title": "nextlevelbuilder/ui-ux-pro-max-skill",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Python · 1,251 stars today — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "excerpt": "Python · 1,963 stars today — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -13463,7 +13527,7 @@
    "title": "thesysdev/openui",
    "url": "https://github.com/thesysdev/openui",
    "date": "2026-12-04T14:59:53+00:00",
-   "excerpt": "TypeScript · 1,187 stars today — The Open Standard for Generative UI",
+   "excerpt": "TypeScript · 301 stars today — The Open Standard for Generative UI",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -37658,126 +37722,6 @@
    "excerpt": "The financing gives SpaceX another way to fund its rapidly expanding AI ambitions without relying solely on traditional debt markets.",
    "source": "TechCrunch AI",
    "category": "Press"
-  },
-  {
-   "title": "How NVIDIA Minerva Turns Telemetry Chaos Into Peak GPU Yield",
-   "url": "https://developer.nvidia.com/blog/how-nvidia-minerva-turns-telemetry-chaos-into-peak-gpu-yield/",
-   "date": "2026-10-26T16:00:00+00:00",
-   "excerpt": "AI Factories are some of the most technologically complex operational environments ever created. Hundreds of thousands of GPUs, NVIDIA Spectrum-X Ethernet...",
-   "source": "NVIDIA Developer Blog",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Microsoft offers buyouts to 60,000 employees",
-   "url": "https://www.theverge.com/tech/1018666/microsoft-expands-buyouts-60000-employees-eligible",
-   "date": "2026-10-26T15:58:27+00:00",
-   "excerpt": "Microsoft is offering voluntary buyouts to up to 60,000 employees across the US, UK, Canada, and India. In a message to employees, Microsoft chief people officer Amy Coleman writes that this gives staff members \"the opportunity to leave Microsoft with financial support and career planning resources…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "How NVIDIA Mission Control 2.5 Brings Autonomous Recovery to Kubernetes",
-   "url": "https://developer.nvidia.com/blog/how-nvidia-mission-control-2-5-brings-autonomous-recovery-to-kubernetes/",
-   "date": "2026-10-26T15:00:00+00:00",
-   "excerpt": "Training large-scale AI models on thousands of GPUs is a high-stakes operation where monitoring and automation must be built-in to optimize cluster resiliency...",
-   "source": "NVIDIA Developer Blog",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Anthropic officially files for its public debut",
-   "url": "https://techcrunch.com/2026/10/26/anthropic-officially-files-for-its-public-debut/",
-   "date": "2026-10-26T14:35:22+00:00",
-   "excerpt": "Anthropic has officially filed for an IPO, revealing soaring revenue, mounting losses, major enterprise adoption, and an unusual governance structure designed to preserve founder control and its AI safety mission.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Working with academic communities to build scientific understanding",
-   "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-   "date": "2026-10-26T14:30:00+00:00",
-   "excerpt": "OpenAI shares model results on the Kakeya conjecture, Exponential Time Hypothesis, and quantum chromodynamics—and how researchers can verify and build on them.",
-   "source": "OpenAI Research",
-   "category": "Major Lab"
-  },
-  {
-   "title": "NVIDIA/SkillSpector",
-   "url": "https://github.com/NVIDIA/SkillSpector",
-   "date": "2026-10-26T14:22:23+00:00",
-   "excerpt": "Python · 214 stars today — Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "nightly-labs/openbot",
-   "url": "https://github.com/nightly-labs/openbot",
-   "date": "2026-10-26T14:22:23+00:00",
-   "excerpt": "TypeScript · 709 stars today — A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "gitroomhq/postiz-app",
-   "url": "https://github.com/gitroomhq/postiz-app",
-   "date": "2026-10-26T14:22:23+00:00",
-   "excerpt": "TypeScript · 951 stars today — 📨 The ultimate agentic social media scheduling tool 🤖",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "alchaincyf/huashu-design",
-   "url": "https://github.com/alchaincyf/huashu-design",
-   "date": "2026-10-26T14:22:23+00:00",
-   "excerpt": "HTML · 251 stars today — Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 84 种带样张的风格库 · 越用越懂你的外观账本与设计体检 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "Kevin Roose is AGI-pilled. Why aren’t you?",
-   "url": "https://www.theverge.com/podcast/1018264/kevin-roose-the-agi-chronicles-machine-gods-podcast-youtube-openai-anthropic",
-   "date": "2026-10-26T14:00:00+00:00",
-   "excerpt": "Today, I’m talking to Kevin Roose, journalist and author of the new book The AGI Chronicles, which details the recent and explosive transformation of the AI industry. Kevin was a longtime New York Times reporter and host of the popular podcast Hard Fork, but he and friend of the show Casey Newton j…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-   "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-   "date": "2026-10-26T13:45:00+00:00",
-   "excerpt": "CodeRabbit uses GPT-6.1 Sol to investigate security risks across complex codebases. Its security agent helps developers review findings and proposed fixes.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Anthropic’s IPO filing lays out a plan to ‘revolutionize every area of human endeavor’ with AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1018476/anthropic-ipo-details-s1-filed-sec",
-   "date": "2026-10-26T13:32:49+00:00",
-   "excerpt": "Anthropic has filed its S-1 prospectus with the Securities and Exchange Commission, preparing the company behind Claude to beat OpenAI to the punch with an IPO. In a filing with the SEC, Anthropic said it plans to list on the Nasdaq exchange under the ticker symbol \"ANT.\" The AI company confidentia…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Can AI help solve the COBOL code crisis?",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1018434/cobol-migration-legacy-code-openai-anthropic",
-   "date": "2026-10-26T13:15:00+00:00",
-   "excerpt": "What do the IRS, banks, airlines, and government infrastructure around the world have in common? They're all running on systems propped up by antique computer code that nobody dares touch, lest everything come crashing down. OpenAI thinks it may have a solution. On October 19th, the company touted…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "PyTorch opens the AI ecosystem to a new accelerator class",
-   "url": "https://research.ibm.com/blog/pytorch-spyre-accelerator-software-ecosystem-updates?utm_medium=rss&utm_source=rss",
-   "date": "2026-10-26T12:00:00+00:00",
-   "excerpt": "IBM has made Spyre a first-class PyTorch backend, giving developers the same workflows across devices.",
-   "source": "IBM Research",
-   "category": "Big Tech"
-  },
-  {
-   "title": "ChatGPT’s expanding world of work",
-   "url": "https://openai.com/index/chatgpt-expanding-world-of-work",
-   "date": "2026-10-26T10:00:00+00:00",
-   "excerpt": "Explore OpenAI Signals data on 165 work activities across nearly 100 countries, revealing how people use ChatGPT for work and how usage changes over time.",
-   "source": "OpenAI Research",
-   "category": "Major Lab"
   }
  ]
 }
