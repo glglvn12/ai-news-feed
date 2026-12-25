@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-24T20:42:10+00:00",
+ "updated": "2026-12-25T01:26:06+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "date": "2026-12-24T22:32:42+00:00",
+   "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Hermes Agent v1.1.1",
+   "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+   "date": "2026-12-24T20:49:16+00:00",
+   "excerpt": "# Hermes Agent v1.1.1 **Release Date:** December 24, 2026 > Patch release. It fixes sign-in for the Hermes Mobile apps against a v1.1.0 gateway, and rolls up the 45 PRs merged since v1.1.0 for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Stor…",
+   "source": "Hermes Agent",
+   "category": "Lab"
+  },
   {
    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
@@ -30,7 +46,7 @@
    "title": "google-gemini/demolab",
    "url": "https://github.com/google-gemini/demolab",
    "date": "2026-12-24T14:54:46+00:00",
-   "excerpt": "JavaScript · 550 stars today — Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "excerpt": "JavaScript · 560 stars today — Skills, prompts, and scripts used to build and reproduce Gemini model demos",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -38,7 +54,7 @@
    "title": "stablyai/orca",
    "url": "https://github.com/stablyai/orca",
    "date": "2026-12-24T14:54:46+00:00",
-   "excerpt": "TypeScript · 3,015 stars today — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "excerpt": "TypeScript · 3,035 stars today — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -46,7 +62,7 @@
    "title": "f/prompts.chat",
    "url": "https://github.com/f/prompts.chat",
    "date": "2026-12-24T14:54:46+00:00",
-   "excerpt": "MDX · 146 stars today — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+   "excerpt": "MDX · 127 stars today — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -54,7 +70,7 @@
    "title": "BerriAI/litellm",
    "url": "https://github.com/BerriAI/litellm",
    "date": "2026-12-24T14:54:46+00:00",
-   "excerpt": "Python · 80 stars today — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+   "excerpt": "Python · 75 stars today — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -62,7 +78,7 @@
    "title": "pingdotgg/t3code",
    "url": "https://github.com/pingdotgg/t3code",
    "date": "2026-12-24T14:54:46+00:00",
-   "excerpt": "TypeScript · 1,050 stars today — The best way to control Claude Code, Codex and more from any computer or phone",
+   "excerpt": "TypeScript · 1,051 stars today — The best way to control Claude Code, Codex and more from any computer or phone",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -70,7 +86,7 @@
    "title": "pydantic/monty",
    "url": "https://github.com/pydantic/monty",
    "date": "2026-12-24T14:54:46+00:00",
-   "excerpt": "Rust · 124 stars today — A secure Python sandbox, written in Rust, for code written by AI.",
+   "excerpt": "Rust · 118 stars today — A secure Python sandbox, written in Rust, for code written by AI.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1379,6 +1395,14 @@
    "category": "Paper"
   },
   {
+   "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+   "url": "https://huggingface.co/papers/2612.39594",
+   "date": "2026-12-22T19:00:00+00:00",
+   "excerpt": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how th…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
    "date": "2026-12-22T16:41:50+00:00",
@@ -1470,7 +1494,7 @@
    "title": "NVIDIA/NOCA",
    "url": "https://github.com/NVIDIA/NOCA",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Python · 1,654 stars today — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "excerpt": "Python · 1,669 stars today — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1478,7 +1502,7 @@
    "title": "kalil0321/reverse-api-engineer",
    "url": "https://github.com/kalil0321/reverse-api-engineer",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Python · 851 stars today — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "excerpt": "Python · 986 stars today — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1486,7 +1510,7 @@
    "title": "google/skills",
    "url": "https://github.com/google/skills",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Python · 265 stars today — Agent Skills for Google products and technologies",
+   "excerpt": "Python · 267 stars today — Agent Skills for Google products and technologies",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1494,7 +1518,7 @@
    "title": "alibaba/open-code-review",
    "url": "https://github.com/alibaba/open-code-review",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Go · 440 stars today — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+   "excerpt": "Go · 444 stars today — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1502,7 +1526,7 @@
    "title": "nextlevelbuilder/ui-ux-pro-max-skill",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Python · 1,267 stars today — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "excerpt": "Python · 1,251 stars today — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1510,7 +1534,7 @@
    "title": "earendil-works/pi",
    "url": "https://github.com/earendil-works/pi",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "TypeScript · 424 stars today — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+   "excerpt": "TypeScript · 422 stars today — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -3542,7 +3566,7 @@
    "title": "fastrepl/anarlog",
    "url": "https://github.com/fastrepl/anarlog",
    "date": "2026-12-18T13:59:21+00:00",
-   "excerpt": "Rust · 378 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "excerpt": "Rust · 373 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -31055,7 +31079,7 @@
    "title": "Thysrael/Horizon",
    "url": "https://github.com/Thysrael/Horizon",
    "date": "2026-11-04T18:03:06+00:00",
-   "excerpt": "Python · 360 stars today — 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+   "excerpt": "Python · 361 stars today — 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -34311,7 +34335,7 @@
    "title": "anthropics/skills",
    "url": "https://github.com/anthropics/skills",
    "date": "2026-10-30T13:07:23+00:00",
-   "excerpt": "Python · 417 stars today — Public repository for Agent Skills",
+   "excerpt": "Python · 414 stars today — Public repository for Agent Skills",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -37346,38 +37370,6 @@
    "excerpt": "arXiv:2610.32874v1 Announce Type: cross Abstract: In LLM-agent opinion simulations, each agent reports the probability that a claim is true after seeing its own previous probability and the probabilities reported by its neighbors, and that number becomes its state in the next round. If the number d…",
    "source": "arXiv cs.CL",
    "category": "Paper"
-  },
-  {
-   "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
-   "url": "https://www.anthropic.com/news/s1-sec",
-   "date": "2026-10-26T00:00:00+00:00",
-   "excerpt": "Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
-   "source": "Anthropic",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Introducing GPT-6.1 Terra",
-   "url": "https://openai.com/index/introducing-gpt-6-1-terra",
-   "date": "2026-10-26T00:00:00+00:00",
-   "excerpt": "Bringing fast and capable computer use to everyone",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "GHARP: Real-Time Gaussian Head Animation from Large-Scale Reconstruction Prior",
-   "url": "https://machinelearning.apple.com/research/gharp-head-animation",
-   "date": "2026-10-26T00:00:00+00:00",
-   "excerpt": "We present GHARP (Real-time Gaussian Head Animation from Large-scale Reconstruction Prior), a method that animates 3D human heads in real time from a few input images of a subject and a driving expression signal. We decouple the problem into an identity stage that builds a representation of the sub…",
-   "source": "Apple Machine Learning Research",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Grok releases the first seven minutes of its AI-generated ‘Odyssey’",
-   "url": "https://techcrunch.com/2026/10/25/grok-releases-the-first-seven-minutes-of-its-ai-generated-odyssey/",
-   "date": "2026-10-25T21:31:16+00:00",
-   "excerpt": "The footage looks okay, as long as you're not seeking artistry, inspiration, or human interest.",
-   "source": "TechCrunch AI",
-   "category": "Press"
   }
  ]
 }
