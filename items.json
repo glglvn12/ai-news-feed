@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-26T16:30:02+00:00",
+ "updated": "2026-12-26T20:57:35+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "agegr/pi-web",
+   "url": "https://github.com/agegr/pi-web",
+   "date": "2026-12-26T20:57:35+00:00",
+   "excerpt": "TypeScript · 126 stars today — Web UI for the pi coding agent",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "date": "2026-12-26T18:25:12+00:00",
+   "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
   {
    "title": "anthropics/claude-code-action",
    "url": "https://github.com/anthropics/claude-code-action",
@@ -36696,150 +36712,6 @@
    "url": "https://techcrunch.com/2026/10/27/whos-really-in-charge-at-anthropic-after-the-ipo/",
    "date": "2026-10-27T21:38:28+00:00",
    "excerpt": "Here's a clear explanation of Anthropic's incredibly complex governance structure.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Memory-Enforced GPU Sharing in Kubernetes with NVIDIA CUDA 13.4",
-   "url": "https://developer.nvidia.com/blog/memory-enforced-gpu-sharing-in-kubernetes-with-nvidia-cuda-13-4/",
-   "date": "2026-10-27T20:50:39+00:00",
-   "excerpt": "Many AI workloads need only a fraction of a GPU. Giving each one an entire device can leave capacity idle; sharing GPUs lets platform teams serve more workloads...",
-   "source": "NVIDIA Developer Blog",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Researchers are getting tired of OpenAI gatekeeping its breakthroughs",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1019921/openai-breakthrough-math-computer-science-physics",
-   "date": "2026-10-27T20:48:58+00:00",
-   "excerpt": "On Monday, OpenAI announced impressive breakthroughs in mathematics, computer science, and physics, along with what the company says is an evolving approach to communicating its findings. But despite its apparent course correction, researchers who spoke to The Verge are growing increasingly tired o…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "AskStream: When and What to Ask Proactively under Uncertainty in Streaming Video Understanding",
-   "url": "https://huggingface.co/papers/2610.38678",
-   "date": "2026-10-27T20:00:00+00:00",
-   "excerpt": "Recent advances in multimodal large language models have increased interest in interaction paradigms for video understanding. The evolution from offline to streaming and proactive interaction has gradually shifted models from passive responders toward more proactive agents that can decide when to a…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "WeVisCut: The Whole Editing Room in One Agent From Narration to Long-Form Video",
-   "url": "https://huggingface.co/papers/2610.38352",
-   "date": "2026-10-27T20:00:00+00:00",
-   "excerpt": "Producing long-form videos from narration requires interdependent decisions that remain coherent across shots. Existing agentic editors often use multi-stage workflows driven by general models, leaving the quality-cost trade-off of compact, task-adapted policies unclear. We address this gap with We…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "IntReal: A Real-World Dataset and Benchmark for Multimodal Interleaved Generation",
-   "url": "https://huggingface.co/papers/2610.38425",
-   "date": "2026-10-27T20:00:00+00:00",
-   "excerpt": "Humans routinely consume multimodal content, where textual and visual information is naturally interleaved. Although Unified Multimodal Models (UMMs) can jointly generate text and images, multimodal interleaved generation remains largely underexplored. Progress in this area is hindered by two key l…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Multi-Token Prediction Done Right",
-   "url": "https://huggingface.co/papers/2610.38331",
-   "date": "2026-10-27T20:00:00+00:00",
-   "excerpt": "Multi-Token Prediction (MTP) is now a common ingredient in language-model pre-training, as it improves downstream performance and enables faster inference through speculative decoding. We identify a flaw in standard MTP training, in which a residual component of the MTP gradient interferes with bot…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Investor's Last Exam: Can AI Agents Do Equity Investment Without Seeing the Future?",
-   "url": "https://huggingface.co/papers/2610.38342",
-   "date": "2026-10-27T20:00:00+00:00",
-   "excerpt": "Financial agents must form forecasts and investment judgments from decision-time evidence, with predictions evaluated against subsequent outcomes. Existing benchmarks assess financial knowledge, research workflows, or forecasting, but evaluating the full research process requires a strictly frozen…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "A-RSI: Adaptive Task Refresh for Zero-Data Multimodal Self-Improvement",
-   "url": "https://huggingface.co/papers/2610.38568",
-   "date": "2026-10-27T20:00:00+00:00",
-   "excerpt": "Recursive self-improvement requires models not only to acquire useful training experience, but also to decide when their current experience has ceased to be useful. Existing methods often focus on what experience to generate next, while paying less attention to when fresh experience should be intro…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Scaling Lean Theorem Proving for Real-World Code Verification",
-   "url": "https://huggingface.co/papers/2610.38174",
-   "date": "2026-10-27T20:00:00+00:00",
-   "excerpt": "We present EasyProver, a Lean proving system built from recursive agents with isolated contexts, asynchronous search, parallel tactic probing, and an elastic elaboration service. Using an off-the-shelf frontier model with no additional training, it proves 669/672 PutnamBench problems and all six IM…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Weaken to Strengthen: Weakening-Induced On-Policy Self-Distillation for Large Reasoning Models",
-   "url": "https://huggingface.co/papers/2610.38681",
-   "date": "2026-10-27T20:00:00+00:00",
-   "excerpt": "Self-distillation offers a way to improve reasoning models when a suitable external teacher is unavailable. However, common approaches rely on privileged information to construct a stronger self-teacher, limiting their use when only unlabeled prompts are available. In this paper, we introduce Weake…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Disruptive raises $10B fund to make big bets on at least 10 companies",
-   "url": "https://techcrunch.com/2026/10/27/disruptive-raises-10b-fund-to-make-big-bets-on-at-least-10-companies/",
-   "date": "2026-10-27T18:55:35+00:00",
-   "excerpt": "Disruptive has made headlines in recent years for pouring money into companies like chip startup Groq and the AI voice-generation startup ElevenLabs.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
-   "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
-   "date": "2026-10-27T17:35:00+00:00",
-   "excerpt": "Education Innovation",
-   "source": "Google Research",
-   "category": "Major Lab"
-  },
-  {
-   "title": "VisionQuest is what happens when AI really goes rogue",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1017064/visionquest-marvel-rogue-ai",
-   "date": "2026-10-27T17:30:00+00:00",
-   "excerpt": "In Marvel's VisionQuest, a superpowered robot tries to better understand humanity by getting lost in elaborate, digital daydreams in which he and other artificial intelligence-powered beings live together in a home. The series is deeply fantastical, yet it plays with some of the ideas that have com…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Build specialized multimodal models with LFM3",
-   "url": "https://huggingface.co/blog/LiquidAI/lfm3",
-   "date": "2026-10-27T17:16:52+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "Frontier AI labs say their models refuted the Exponential Time Hypothesis. What does that mean?",
-   "url": "https://techcrunch.com/2026/10/27/frontier-ai-labs-say-their-models-refuted-the-exponential-time-hypothesis-what-does-that-mean/",
-   "date": "2026-10-27T17:08:08+00:00",
-   "excerpt": "TechCrunch spoke to the MIT computer scientist charged with explaining OpenAI's latest mind-bending discovery.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "NVIDIA RTX Spark Powers Neural Rendering and AI Characters in Games",
-   "url": "https://developer.nvidia.com/blog/nvidia-rtx-spark-powers-neural-rendering-and-ai-characters-in-games/",
-   "date": "2026-10-27T17:00:00+00:00",
-   "excerpt": "NVIDIA RTX Spark is a new Windows PC platform for AI development, creation, and gaming in slim laptops and compact desktops. Powered by an NVIDIA Blackwell RTX...",
-   "source": "NVIDIA Developer Blog",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Anthropic’s elaborate plan to keep Wall Street at bay",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1019470/anthropic-ipo-resist-investor-pressure-cut-corners-safety",
-   "date": "2026-10-27T16:51:22+00:00",
-   "excerpt": "Anthropic wants to have it both ways. With its impending IPO, it wants to tap the vast riches of the public markets and insists it doesn't want to compromise its core mission of developing AI safely and for the benefit of humanity. But greater model capabilities bring greater risks, and shareholder…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Google’s Genie 4 world model adds audio, more realistic worlds, and real-time steering",
-   "url": "https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering/",
-   "date": "2026-10-27T16:30:57+00:00",
-   "excerpt": "Genie 4 can maintain a consistent scene for up to two minutes, double Genie 3's limit, and offers better physics and more humanlike characters.",
    "source": "TechCrunch AI",
    "category": "Press"
   }
