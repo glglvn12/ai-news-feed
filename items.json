@@ -1,12 +1,20 @@
 {
- "updated": "2026-12-26T20:57:35+00:00",
+ "updated": "2026-12-27T00:55:04+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "date": "2026-12-26T21:30:32+00:00",
+   "excerpt": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
   {
    "title": "agegr/pi-web",
    "url": "https://github.com/agegr/pi-web",
    "date": "2026-12-26T20:57:35+00:00",
-   "excerpt": "TypeScript · 126 stars today — Web UI for the pi coding agent",
+   "excerpt": "TypeScript · 157 stars today — Web UI for the pi coding agent",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -22,7 +30,7 @@
    "title": "anthropics/claude-code-action",
    "url": "https://github.com/anthropics/claude-code-action",
    "date": "2026-12-26T16:30:02+00:00",
-   "excerpt": "TypeScript · 251 stars today —",
+   "excerpt": "TypeScript · 253 stars today —",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -30,7 +38,7 @@
    "title": "future-agi/future-agi",
    "url": "https://github.com/future-agi/future-agi",
    "date": "2026-12-26T16:30:02+00:00",
-   "excerpt": "Python · 698 stars today — Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+   "excerpt": "Python · 906 stars today — Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -38,7 +46,7 @@
    "title": "sergebulaev/linkedin-skills",
    "url": "https://github.com/sergebulaev/linkedin-skills",
    "date": "2026-12-26T16:30:02+00:00",
-   "excerpt": "Python · 214 stars today — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "excerpt": "Python · 71 stars today — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -46,7 +54,7 @@
    "title": "opendatalab/MinerU",
    "url": "https://github.com/opendatalab/MinerU",
    "date": "2026-12-26T16:30:02+00:00",
-   "excerpt": "Python · 51 stars today — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "excerpt": "Python · 71 stars today — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -70,7 +78,7 @@
    "title": "0x0funky/agent-sprite-forge",
    "url": "https://github.com/0x0funky/agent-sprite-forge",
    "date": "2026-12-25T16:40:32+00:00",
-   "excerpt": "Python · 519 stars today — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "excerpt": "Python · 512 stars today — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -574,7 +582,7 @@
    "title": "google-gemini/demolab",
    "url": "https://github.com/google-gemini/demolab",
    "date": "2026-12-24T14:54:46+00:00",
-   "excerpt": "JavaScript · 736 stars today — Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "excerpt": "JavaScript · 740 stars today — Skills, prompts, and scripts used to build and reproduce Gemini model demos",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -2238,7 +2246,7 @@
    "title": "kalil0321/reverse-api-engineer",
    "url": "https://github.com/kalil0321/reverse-api-engineer",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Python · 1,377 stars today — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "excerpt": "Python · 1,380 stars today — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -2254,7 +2262,7 @@
    "title": "alibaba/open-code-review",
    "url": "https://github.com/alibaba/open-code-review",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Go · 437 stars today — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+   "excerpt": "Go · 433 stars today — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -2262,7 +2270,7 @@
    "title": "nextlevelbuilder/ui-ux-pro-max-skill",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "date": "2026-12-22T10:26:51+00:00",
-   "excerpt": "Python · 1,280 stars today — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "excerpt": "Python · 1,299 stars today — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -13591,7 +13599,7 @@
    "title": "thesysdev/openui",
    "url": "https://github.com/thesysdev/openui",
    "date": "2026-12-04T14:59:53+00:00",
-   "excerpt": "TypeScript · 910 stars today — The Open Standard for Generative UI",
+   "excerpt": "TypeScript · 938 stars today — The Open Standard for Generative UI",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -29991,7 +29999,7 @@
    "title": "meta/astryx",
    "url": "https://github.com/meta/astryx",
    "date": "2026-11-07T16:54:00+00:00",
-   "excerpt": "TypeScript · 230 stars today — An open source design system that's fully customizable and agent ready",
+   "excerpt": "TypeScript · 183 stars today — An open source design system that's fully customizable and agent ready",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -31815,7 +31823,7 @@
    "title": "Thysrael/Horizon",
    "url": "https://github.com/Thysrael/Horizon",
    "date": "2026-11-04T18:03:06+00:00",
-   "excerpt": "Python · 1,295 stars today — 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+   "excerpt": "Python · 1,276 stars today — 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -36664,54 +36672,6 @@
    "url": "https://techcrunch.com/2026/10/27/vcs-will-make-billions-on-anthropics-ipo-but-amazon-is-set-to-make-much-much-more/",
    "date": "2026-10-28T01:15:28+00:00",
    "excerpt": "Massive note conversions reveal the true extent of Amazon's ownership in Anthropic.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "AI for Science expands to foundations and research institutions",
-   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-   "date": "2026-10-28T00:00:00+00:00",
-   "excerpt": "We’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.",
-   "source": "Anthropic",
-   "category": "Major Lab"
-  },
-  {
-   "title": "elayadesign/ai-design-skills",
-   "url": "https://github.com/elayadesign/ai-design-skills",
-   "date": "2026-10-27T23:50:07+00:00",
-   "excerpt": "1,187 stars today —",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "Parents sue OpenAI, alleging GPT-4o coached their daughter off seizure medication",
-   "url": "https://techcrunch.com/2026/10/27/parents-sue-openai-alleging-gpt-4o-coached-their-daughter-off-seizure-medication/",
-   "date": "2026-10-27T23:34:27+00:00",
-   "excerpt": "A family is suing OpenAI, saying ChatGPT coached their daughter to quietly taper off her seizure medication and keep it from her doctors before she died in February.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "The data center boom has an upside: innovation for the US grid",
-   "url": "https://techcrunch.com/2026/10/27/the-data-center-boom-has-an-upside-innovation-for-the-us-grid/",
-   "date": "2026-10-27T22:55:41+00:00",
-   "excerpt": "As the AI boom stresses the existing power grid, all sorts of new opportunities for grid modernization are also emerging as a result, industry insiders say.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Bank of America kindly asks that you don’t share your banking password with your AI assistant",
-   "url": "https://techcrunch.com/2026/10/27/bank-of-america-kindly-asks-that-you-dont-share-your-banking-password-with-your-ai-assistant/",
-   "date": "2026-10-27T21:44:34+00:00",
-   "excerpt": "The banking giant reminds customers that \"you're responsible for activity\" resulting from your AI agents' access.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Who’s really in charge at Anthropic after the IPO?",
-   "url": "https://techcrunch.com/2026/10/27/whos-really-in-charge-at-anthropic-after-the-ipo/",
-   "date": "2026-10-27T21:38:28+00:00",
-   "excerpt": "Here's a clear explanation of Anthropic's incredibly complex governance structure.",
    "source": "TechCrunch AI",
    "category": "Press"
   }
