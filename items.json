@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-27T07:21:59+00:00",
+ "updated": "2026-12-27T15:26:03+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "date": "2026-12-27T15:26:03+00:00",
+   "excerpt": "Python · 1,925 stars today — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "openai/whisper",
+   "url": "https://github.com/openai/whisper",
+   "date": "2026-12-27T15:26:03+00:00",
+   "excerpt": "Python · 249 stars today — Robust Speech Recognition via Large-Scale Weak Supervision",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "lusor-ai/lusor",
+   "url": "https://github.com/lusor-ai/lusor",
+   "date": "2026-12-27T15:26:03+00:00",
+   "excerpt": "TypeScript · 46 stars today — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "NVIDIA/warp",
+   "url": "https://github.com/NVIDIA/warp",
+   "date": "2026-12-27T15:26:03+00:00",
+   "excerpt": "Python · 208 stars today — A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "date": "2026-12-27T14:50:31+00:00",
+   "excerpt": "",
+   "source": "Google DeepMind",
+   "category": "Major Lab"
+  },
   {
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -14,7 +54,7 @@
    "title": "agegr/pi-web",
    "url": "https://github.com/agegr/pi-web",
    "date": "2026-12-26T20:57:35+00:00",
-   "excerpt": "TypeScript · 157 stars today — Web UI for the pi coding agent",
+   "excerpt": "TypeScript · 196 stars today — Web UI for the pi coding agent",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -46,7 +86,7 @@
    "title": "sergebulaev/linkedin-skills",
    "url": "https://github.com/sergebulaev/linkedin-skills",
    "date": "2026-12-26T16:30:02+00:00",
-   "excerpt": "Python · 71 stars today — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "excerpt": "Python · 679 stars today — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -54,7 +94,7 @@
    "title": "opendatalab/MinerU",
    "url": "https://github.com/opendatalab/MinerU",
    "date": "2026-12-26T16:30:02+00:00",
-   "excerpt": "Python · 71 stars today — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "excerpt": "Python · 962 stars today — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -78,7 +118,7 @@
    "title": "0x0funky/agent-sprite-forge",
    "url": "https://github.com/0x0funky/agent-sprite-forge",
    "date": "2026-12-25T16:40:32+00:00",
-   "excerpt": "Python · 512 stars today — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "excerpt": "Python · 770 stars today — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -582,7 +622,7 @@
    "title": "google-gemini/demolab",
    "url": "https://github.com/google-gemini/demolab",
    "date": "2026-12-24T14:54:46+00:00",
-   "excerpt": "JavaScript · 740 stars today — Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "excerpt": "JavaScript · 505 stars today — Skills, prompts, and scripts used to build and reproduce Gemini model demos",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -31823,7 +31863,7 @@
    "title": "Thysrael/Horizon",
    "url": "https://github.com/Thysrael/Horizon",
    "date": "2026-11-04T18:03:06+00:00",
-   "excerpt": "Python · 1,276 stars today — 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+   "excerpt": "Python · 1,578 stars today — 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -36362,110 +36402,6 @@
    "excerpt": "South Korea’s financial institutions have been hit by another wave of cyberattacks, highlighting the growing risk of AI-driven hacking in Asia.",
    "source": "TechCrunch AI",
    "category": "Press"
-  },
-  {
-   "title": "Voice AI in vogue: Nvidia releases new open transcription model",
-   "url": "https://techcrunch.com/2026/10/28/voice-ai-in-vogue-nvidia-releases-new-open-transcription-model/",
-   "date": "2026-10-28T15:00:00+00:00",
-   "excerpt": "Nvidia just released a free speech-to-text model that can transcribe up to 40 languages, but it only works on recordings, not live audio, so it’s a big step for meeting and medical transcription tools while still leaving real-time use to rivals like ElevenLabs.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "NVIDIA Nemotron 3.5 Transcribe and Granary v2: Intelligent Multilingual Transcription You Can Prompt and Adapt",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary",
-   "date": "2026-10-28T14:58:17+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "xAI is buying out homeowners who promise not to sue over data center noise",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1020596/xai-mississippi-neighborhood-data-center-lawsuit",
-   "date": "2026-10-28T14:44:00+00:00",
-   "excerpt": "A subsidiary of Elon Musk's xAI is offering to buy up homes in a Mississippi neighborhood, as long as residents don't join a lawsuit targeting the company's nearby data center and power plant, according to a report from The Guardian. A realtor going door-to-door in the Southaven neighborhood report…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
-   "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
-   "date": "2026-10-28T13:15:00+00:00",
-   "excerpt": "OpenAI and ServiceNow expand their partnership to bring OpenAI models and agents into ServiceNow and ServiceNow workflows into ChatGPT and Codex.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "macro-inc/macro",
-   "url": "https://github.com/macro-inc/macro",
-   "date": "2026-10-28T13:09:10+00:00",
-   "excerpt": "Rust · 57 stars today — Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "expo/skills",
-   "url": "https://github.com/expo/skills",
-   "date": "2026-10-28T13:09:10+00:00",
-   "excerpt": "Shell · 38 stars today — A collection of AI agent skills for working with Expo projects and Expo Application Services",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "7 days until TechCrunch Founder Summit: Save up to $100 on your pass before doors open",
-   "url": "https://techcrunch.com/2026/10/28/7-days-until-techcrunch-founder-summit-save-up-to-100-before-doors-open/",
-   "date": "2026-10-28T13:00:00+00:00",
-   "excerpt": "In just 7 days, TechCrunch Founder Summit takes over Boston’s SoWa Power Station on November 4. Your chance to save up to $100 on tickets is running out, and the opportunity to learn and connect directly with experienced founders, investors, and startup leaders is almost here.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Voters in Texas agree: They hate data centers",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1018676/data-center-midterm-election-energy-water-texas",
-   "date": "2026-10-28T12:00:00+00:00",
-   "excerpt": "Ask Texas NAACP president Gary Bledsoe what it's been like to see data center developers descend upon Austin and its surrounding suburbs and he can rattle off project after project facing opposition from locals. There's the fight in Taylor over plans to build a data center at a site that's supposed…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Pairing industrial AI autonomy and human control",
-   "url": "https://www.technologyreview.com/2026/10/28/1147637/pairing-industrial-ai-autonomy-and-human-control/",
-   "date": "2026-10-28T12:00:00+00:00",
-   "excerpt": "",
-   "source": "MIT Tech Review AI",
-   "category": "Press"
-  },
-  {
-   "title": "Meta quietly launched an ‘AI pet journal’ app",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1020410/meta-launched-ai-pet-journal-app-waddle-world",
-   "date": "2026-10-28T11:27:30+00:00",
-   "excerpt": "Meta has launched a \"tamagotchi-style\" pet game called Waddle World, with virtual creatures that chat with users and create doodles to illustrate conversations. According to its Apple and Play Store listings, the \"16-bit pet care game\" is not really a game, but \"a daily journal disguised as a pet.\"…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "The future of the firm",
-   "url": "https://openai.com/index/the-future-of-the-firm",
-   "date": "2026-10-28T10:00:00+00:00",
-   "excerpt": "How AI might enter the org chart—beneath, beside, and between us.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Legora is building the agentic operating system for legal work",
-   "url": "https://openai.com/index/legora-agentic-operating-system-for-legal-work",
-   "date": "2026-10-28T09:30:00+00:00",
-   "excerpt": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Legora is building the agentic operating system for legal work",
-   "url": "https://openai.com/index/legora",
-   "date": "2026-10-28T09:30:00+00:00",
-   "excerpt": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work.",
-   "source": "OpenAI",
-   "category": "Major Lab"
   }
  ]
 }
