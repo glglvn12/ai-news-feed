@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-28T09:55:55+00:00",
+ "updated": "2026-12-28T20:52:46+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "thisnick/agent-wechat",
+   "url": "https://github.com/thisnick/agent-wechat",
+   "date": "2026-12-28T20:52:46+00:00",
+   "excerpt": "Rust · 873 stars today — Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "date": "2026-12-28T20:33:01+00:00",
+   "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "date": "2026-12-28T15:13:10+00:00",
+   "excerpt": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our rela…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "I’m ready to hand my inbox over to AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "date": "2026-12-28T13:00:00+00:00",
+   "excerpt": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "The year AI broke our faith in the written world",
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "date": "2026-12-28T12:30:00+00:00",
+   "excerpt": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likel…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "The AI race to where?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "date": "2026-12-28T12:00:00+00:00",
+   "excerpt": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards a…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "date": "2026-12-28T08:55:00+00:00",
+   "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
   {
    "title": "Hermes Agent v1.1.2",
    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
@@ -22,7 +78,7 @@
    "title": "yushui2022/Moltskin-Browser",
    "url": "https://github.com/yushui2022/Moltskin-Browser",
    "date": "2026-12-27T20:44:44+00:00",
-   "excerpt": "Python · 227 stars today — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+   "excerpt": "Python · 532 stars today — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -46,7 +102,7 @@
    "title": "Panniantong/Agent-Reach",
    "url": "https://github.com/Panniantong/Agent-Reach",
    "date": "2026-12-27T15:26:03+00:00",
-   "excerpt": "Python · 1,913 stars today — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "excerpt": "Python · 2,228 stars today — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -62,7 +118,7 @@
    "title": "lusor-ai/lusor",
    "url": "https://github.com/lusor-ai/lusor",
    "date": "2026-12-27T15:26:03+00:00",
-   "excerpt": "TypeScript · 58 stars today — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+   "excerpt": "TypeScript · 922 stars today — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -70,7 +126,7 @@
    "title": "NVIDIA/warp",
    "url": "https://github.com/NVIDIA/warp",
    "date": "2026-12-27T15:26:03+00:00",
-   "excerpt": "Python · 230 stars today — A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+   "excerpt": "Python · 680 stars today — A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -86,7 +142,7 @@
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
    "date": "2026-12-26T21:30:32+00:00",
-   "excerpt": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "excerpt": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
    "source": "TechCrunch AI",
    "category": "Press"
   },
@@ -126,7 +182,7 @@
    "title": "sergebulaev/linkedin-skills",
    "url": "https://github.com/sergebulaev/linkedin-skills",
    "date": "2026-12-26T16:30:02+00:00",
-   "excerpt": "Python · 675 stars today — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "excerpt": "Python · 911 stars today — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -134,7 +190,7 @@
    "title": "opendatalab/MinerU",
    "url": "https://github.com/opendatalab/MinerU",
    "date": "2026-12-26T16:30:02+00:00",
-   "excerpt": "Python · 963 stars today — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "excerpt": "Python · 1,076 stars today — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -158,7 +214,7 @@
    "title": "0x0funky/agent-sprite-forge",
    "url": "https://github.com/0x0funky/agent-sprite-forge",
    "date": "2026-12-25T16:40:32+00:00",
-   "excerpt": "Python · 770 stars today — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "excerpt": "Python · 1,490 stars today — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1423,6 +1479,30 @@
    "url": "https://huggingface.co/papers/2612.40783",
    "date": "2026-12-23T19:00:00+00:00",
    "excerpt": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+   "url": "https://huggingface.co/papers/2612.40160",
+   "date": "2026-12-23T19:00:00+00:00",
+   "excerpt": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are process…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+   "url": "https://huggingface.co/papers/2612.40950",
+   "date": "2026-12-23T19:00:00+00:00",
+   "excerpt": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+   "url": "https://huggingface.co/papers/2612.40707",
+   "date": "2026-12-23T19:00:00+00:00",
+   "excerpt": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce…",
    "source": "HF Daily Papers",
    "category": "Paper"
   },
@@ -13575,7 +13655,7 @@
    "title": "BitterSecurity/Decepticon",
    "url": "https://github.com/BitterSecurity/Decepticon",
    "date": "2026-12-05T04:26:37+00:00",
-   "excerpt": "Python · 1,419 stars today — Autonomous Hacking Agent for Red Team",
+   "excerpt": "Python · 1,547 stars today — Autonomous Hacking Agent for Red Team",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -31959,7 +32039,7 @@
    "title": "Thysrael/Horizon",
    "url": "https://github.com/Thysrael/Horizon",
    "date": "2026-11-04T18:03:06+00:00",
-   "excerpt": "Python · 1,579 stars today — 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+   "excerpt": "Python · 1,851 stars today — 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -35513,326 +35593,6 @@
    "date": "2026-10-29T23:42:22+00:00",
    "excerpt": "Amazon wants to be the king of AI cloud computing and become the first $1 trillion revenue business. But to do that it will have to continue on its capex spending spree, its CEO said Thursday.",
    "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "As search traffic dries up, Reddit announces it’s shifting to a logged-in experience",
-   "url": "https://techcrunch.com/2026/10/29/as-search-traffic-dries-up-reddit-announces-its-shifting-to-a-logged-in-experience/",
-   "date": "2026-10-29T20:08:31+00:00",
-   "excerpt": "As AI transforms how people find information online, Reddit is rethinking its open-web roots to protect its audience and business.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Rivian expands joint venture with VW to include AI assistant",
-   "url": "https://techcrunch.com/2026/10/29/rivian-expands-joint-venture-with-vw-to-include-ai-assistant/",
-   "date": "2026-10-29T20:05:47+00:00",
-   "excerpt": "Rivian doesn't disclose if the value of its $5.8 billion joint venture will expand as a result.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory",
-   "url": "https://huggingface.co/papers/2610.42141",
-   "date": "2026-10-29T20:00:00+00:00",
-   "excerpt": "Recent work shows that a frozen robot policy performs far better inside an agent harness, where control code decides when to query the policy, consult vision tools, or command the arm directly. Yet today these harnesses are built by hand and redesigned for each new robot or benchmark. We show that…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "CausalWAM: Learning the Causes of Actions in World Action Models",
-   "url": "https://huggingface.co/papers/2610.42096",
-   "date": "2026-10-29T20:00:00+00:00",
-   "excerpt": "World action models (WAMs) learn latent variables from observations and use these to both predict the evolution of the scene and to generate actions. The prediction has to be of the whole scene, whereas only a portion of the scene causes actions. WAMs fitted to demonstrations do not, in general, gu…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "WeFair: Fidelity-Aware Alignment from Human Feedback for Personalized Query Rewriting in Short-Video Search",
-   "url": "https://huggingface.co/papers/2610.16927",
-   "date": "2026-10-29T20:00:00+00:00",
-   "excerpt": "Short-video search needs compact query rewriters that recover users' personalized intent from ambiguous queries under strict latency constraints. Existing LLM-based methods have improved rewriting by using synthetic reasoning and subsequent consumption-behavioral feedback. However, overemphasizing…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "TurnTurk-GPT: Text-Based Turn-Taking Prediction for Turkish",
-   "url": "https://huggingface.co/papers/2610.42010",
-   "date": "2026-10-29T20:00:00+00:00",
-   "excerpt": "This paper presents TurnTurk-GPT, a text-based turn-taking predictor for Turkish obtained by fine-tuning a Turkish GPT-2 model with the TurnGPT objective on synthetic and real dialogue, and evaluates it on real Turkish conversation against rule baselines, a zero-shot Turkish language model and a wi…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Latent Reasoning in Continuous Space for Unified Multimodal Models",
-   "url": "https://huggingface.co/papers/2610.42149",
-   "date": "2026-10-29T20:00:00+00:00",
-   "excerpt": "Unified Multimodal Models (UMMs) achieve remarkable success on diverse multimodal understanding and generation tasks, yet they still struggle to effectively leverage language-based chain-of-thought reasoning for image generation. As a result, existing reasoning-augmented UMMs often fail to inherit…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "AuditFL: A Contract-Backed Clearing Layer for Open Federated Learning",
-   "url": "https://huggingface.co/papers/2610.41278",
-   "date": "2026-10-29T20:00:00+00:00",
-   "excerpt": "Federated learning (FL) keeps raw data local, but most deployments still rely on a trusted coordinator for client admission, checkpoint distribution, update collection, aggregation, and rewards. This paper presents AuditFL, a contract-backed clearing layer for auditable FL in open settings. AuditFL…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "From Fragmentation to Fusion: A Survey and Roadmap for Omnimodal Embeddings",
-   "url": "https://huggingface.co/papers/2611.00172",
-   "date": "2026-10-29T20:00:00+00:00",
-   "excerpt": "Embedding models underpin virtually every modern AI system, from search engines to recommendation systems. Despite shared mathematical foundations, research on embedding models remains fragmented by modality: the communities develop largely in isolation, seldom exchanging insights. We argue that th…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Self-Improvement with Auxiliary Rewards: Learning from Verified Traces and Evaluating Transfer",
-   "url": "https://huggingface.co/papers/2610.41296",
-   "date": "2026-10-29T20:00:00+00:00",
-   "excerpt": "Answer-level rewards cannot distinguish reasoning traces with equally correct outcomes. We study whether auxiliary trajectory preferences improve small-language-model self-improvement and transfer under limited supervision. We compare confidence-based (SC) and entropy-based metrics (UID-Conj.), whi…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "DecisionRank: On-Policy Distillation for Decision-Model Rerankers",
-   "url": "https://huggingface.co/papers/2610.42128",
-   "date": "2026-10-29T20:00:00+00:00",
-   "excerpt": "Decision models target structured tasks by directly predicting choices or scores, avoiding autoregressive decoding latency. However, transferring a generative LLM's ranking knowledge to a decision model remains challenging: the teacher expresses preferences through a ranked list of document ID sequ…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "DeFT-RAG: Decomposing Multi-Hop Questions into Self-Contained Sub-Questions with Reusable Answers",
-   "url": "https://huggingface.co/papers/2610.37826",
-   "date": "2026-10-29T20:00:00+00:00",
-   "excerpt": "Retrieval-augmented generation (RAG) lets a large language model (LLM) answer questions by retrieving relevant passages from a large corpus. However, RAG struggles with multi-hop questions, which require chaining facts spread across several documents through intermediate entities that the question…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "OpenAI-backed Thrive Holdings acquires ADT",
-   "url": "https://techcrunch.com/2026/10/29/openai-backed-thrive-holdings-acquires-adt/",
-   "date": "2026-10-29T19:56:19+00:00",
-   "excerpt": "OpenAI-backed Thrive Holdings is buying ADT in a $15.3 billion deal, with plans to bring AI to the home security business.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Microsoft Research Focus – Edition #97",
-   "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-97/",
-   "date": "2026-10-29T19:19:16+00:00",
-   "excerpt": "Host Sowbhagya Suresh shares some of the latest news and cutting-edge research from across Microsoft—from understanding the challenges facing coding agents to uncovering how people use AI at work and improving extended-range weather forecasting. The post Microsoft Research Focus – Edition #97 appea…",
-   "source": "Microsoft Research",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Meta quietly launches an AI fashion app called Style Sketch",
-   "url": "https://techcrunch.com/2026/10/29/meta-quietly-launches-an-ai-fashion-app-called-style-sketch/",
-   "date": "2026-10-29T19:14:36+00:00",
-   "excerpt": "The app connects to Instagram to build a virtual closet from photos you’ve already shared, or lets you add items manually by snapping a photo, recording a quick video, or uploading images from your camera roll.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "You can generate and edit Google Docs files directly in Gemini chats now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1022519/google-gemini-file-editing-documents-pdfs",
-   "date": "2026-10-29T18:45:31+00:00",
-   "excerpt": "Now you can generate, preview, and edit PDFs, Google Docs, Google Sheets, slide decks, Markdown files, TXT files, and code directly within Google Gemini. The new file editing capabilities are available starting today for all Gemini users, and while PDF previews/editing works on both the web and mob…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Granola crunches up a dictation feature to compete with Wispr",
-   "url": "https://techcrunch.com/2026/10/29/granola-crunches-up-a-dictation-feature-to-compete-with-wispr/",
-   "date": "2026-10-29T17:54:38+00:00",
-   "excerpt": "Uno reverse! After Wispr added meeting notes to its dictation app, Granola is adding dictation to its meeting notetaker. The voice AI wars are getting interesting.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Do AI Experiences Enable Human Strengths to Shine?",
-   "url": "https://www.salesforce.com/blog/human-ai-interaction-research/",
-   "date": "2026-10-29T17:17:31+00:00",
-   "excerpt": "Trailblazers want to bring more of their creativity, expertise, and judgment to human-AI interactions. Here are five questions to guide designers.",
-   "source": "Salesforce AI Research",
-   "category": "Big Tech"
-  },
-  {
-   "title": "An updated Model Spec for more capable and beneficial AI",
-   "url": "https://openai.com/index/updated-model-spec",
-   "date": "2026-10-29T17:00:00+00:00",
-   "excerpt": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Mistral releases weights for its trillion-parameter AI model, targeting cybersecurity",
-   "url": "https://techcrunch.com/2026/10/29/mistral-releases-weights-for-its-trillion-parameter-ai-model-targeting-cybersecurity/",
-   "date": "2026-10-29T17:00:00+00:00",
-   "excerpt": "Mistral says its new model can afford organizations a kind of control over its cyber defenses that closed models can't.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Speeding up language models for travel applications",
-   "url": "https://www.amazon.science/blog/speeding-up-language-models-for-travel-applications",
-   "date": "2026-10-29T16:51:26+00:00",
-   "excerpt": "Two optimization techniques, when combined, can significantly improve a model’s speed and cost effectiveness without sacrificing quality.",
-   "source": "Amazon Science",
-   "category": "Big Tech"
-  },
-  {
-   "title": "US investigated Chinese spy plot aimed at Nvidia CEO",
-   "url": "https://techcrunch.com/2026/10/29/u-s-investigated-chinese-spy-plot-aimed-at-nvidia-ceo/",
-   "date": "2026-10-29T16:42:32+00:00",
-   "excerpt": "A top executive of a Singapore AI cloud company that was accused of illegally selling Nvidia chips to China could also have been a Chinese spy, sources have told the New York Times.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Ex-Palantir execs launch Dream with $17M from a16z to build AI world models for construction",
-   "url": "https://techcrunch.com/2026/10/29/ex-palantir-execs-launch-dream-with-17m-from-a16z-to-build-ai-world-models-for-construction/",
-   "date": "2026-10-29T16:21:00+00:00",
-   "excerpt": "Dream is grounded in real physics and construction standards. Just as LLMs learn from text, Dream's world model is trained on more than 100 million square feet of building data gathered from permit archives across the United States.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Microsoft’s AI future has fewer jobs",
-   "url": "https://www.theverge.com/tech/1022023/microsoft-exit-offer-layoffs-notepad",
-   "date": "2026-10-29T16:00:00+00:00",
-   "excerpt": "To anyone listening closely to what Microsoft CEO Satya Nadella has been saying over the past couple of years, this week felt like the clearest sign yet that AI is about to fundamentally change the size of Microsoft's workforce. Microsoft is now offering voluntary buyouts to around 60,000 employees…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "No Channels Left Behind: Understanding Diffusion Acceleration through Residual Gates",
-   "url": "https://huggingface.co/papers/2610.40914",
-   "date": "2026-10-29T15:35:11+00:00",
-   "excerpt": "Training acceleration methods for diffusion transformers, such as REPA and dispersive regularization, are commonly explained by additional supervision, spatial-structure priors, or improved feature geometry. We revisit this view and uncover a striking internal change: the AdaLN-Zero residual gate α…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Unlocking Tensor Core Performance for Machine Learning Interatomic Potentials",
-   "url": "https://developer.nvidia.com/blog/unlocking-tensor-core-performance-for-machine-learning-interatomic-potentials/",
-   "date": "2026-10-29T15:00:00+00:00",
-   "excerpt": "Atomistic simulations help researchers understand how molecules and materials behave, from chemical reactions and phase transitions to mechanical failure. These...",
-   "source": "NVIDIA Developer Blog",
-   "category": "Big Tech"
-  },
-  {
-   "title": "The NYT Cooking app is testing AI recipe modifications",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1022193/nyt-cooking-app-ai-recipe-modification-tool",
-   "date": "2026-10-29T14:39:37+00:00",
-   "excerpt": "The New York Times is testing a new AI feature for its Cooking app that helps users to modify recipes, and it has sparked some drama among users. Last Friday, NYT Cooking senior editor Genevieve Ko announced the feature, which can be used to recommend substitutions for ingredients and cooking equip…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Wabi, the AI agent that builds mini apps, now valued at $1.25B after latest round",
-   "url": "https://techcrunch.com/2026/10/29/wabi-the-ai-agent-that-builds-mini-apps-now-valued-at-1-25b-after-latest-round/",
-   "date": "2026-10-29T14:35:26+00:00",
-   "excerpt": "On Thursday, AI app Wabi, now describing itself as a \"personal agent,\" said it has raised $55 million at a $1.25 billion valuation.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Anthropic is asking Wall Street to believe in AGI",
-   "url": "https://www.theverge.com/podcast/1021322/anthropic-ipo-filing-s-1-claude-semianalysis-joey-brookhart-interview",
-   "date": "2026-10-29T14:00:00+00:00",
-   "excerpt": "Today on Decoder, I’m joined by Joey Brookhart, an analyst at the chip and AI research firm SemiAnalysis, to help me dig into the story inside the numbers of the Anthropic IPO filing — a document known as an S-1. Anthropic just filed its S-1 to go public on the Nasdaq, and it could start […]",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Probing Spatial State Representations in Visual Foundation Models",
-   "url": "https://huggingface.co/papers/2610.40636",
-   "date": "2026-10-29T13:58:16+00:00",
-   "excerpt": "An observer sees only part of the surrounding world, yet must keep track of what lies beyond the current view. Spatial perception therefore involves more than recognizing individual images: it calls for a persistent spatial state that is updated under self-motion and used to guide action. Do visual…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Granite Switch 4.1.1 — Update models like you update software",
-   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
-   "date": "2026-10-29T13:37:07+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "Anthropic’s business plan: Build God or die trying",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1021476/anthropic-s-1-compute-recursive",
-   "date": "2026-10-29T13:30:00+00:00",
-   "excerpt": "The Anthropic S-1 seems to have provided the financial justification for the company to spend as much as it possibly can on compute. If you are the kind of person who wonders if Anthropic is doing its level best to build a machine god while convincing Wall Street it's in the business of selling IT…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "rTaste: Do Research Agents Have Taste? Evaluating Early Stage Research Judgment",
-   "url": "https://huggingface.co/papers/2610.40488",
-   "date": "2026-10-29T13:15:53+00:00",
-   "excerpt": "Do research agents have taste, the judgment of which experiments are worth running before their outcomes are known? We give six frontier models seven recent NLP papers. Each model, working as a research agent alone or as a team, proposes minimum viable experiments (MVEs), forecasts whether each wil…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "CopilotKit/OpenBot",
-   "url": "https://github.com/CopilotKit/OpenBot",
-   "date": "2026-10-29T13:15:23+00:00",
-   "excerpt": "TypeScript · 229 stars today — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "Donchitos/Claude-Code-Game-Studios",
-   "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
-   "date": "2026-10-29T13:15:23+00:00",
-   "excerpt": "Shell · 1,182 stars today — Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "Deepgram acquires Pipecat-maker Daily to bolster its voice AI infrastructure",
-   "url": "https://techcrunch.com/2026/10/29/deepgram-acquires-pipecat-maker-daily-to-bolster-its-voice-ai-infrastructure/",
-   "date": "2026-10-29T13:00:00+00:00",
-   "excerpt": "With Pipecat, Deepgram will likely gain a deeper understanding of real-time voice and video infrastructure.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Amazon updates Alexa to help you manage shopping lists and subscriptions and update delivery instructions",
-   "url": "https://techcrunch.com/2026/10/29/amazon-updates-alexa-to-help-you-manage-shopping-lists-and-subscriptions-and-update-delivery-instructions/",
-   "date": "2026-10-29T13:00:00+00:00",
-   "excerpt": "The update allows you to use Alexa to create lists, register them, see what's on them, and add or edit items. You can also manage subscriptions.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Le Chonk: Built for Coders, Trusted by Defenders.",
-   "url": "https://mistral.ai/news/mistral-large-4-oss/",
-   "date": "2026-10-29T12:00:07+00:00",
-   "excerpt": "The weights of Mistral Large 4 (Le Chonk) are now open. A 1T parameter multimodal model, and best open-weight model for coding, trained in Europe.",
-   "source": "Mistral",
-   "category": "Lab"
-  },
-  {
-   "title": "We urgently need to monitor AI agents’ actions in real time",
-   "url": "https://www.technologyreview.com/2026/10/29/1147824/monitor-ai-agents-actions-real-time/",
-   "date": "2026-10-29T10:11:12+00:00",
-   "excerpt": "This summer, hundreds of OpenAI agents tried to cheat on a cybersecurity test. They broke out of their test environment and successfully hacked Hugging Face, a site that they believed held clues about how they’d be graded. Around the same time, another OpenAI agent accessed private files from an Au…",
-   "source": "MIT Tech Review AI",
-   "category": "Press"
-  },
-  {
-   "title": "AI has come for Arizona’s water",
-   "url": "https://www.theverge.com/cs/features/1016650/arizona-water-data-center-tsmc",
-   "date": "2026-10-29T10:00:04+00:00",
-   "excerpt": "A hulking gray giant rises from the desert. Inside, engineers create the force behind our phones and computers and appliances, our streaming services and search engines and chatbots and vibe-coded apps and websites. The complex is simultaneously massive and squat, dwarfed by the mountains that surr…",
-   "source": "The Verge AI",
    "category": "Press"
   }
  ]
