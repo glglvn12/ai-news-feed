@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-27T20:44:44+00:00",
+ "updated": "2026-12-28T01:18:53+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "date": "2026-12-27T22:15:00+00:00",
+   "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
   {
    "title": "yushui2022/Moltskin-Browser",
    "url": "https://github.com/yushui2022/Moltskin-Browser",
@@ -30,7 +38,7 @@
    "title": "Panniantong/Agent-Reach",
    "url": "https://github.com/Panniantong/Agent-Reach",
    "date": "2026-12-27T15:26:03+00:00",
-   "excerpt": "Python · 1,925 stars today — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "excerpt": "Python · 1,913 stars today — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -38,7 +46,7 @@
    "title": "openai/whisper",
    "url": "https://github.com/openai/whisper",
    "date": "2026-12-27T15:26:03+00:00",
-   "excerpt": "Python · 249 stars today — Robust Speech Recognition via Large-Scale Weak Supervision",
+   "excerpt": "Python · 204 stars today — Robust Speech Recognition via Large-Scale Weak Supervision",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -46,7 +54,7 @@
    "title": "lusor-ai/lusor",
    "url": "https://github.com/lusor-ai/lusor",
    "date": "2026-12-27T15:26:03+00:00",
-   "excerpt": "TypeScript · 46 stars today — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+   "excerpt": "TypeScript · 58 stars today — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -54,7 +62,7 @@
    "title": "NVIDIA/warp",
    "url": "https://github.com/NVIDIA/warp",
    "date": "2026-12-27T15:26:03+00:00",
-   "excerpt": "Python · 208 stars today — A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+   "excerpt": "Python · 230 stars today — A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -78,7 +86,7 @@
    "title": "agegr/pi-web",
    "url": "https://github.com/agegr/pi-web",
    "date": "2026-12-26T20:57:35+00:00",
-   "excerpt": "TypeScript · 196 stars today — Web UI for the pi coding agent",
+   "excerpt": "TypeScript · 200 stars today — Web UI for the pi coding agent",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -110,7 +118,7 @@
    "title": "sergebulaev/linkedin-skills",
    "url": "https://github.com/sergebulaev/linkedin-skills",
    "date": "2026-12-26T16:30:02+00:00",
-   "excerpt": "Python · 679 stars today — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "excerpt": "Python · 675 stars today — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -118,7 +126,7 @@
    "title": "opendatalab/MinerU",
    "url": "https://github.com/opendatalab/MinerU",
    "date": "2026-12-26T16:30:02+00:00",
-   "excerpt": "Python · 962 stars today — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "excerpt": "Python · 963 stars today — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -646,7 +654,7 @@
    "title": "google-gemini/demolab",
    "url": "https://github.com/google-gemini/demolab",
    "date": "2026-12-24T14:54:46+00:00",
-   "excerpt": "JavaScript · 505 stars today — Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "excerpt": "JavaScript · 504 stars today — Skills, prompts, and scripts used to build and reproduce Gemini model demos",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -31887,7 +31895,7 @@
    "title": "Thysrael/Horizon",
    "url": "https://github.com/Thysrael/Horizon",
    "date": "2026-11-04T18:03:06+00:00",
-   "excerpt": "Python · 1,578 stars today — 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+   "excerpt": "Python · 1,579 stars today — 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -36026,94 +36034,6 @@
    "excerpt": "arXiv:2610.37081v1 Announce Type: new Abstract: Background and purpose: Radiotherapy planning agents based on large language models (LLMs) decide when to submit a plan or request review but are evaluated mainly by dose. This study developed OpenGray, a benchmark of planning tasks with known correct…",
    "source": "arXiv cs.AI",
    "category": "Paper"
-  },
-  {
-   "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
-   "url": "https://huggingface.co/blog/anydecisionmodel",
-   "date": "2026-10-29T00:00:00+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
-   "url": "https://huggingface.co/blog/announcing-project-protostar",
-   "date": "2026-10-29T00:00:00+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
-   "url": "https://huggingface.co/blog/mistral-large4",
-   "date": "2026-10-29T00:00:00+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
-   "title": "Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot",
-   "url": "https://openai.com/index/credit-saison",
-   "date": "2026-10-29T00:00:00+00:00",
-   "excerpt": "Credit Saison’s ChatGPT Enterprise pilot delivered 954% ROI. See how leaders and employees helped turn the results into companywide adoption.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "MemSteer: Turning User Histories into Supervision for Agent Memory Optimization",
-   "url": "https://huggingface.co/papers/2610.39276",
-   "date": "2026-10-28T23:28:49+00:00",
-   "excerpt": "An effective agent memory system should adapt to a user's history and task requirements. Human-annotated supervision can guide this adaptation by providing feedback for evaluating and improving memory designs. Yet suitable labels are rarely available for new user histories, and manually constructin…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Adam Mosseri says negativity around AI is ‘going to get worse’",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1021644/adam-mosseri-instagram-ai-negativity",
-   "date": "2026-10-28T23:05:39+00:00",
-   "excerpt": "Asked about AI and the trend of college students booing tech CEOs at graduation ceremonies, Instagram head Adam Mosseri acknowledged in an interview that a lot of people really don't like AI, and it's not just young people and creatives. Appearing on the Colin and Samir podcast to talk about the la…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Microsoft just shared Azure’s actual revenue in dollars: $33.2 billion",
-   "url": "https://techcrunch.com/2026/10/28/microsoft-just-shared-azures-actual-revenue-in-dollars-33-2-billion/",
-   "date": "2026-10-28T21:58:32+00:00",
-   "excerpt": "Microsoft has never disclosed Azure's quarterly revenue in dollars. But for the first time, we can see just how close it is getting to besting the biggest competitor in the market, AWS.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Google expands AI Search ads globally as core ad growth slows",
-   "url": "https://techcrunch.com/2026/10/28/google-expands-ai-search-ads-globally-as-core-ad-growth-slows/",
-   "date": "2026-10-28T21:48:37+00:00",
-   "excerpt": "The announcement came alongside parent company Alphabet's third-quarter earnings report, which saw revenue grow 25% year over year to $127.6 billion.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Microsoft recorded $10 billion in revenue from OpenAI",
-   "url": "https://techcrunch.com/2026/10/28/microsoft-recorded-10-billion-in-revenue-from-openai/",
-   "date": "2026-10-28T21:34:30+00:00",
-   "excerpt": "Microsoft said it made $10 billion in revenue from commercial arrangements with OpenAI, including revenue-sharing payments, in the quarter ending September 30. It underscores the still-enormous financial dependency of the partnership.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Akai is embracing vibe-coded mods with an open-source MPC",
-   "url": "https://www.theverge.com/gadgets/1021405/akai-open-source-mpc-sample-key",
-   "date": "2026-10-28T21:34:04+00:00",
-   "excerpt": "The MPC Sample Key isn't even formally announced yet, but Akai is already showing off what the modding community is cooking up through vibe coding. Akai has decided to embrace the explosion of hackers and custom firmware developers by giving them early access to the device, which will have open-sou…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Microsoft hits 10 quarters of record-breaking revenue in a row",
-   "url": "https://techcrunch.com/2026/10/28/microsoft-hits-10-quarters-of-record-breaking-revenue-in-a-row/",
-   "date": "2026-10-28T21:25:30+00:00",
-   "excerpt": "Whatever the future of AI might be, the current situation is still very good for Microsoft. The tech giant reported yet another record for quarterly revenue on Wednesday: $92.3 billion, a 19% increase over the year-ago quarter.",
-   "source": "TechCrunch AI",
-   "category": "Press"
   }
  ]
 }
