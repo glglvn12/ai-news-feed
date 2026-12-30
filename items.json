@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-30T09:29:53+00:00",
+ "updated": "2026-12-30T17:45:07+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "coreyhaines31/marketingskills",
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "date": "2026-12-30T17:45:07+00:00",
+   "excerpt": "JavaScript · 409 stars today — Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "date": "2026-12-30T15:27:00+00:00",
+   "excerpt": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "date": "2026-12-30T14:28:47+00:00",
+   "excerpt": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the exten…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "date": "2026-12-30T13:00:00+00:00",
+   "excerpt": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Ns…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "The year AI hacked it all",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "date": "2026-12-30T12:00:00+00:00",
+   "excerpt": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "date": "2026-12-30T11:00:48+00:00",
+   "excerpt": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
   {
    "title": "ContextFact: Remembering Facts in Context for Long-Term Conversational Agents",
    "url": "https://arxiv.org/abs/2611.29155",
@@ -542,7 +590,7 @@
    "title": "infiniflow/ragflow",
    "url": "https://github.com/infiniflow/ragflow",
    "date": "2026-12-29T12:45:26+00:00",
-   "excerpt": "Go · 280 stars today — RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+   "excerpt": "Go · 626 stars today — RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -550,7 +598,7 @@
    "title": "pbakaus/impeccable",
    "url": "https://github.com/pbakaus/impeccable",
    "date": "2026-12-29T12:45:26+00:00",
-   "excerpt": "Rust · 561 stars today — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "excerpt": "Rust · 1,077 stars today — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1038,7 +1086,7 @@
    "title": "thisnick/agent-wechat",
    "url": "https://github.com/thisnick/agent-wechat",
    "date": "2026-12-28T20:52:46+00:00",
-   "excerpt": "Rust · 1,877 stars today — Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+   "excerpt": "HTML · 978 stars today — Paused. Updates: thisnick.me/updates",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1155,6 +1203,22 @@
    "category": "Paper"
   },
   {
+   "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+   "url": "https://huggingface.co/papers/2612.46239",
+   "date": "2026-12-28T19:00:00+00:00",
+   "excerpt": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes i…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+   "url": "https://huggingface.co/papers/2612.46632",
+   "date": "2026-12-28T19:00:00+00:00",
+   "excerpt": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, s…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
    "date": "2026-12-28T15:13:10+00:00",
@@ -1206,7 +1270,7 @@
    "title": "yushui2022/Moltskin-Browser",
    "url": "https://github.com/yushui2022/Moltskin-Browser",
    "date": "2026-12-27T20:44:44+00:00",
-   "excerpt": "Python · 532 stars today — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+   "excerpt": "Python · 600 stars today — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1403,6 +1467,14 @@
    "category": "Paper"
   },
   {
+   "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+   "url": "https://huggingface.co/papers/2612.45578",
+   "date": "2026-12-27T19:00:00+00:00",
+   "excerpt": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language mo…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
    "title": "Asia-Pacific ends 2026 on high cyber alert",
    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
    "date": "2026-12-27T17:00:00+00:00",
@@ -1510,7 +1582,7 @@
    "title": "opendatalab/MinerU",
    "url": "https://github.com/opendatalab/MinerU",
    "date": "2026-12-26T16:30:02+00:00",
-   "excerpt": "Python · 1,071 stars today — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "excerpt": "Python · 487 stars today — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1566,7 +1638,7 @@
    "title": "0x0funky/agent-sprite-forge",
    "url": "https://github.com/0x0funky/agent-sprite-forge",
    "date": "2026-12-25T16:40:32+00:00",
-   "excerpt": "Python · 2,086 stars today — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "excerpt": "Python · 2,252 stars today — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -11118,7 +11190,7 @@
    "title": "NousResearch/hermes-agent",
    "url": "https://github.com/NousResearch/hermes-agent",
    "date": "2026-12-11T00:18:55+00:00",
-   "excerpt": "Python · 390 stars today — The agent that grows with you",
+   "excerpt": "Python · 779 stars today — The agent that grows with you",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -15039,7 +15111,7 @@
    "title": "BitterSecurity/Decepticon",
    "url": "https://github.com/BitterSecurity/Decepticon",
    "date": "2026-12-05T04:26:37+00:00",
-   "excerpt": "Python · 2,508 stars today — Autonomous Hacking Agent for Red Team",
+   "excerpt": "Python · 2,028 stars today — Autonomous Hacking Agent for Red Team",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -15191,7 +15263,7 @@
    "title": "mattpocock/skills",
    "url": "https://github.com/mattpocock/skills",
    "date": "2026-12-04T14:59:53+00:00",
-   "excerpt": "Shell · 1,134 stars today — Skills for Real Engineers. Straight from my .agents directory.",
+   "excerpt": "Shell · 1,703 stars today — Skills for Real Engineers. Straight from my .agents directory.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -16167,7 +16239,7 @@
    "title": "obra/superpowers",
    "url": "https://github.com/obra/superpowers",
    "date": "2026-12-03T05:11:26+00:00",
-   "excerpt": "Shell · 712 stars today — An agentic skills framework & software development methodology that works.",
+   "excerpt": "Shell · 584 stars today — An agentic skills framework & software development methodology that works.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -16175,7 +16247,7 @@
    "title": "cursor/plugins",
    "url": "https://github.com/cursor/plugins",
    "date": "2026-12-03T05:11:26+00:00",
-   "excerpt": "TypeScript · 274 stars today — Cursor plugin specification and official plugins",
+   "excerpt": "TypeScript · 2,631 stars today — Cursor plugin specification and official plugins",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -23423,7 +23495,7 @@
    "title": "firecrawl/firecrawl",
    "url": "https://github.com/firecrawl/firecrawl",
    "date": "2026-11-19T13:26:12+00:00",
-   "excerpt": "TypeScript · 966 stars today — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "excerpt": "TypeScript · 504 stars today — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -36178,38 +36250,6 @@
    "excerpt": "On-policy distillation (OPD) trains a student on its own generations by matching the teacher's token probabilities. These probabilities entangle two kinds of information: which tokens the teacher prefers, and how confident it is. The latter reflects the teacher's own capacity and calibration, which…",
    "source": "HF Daily Papers",
    "category": "Paper"
-  },
-  {
-   "title": "OpenAI reportedly lowers funding target for new round",
-   "url": "https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/",
-   "date": "2026-10-31T16:12:55+00:00",
-   "excerpt": "OpenAI’s latest funding round doesn't seem to be living up to expectations.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "I built an AI Tamagotchi before Meta could",
-   "url": "https://www.theverge.com/gadgets/1013375/muse-charm-gadgets-preview-waveshare-esp32-claude-vibe-code",
-   "date": "2026-10-31T16:05:00+00:00",
-   "excerpt": "Mark Zuckerberg's Meta made AI look so stinking cute by giving it a squishy little face - and this holiday season, he wants to sell you a Muse Charm so you can carry your jolly AI helper around like a Tamagotchi. But I won't be buying one, because we have Muse Charm at home. It […]",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Orkas-AI/Orkas",
-   "url": "https://github.com/Orkas-AI/Orkas",
-   "date": "2026-10-31T15:46:26+00:00",
-   "excerpt": "JavaScript · 1,044 stars today — Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes, with projects, scheduled automations and connectors. Fr…",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "THU-MAIC/OpenMAIC",
-   "url": "https://github.com/THU-MAIC/OpenMAIC",
-   "date": "2026-10-31T15:46:26+00:00",
-   "excerpt": "TypeScript · 116 stars today — Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
-   "source": "GitHub Trending",
-   "category": "GitHub"
   }
  ]
 }
