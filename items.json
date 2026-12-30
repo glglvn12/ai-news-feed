@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:45:07+00:00",
+ "updated": "2026-12-30T23:44:03+00:00",
  "failed": [],
  "items": [
   {
@@ -1471,6 +1471,14 @@
    "url": "https://huggingface.co/papers/2612.45578",
    "date": "2026-12-27T19:00:00+00:00",
    "excerpt": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language mo…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+   "url": "https://huggingface.co/papers/2612.45362",
+   "date": "2026-12-27T19:00:00+00:00",
+   "excerpt": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a self-supervised lear…",
    "source": "HF Daily Papers",
    "category": "Paper"
   },
@@ -16239,7 +16247,7 @@
    "title": "obra/superpowers",
    "url": "https://github.com/obra/superpowers",
    "date": "2026-12-03T05:11:26+00:00",
-   "excerpt": "Shell · 584 stars today — An agentic skills framework & software development methodology that works.",
+   "excerpt": "Shell · 580 stars today — An agentic skills framework & software development methodology that works.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -36170,86 +36178,6 @@
    "excerpt": "At a Brooklyn midterm party five days before Election Day, every conversation, from a council member’s fireside chat to a debate about the Democratic Party, kept circling back to AI and data centers.",
    "source": "TechCrunch AI",
    "category": "Press"
-  },
-  {
-   "title": "CrossSWE: Benchmarking Cross-Repository Joint Development for Coding Agents",
-   "url": "https://huggingface.co/papers/2611.01484",
-   "date": "2026-10-31T23:16:52+00:00",
-   "excerpt": "As coding agents achieve increasingly high success rates on software engineering benchmarks, recent efforts have sought to increase task complexity through longer horizons and more extensive code modifications. However, real-world software development often spans multiple interdependent repositorie…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Apple CEO says the company doesn’t ‘want to ship AI for AI’s sake’",
-   "url": "https://techcrunch.com/2026/10/31/apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake/",
-   "date": "2026-10-31T21:41:00+00:00",
-   "excerpt": "Apple's new CEO defended the company's current position in the AI landscape.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "4 days left: How TechCrunch Founder Summit helps you make more useful connections to scale",
-   "url": "https://techcrunch.com/2026/10/31/4-days-left-how-techcrunch-founder-summit-helps-you-make-more-useful-connections-to-scale/",
-   "date": "2026-10-31T21:36:07+00:00",
-   "excerpt": "On November 4 at Boston’s SoWa Power Station, get ready for a full day packed with meaningful networking opportunities, actionable insights, and connections that could change the trajectory of your idea and startup. Register before all prices go up at the door.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Judge allows NAACP lawsuit over xAI data center pollution to move forward",
-   "url": "https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/",
-   "date": "2026-10-31T21:17:03+00:00",
-   "excerpt": "An NAACP lawsuit accuses the SpaceX-owned AI company of violating the Clean Air Act.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Democratizing Robot-Use Agents: A Unified Harness with Open Models",
-   "url": "https://huggingface.co/papers/2611.01560",
-   "date": "2026-10-31T20:00:00+00:00",
-   "excerpt": "Robot-use Agents (RUAs) have shown promising zero-shot manipulation capabilities, but reliance on frontier, proprietary models limits research into further training. To democratize RUA research, we introduce uni-robot-agent, a unified harness for competitive open-weight robot use that supports furt…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "NorthCUA Technical Report: Turbocharging Computer-Use Agents through Experience at Scale",
-   "url": "https://huggingface.co/papers/2611.02102",
-   "date": "2026-10-31T20:00:00+00:00",
-   "excerpt": "Scaling computer-use agents from individual actions to complex software work requires experience that connects decisions to complete outcomes. We present NorthCUA, an integrated system for turbocharging computer-use agents through experience at scale. Its Experience Flywheel supplies diverse execut…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "SWE-Trail: History-Guided Trajectory Collection for Coding Agent Training",
-   "url": "https://huggingface.co/papers/2611.02074",
-   "date": "2026-10-31T20:00:00+00:00",
-   "excerpt": "Coding agents solve repository issues through long sequences of exploration, editing, and validation. These trajectories are increasingly used as post-training data, so how they are collected shapes what the trained model learns. A common approach is to sample multiple trajectories independently fo…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Advances in Agentic Computer Graphics",
-   "url": "https://huggingface.co/papers/2611.01860",
-   "date": "2026-10-31T20:00:00+00:00",
-   "excerpt": "Computer graphics is built on code. Large language model (LLM) agents can now generate graphics code and iteratively refine it through various feedback. This capability opens the door to a potentially new paradigm of computer graphics, with graphics algorithms increasingly built around agentic syst…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Can Large Language Model Agents Learn by Watching Tutorial Videos?",
-   "url": "https://huggingface.co/papers/2611.01460",
-   "date": "2026-10-31T20:00:00+00:00",
-   "excerpt": "Humans continuously acquire knowledge from carefully crafted materials such as books and tutorial videos, carrying that understanding into future tasks. Millions of such instructional videos are uploaded online every day, yet LLM agents remain unable to exploit this ever-expanding wealth of human t…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Order-Only On-Policy Distillation",
-   "url": "https://huggingface.co/papers/2611.02112",
-   "date": "2026-10-31T20:00:00+00:00",
-   "excerpt": "On-policy distillation (OPD) trains a student on its own generations by matching the teacher's token probabilities. These probabilities entangle two kinds of information: which tokens the teacher prefers, and how confident it is. The latter reflects the teacher's own capacity and calibration, which…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
   }
  ]
 }
