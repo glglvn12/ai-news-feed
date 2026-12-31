@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-31T15:25:20+00:00",
+ "updated": "2026-12-31T21:55:47+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "date": "2026-12-31T19:27:58+00:00",
+   "excerpt": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "date": "2026-12-31T18:30:00+00:00",
+   "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
   {
    "title": "hatchet-dev/hatchet",
    "url": "https://github.com/hatchet-dev/hatchet",
@@ -14,7 +30,7 @@
    "title": "bytedance/deer-flow",
    "url": "https://github.com/bytedance/deer-flow",
    "date": "2026-12-31T15:25:20+00:00",
-   "excerpt": "Python · 329 stars today — An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+   "excerpt": "Python · 403 stars today — An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -971,6 +987,14 @@
    "category": "Press"
   },
   {
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "date": "2026-12-30T00:00:00+00:00",
+   "excerpt": "",
+   "source": "Hugging Face",
+   "category": "Lab"
+  },
+  {
    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
    "date": "2026-12-29T23:23:56+00:00",
@@ -1135,6 +1159,22 @@
    "url": "https://huggingface.co/papers/2612.48799",
    "date": "2026-12-29T19:00:00+00:00",
    "excerpt": "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of motion and sound across shots. This calls for training data annotations that connect local events across a narrative and a memory mechanism that retrieves use…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+   "url": "https://huggingface.co/papers/2612.47693",
+   "date": "2026-12-29T19:00:00+00:00",
+   "excerpt": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of learned parameters, the space required to d…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+   "url": "https://huggingface.co/papers/2612.49042",
+   "date": "2026-12-29T19:00:00+00:00",
+   "excerpt": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirmin…",
    "source": "HF Daily Papers",
    "category": "Paper"
   },
@@ -36746,94 +36786,6 @@
    "excerpt": "We have made progress on a type of cryptographic proof known as a “zkSNARK.” In this post, we share some of that progress, primarily through a system we call FlashProve.",
    "source": "Anthropic Research",
    "category": "Major Lab"
-  },
-  {
-   "title": "OpenAI might rebrand its data centers as ‘AI compute campuses’",
-   "url": "https://techcrunch.com/2026/11/01/openai-might-rebrand-its-data-centers-as-ai-compute-campuses/",
-   "date": "2026-11-01T21:55:23+00:00",
-   "excerpt": "Data centers are deeply unpopular. But what if we called them something else?",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "AI can make tech CEOs’ lives easier. What about everyone else?",
-   "url": "https://techcrunch.com/2026/11/01/ai-can-make-tech-ceos-lives-easier-what-about-everyone-else/",
-   "date": "2026-11-01T20:57:58+00:00",
-   "excerpt": "On Equity, we discuss why tech CEO statements can seem so tone deaf.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Avatar Intelligence: Amplifying Human Agency Through Persistent Personal Agents",
-   "url": "https://huggingface.co/papers/2611.03092",
-   "date": "2026-11-01T19:00:00+00:00",
-   "excerpt": "Personal AI agents are increasingly capable of handling long-horizon tasks across applications, yet users often need to invest substantial effort in specifying goals, resolving ambiguity, and verifying outcomes. We argue that progress should be measured by how effectively agents amplify human agenc…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "DR Pixel: Page-Native Deep Research with Vision-Language Models",
-   "url": "https://huggingface.co/papers/2611.03097",
-   "date": "2026-11-01T19:00:00+00:00",
-   "excerpt": "Complex documents such as scientific papers contain rich information in tables, figures, and equations; however, existing deep research (DR) agents typically reduce papers to OCR-extracted text. We instead ask whether vision-language models (VLMs) can enable page-native deep research: directly retr…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "LEANGUARD: Lean-Verified Guardrails for Tool-Using Agents",
-   "url": "https://huggingface.co/papers/2611.02332",
-   "date": "2026-11-01T19:00:00+00:00",
-   "excerpt": "Tool-using language-model agents often execute actions that their domain policies forbid. We present LeanGuard, a runtime that checks every proposed tool call against a policy written in Lean4 before the call reaches the environment. Policies combine state predicates with scoped past-time temporal…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "TaoMate-FVSR:Audio-Guided Facial Video Restoration",
-   "url": "https://huggingface.co/papers/2611.03393",
-   "date": "2026-11-01T19:00:00+00:00",
-   "excerpt": "AI-generated videos often depict people within detailed scenes while leaving their small facial regions poorly resolved. Visual super-resolution can sharpen these regions without resolving whether the recovered lips and teeth agree with the spoken audio. We present an audio-guided facial video rest…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "PhotoGuider: Composition-Aware Cropping and 360^{circ} View Framing with Explainable Photographic Assessments",
-   "url": "https://huggingface.co/papers/2611.02897",
-   "date": "2026-11-01T19:00:00+00:00",
-   "excerpt": "Traditional image cropping assumes the photograph already contains the composition worth keeping, and asks only where to crop. A full 360^{circ} scene offers no such guarantee: the viewing direction in a scene has to be discovered before anything can be framed. We present PhotoGuider, a measure-the…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Can Coding Agents Sustain Continual Evolution without Forgetting?",
-   "url": "https://huggingface.co/papers/2611.03219",
-   "date": "2026-11-01T19:00:00+00:00",
-   "excerpt": "Recently, harness self-evolution has emerged as an important paradigm for improving agent performance. Prior studies show that evolving the agent harness can effectively enhance agent capabilities without modifying the foundation model's parameters. We find that existing approaches largely study ag…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "IdeaTaste: Do LLMs Share the Research Taste of Human Researchers?",
-   "url": "https://huggingface.co/papers/2611.03424",
-   "date": "2026-11-01T19:00:00+00:00",
-   "excerpt": "Research taste, the judgment of what to read, which problems to pursue, and which methods to try, increasingly shapes the work of AI scientists, yet it remains far less understood than their ability to execute research. We introduce IdeaTaste, a benchmark that scores an LLM by how closely the resea…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Every Pixel Is an Option: A System One Model for Medical Ultrasound Biometry",
-   "url": "https://huggingface.co/papers/2611.03360",
-   "date": "2026-11-01T19:00:00+00:00",
-   "excerpt": "**Purpose:** Ultrasound biometry is widely used across various clinical applications, including prenatal and cardiac examinations, to obtain quantitative measurements by placing calipers at anatomical landmarks. However, these measurements remain subject to interoperator variability as they rely la…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "WebHarbor: Docking Real Websites for Evolving GUI Agent Environments",
-   "url": "https://huggingface.co/papers/2611.03634",
-   "date": "2026-11-01T19:00:00+00:00",
-   "excerpt": "GUI web agents require realistic and interactive environments that remain stable during both evaluation and training. Live website evaluation suffers from changing content, access restrictions, and limited coverage of authenticated workflows, while existing synthetic environments for training often…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
   }
  ]
 }
