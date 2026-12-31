@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-31T06:44:39+00:00",
+ "updated": "2026-12-31T15:25:20+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "hatchet-dev/hatchet",
+   "url": "https://github.com/hatchet-dev/hatchet",
+   "date": "2026-12-31T15:25:20+00:00",
+   "excerpt": "Go · 22 stars today — 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "bytedance/deer-flow",
+   "url": "https://github.com/bytedance/deer-flow",
+   "date": "2026-12-31T15:25:20+00:00",
+   "excerpt": "Python · 329 stars today — An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "2026’s biggest power play",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "date": "2026-12-31T12:00:00+00:00",
+   "excerpt": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
   {
    "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
    "url": "https://arxiv.org/abs/2612.47202",
@@ -1043,6 +1067,78 @@
    "category": "Paper"
   },
   {
+   "title": "Image Generation Is Not Pixel Reconstruction",
+   "url": "https://huggingface.co/papers/2612.49053",
+   "date": "2026-12-29T19:00:00+00:00",
+   "excerpt": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unsp…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+   "url": "https://huggingface.co/papers/2612.47699",
+   "date": "2026-12-29T19:00:00+00:00",
+   "excerpt": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the tar…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
+   "url": "https://huggingface.co/papers/2612.47762",
+   "date": "2026-12-29T19:00:00+00:00",
+   "excerpt": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
+   "url": "https://huggingface.co/papers/2612.47778",
+   "date": "2026-12-29T19:00:00+00:00",
+   "excerpt": "Diffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluations of an expensive denoising network, and fewer steps severely degrade sample quality. Existing approaches either design fast ODE solvers or rely on auxiliary trained networks for p…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "R-DiT: Recursive Diffusion Transformers",
+   "url": "https://huggingface.co/papers/2612.48479",
+   "date": "2026-12-29T19:00:00+00:00",
+   "excerpt": "Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser. The former exhibits diminishing returns as sampling depth grows, while the latter improves generation at the cost of increasingly large parameter and memory…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+   "url": "https://huggingface.co/papers/2612.48633",
+   "date": "2026-12-29T19:00:00+00:00",
+   "excerpt": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+   "url": "https://huggingface.co/papers/2612.48898",
+   "date": "2026-12-29T19:00:00+00:00",
+   "excerpt": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geog…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+   "url": "https://huggingface.co/papers/2612.48821",
+   "date": "2026-12-29T19:00:00+00:00",
+   "excerpt": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
+   "url": "https://huggingface.co/papers/2612.48799",
+   "date": "2026-12-29T19:00:00+00:00",
+   "excerpt": "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of motion and sound across shots. This calls for training data annotations that connect local events across a narrative and a memory mechanism that retrieves use…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
    "date": "2026-12-29T16:05:00+00:00",
@@ -1086,7 +1182,7 @@
    "title": "shinyobjectz/raea",
    "url": "https://github.com/shinyobjectz/raea",
    "date": "2026-12-29T12:45:26+00:00",
-   "excerpt": "TypeScript · 295 stars today — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+   "excerpt": "TypeScript · 430 stars today — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1803,6 +1899,22 @@
    "category": "Paper"
   },
   {
+   "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+   "url": "https://huggingface.co/papers/2612.46643",
+   "date": "2026-12-28T19:00:00+00:00",
+   "excerpt": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally su…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Weight-Space Programming as Compilation",
+   "url": "https://huggingface.co/papers/2612.46094",
+   "date": "2026-12-28T19:00:00+00:00",
+   "excerpt": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introdu…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
    "date": "2026-12-28T15:13:10+00:00",
@@ -2174,7 +2286,7 @@
    "title": "opendatalab/MinerU",
    "url": "https://github.com/opendatalab/MinerU",
    "date": "2026-12-26T16:30:02+00:00",
-   "excerpt": "Python · 403 stars today — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "excerpt": "Python · 971 stars today — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -2230,7 +2342,7 @@
    "title": "0x0funky/agent-sprite-forge",
    "url": "https://github.com/0x0funky/agent-sprite-forge",
    "date": "2026-12-25T16:40:32+00:00",
-   "excerpt": "Python · 2,326 stars today — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "excerpt": "Python · 1,251 stars today — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -11006,7 +11118,7 @@
    "title": "KeygraphHQ/shannon",
    "url": "https://github.com/KeygraphHQ/shannon",
    "date": "2026-12-13T14:33:35+00:00",
-   "excerpt": "TypeScript · 673 stars today — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "excerpt": "TypeScript · 178 stars today — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -15855,7 +15967,7 @@
    "title": "mattpocock/skills",
    "url": "https://github.com/mattpocock/skills",
    "date": "2026-12-04T14:59:53+00:00",
-   "excerpt": "Shell · 1,689 stars today — Skills for Real Engineers. Straight from my .agents directory.",
+   "excerpt": "Shell · 1,482 stars today — Skills for Real Engineers. Straight from my .agents directory.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -24087,7 +24199,7 @@
    "title": "firecrawl/firecrawl",
    "url": "https://github.com/firecrawl/firecrawl",
    "date": "2026-11-19T13:26:12+00:00",
-   "excerpt": "TypeScript · 515 stars today — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "excerpt": "TypeScript · 1,192 stars today — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -36722,30 +36834,6 @@
    "excerpt": "GUI web agents require realistic and interactive environments that remain stable during both evaluation and training. Live website evaluation suffers from changing content, access restrictions, and limited coverage of authenticated workflows, while existing synthetic environments for training often…",
    "source": "HF Daily Papers",
    "category": "Paper"
-  },
-  {
-   "title": "kornia/kornia",
-   "url": "https://github.com/kornia/kornia",
-   "date": "2026-11-01T14:20:16+00:00",
-   "excerpt": "Python · 412 stars today — 🐍 Geometric Computer Vision Library for Spatial AI",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "beenuar/AiSOC",
-   "url": "https://github.com/beenuar/AiSOC",
-   "date": "2026-11-01T14:20:16+00:00",
-   "excerpt": "Python · 446 stars today — Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT licensed. Ships an MCP server for Claude, Cursor and Continue.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "patchy631/ai-engineering-hub",
-   "url": "https://github.com/patchy631/ai-engineering-hub",
-   "date": "2026-11-01T14:20:16+00:00",
-   "excerpt": "Jupyter Notebook · 1,191 stars today — In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
   }
  ]
 }
