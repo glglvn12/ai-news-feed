@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:55:47+00:00",
+ "updated": "2027-01-01T02:50:00+00:00",
  "failed": [],
  "items": [
   {
@@ -22,7 +22,7 @@
    "title": "hatchet-dev/hatchet",
    "url": "https://github.com/hatchet-dev/hatchet",
    "date": "2026-12-31T15:25:20+00:00",
-   "excerpt": "Go · 22 stars today — 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+   "excerpt": "Go · 35 stars today — 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -30,7 +30,7 @@
    "title": "bytedance/deer-flow",
    "url": "https://github.com/bytedance/deer-flow",
    "date": "2026-12-31T15:25:20+00:00",
-   "excerpt": "Python · 403 stars today — An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+   "excerpt": "Python · 376 stars today — An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1179,6 +1179,22 @@
    "category": "Paper"
   },
   {
+   "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+   "url": "https://huggingface.co/papers/2612.48314",
+   "date": "2026-12-29T19:00:00+00:00",
+   "excerpt": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. How…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+   "url": "https://huggingface.co/papers/2612.48191",
+   "date": "2026-12-29T19:00:00+00:00",
+   "excerpt": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
    "date": "2026-12-29T16:05:00+00:00",
@@ -1222,7 +1238,7 @@
    "title": "shinyobjectz/raea",
    "url": "https://github.com/shinyobjectz/raea",
    "date": "2026-12-29T12:45:26+00:00",
-   "excerpt": "TypeScript · 430 stars today — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+   "excerpt": "TypeScript · 318 stars today — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -2326,7 +2342,7 @@
    "title": "opendatalab/MinerU",
    "url": "https://github.com/opendatalab/MinerU",
    "date": "2026-12-26T16:30:02+00:00",
-   "excerpt": "Python · 971 stars today — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "excerpt": "Python · 968 stars today — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -2382,7 +2398,7 @@
    "title": "0x0funky/agent-sprite-forge",
    "url": "https://github.com/0x0funky/agent-sprite-forge",
    "date": "2026-12-25T16:40:32+00:00",
-   "excerpt": "Python · 1,251 stars today — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "excerpt": "Python · 1,260 stars today — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -11158,7 +11174,7 @@
    "title": "KeygraphHQ/shannon",
    "url": "https://github.com/KeygraphHQ/shannon",
    "date": "2026-12-13T14:33:35+00:00",
-   "excerpt": "TypeScript · 178 stars today — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "excerpt": "TypeScript · 207 stars today — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -16007,7 +16023,7 @@
    "title": "mattpocock/skills",
    "url": "https://github.com/mattpocock/skills",
    "date": "2026-12-04T14:59:53+00:00",
-   "excerpt": "Shell · 1,482 stars today — Skills for Real Engineers. Straight from my .agents directory.",
+   "excerpt": "Shell · 1,489 stars today — Skills for Real Engineers. Straight from my .agents directory.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -24239,7 +24255,7 @@
    "title": "firecrawl/firecrawl",
    "url": "https://github.com/firecrawl/firecrawl",
    "date": "2026-11-19T13:26:12+00:00",
-   "excerpt": "TypeScript · 1,192 stars today — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "excerpt": "TypeScript · 1,189 stars today — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -36746,46 +36762,6 @@
    "excerpt": "Few-step autoregressive video diffusion enables efficient generation, yet maintaining consistency over long rollouts remains challenging, especially when subjects or scenes reappear after going out of sight. Despite progress in fidelity and rollout robustness, existing distillation methods do not f…",
    "source": "HF Daily Papers",
    "category": "Paper"
-  },
-  {
-   "title": "Measuring AI Agents as Teammates with Collaborative Intelligence",
-   "url": "https://huggingface.co/papers/2611.02633",
-   "date": "2026-11-02T01:59:08+00:00",
-   "excerpt": "Progress in AI is often measured by what a single model can do on its own. Yet teams of AI agents are starting to make breakthroughs and discoveries in science, medicine, mathematics and software engineering. As AI begins to work in teams of agents and people, the ability to collaborate becomes a c…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Online Dense Reinforcement Learning with Planning-Grounding Agent for UI Navigation on Live iOS Apps",
-   "url": "https://machinelearning.apple.com/research/planning-grounding-ui-navigation",
-   "date": "2026-11-02T00:00:00+00:00",
-   "excerpt": "While frontier vision-language models demonstrate strong capabilities in user interface (UI) navigation, their high inference costs prohibit everyday use. Conversely, smaller models trained via supervised fine-tuning (SFT) or offline reinforcement learning often memorize static trajectories, leadin…",
-   "source": "Apple Machine Learning Research",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Qodo builds context into AI code review with Codex",
-   "url": "https://openai.com/index/qodo-codex-plugin",
-   "date": "2026-11-02T00:00:00+00:00",
-   "excerpt": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
-   "url": "https://openai.com/index/dan-driscoll-joins-openai",
-   "date": "2026-11-02T00:00:00+00:00",
-   "excerpt": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S. allies.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Progress on provable inference for large language models",
-   "url": "https://www.anthropic.com/research/provable-inference",
-   "date": "2026-11-02T00:00:00+00:00",
-   "excerpt": "We have made progress on a type of cryptographic proof known as a “zkSNARK.” In this post, we share some of that progress, primarily through a system we call FlashProve.",
-   "source": "Anthropic Research",
-   "category": "Major Lab"
   }
  ]
 }
