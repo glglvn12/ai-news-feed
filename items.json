@@ -1,12 +1,44 @@
 {
- "updated": "2027-01-01T11:22:00+00:00",
+ "updated": "2027-01-01T19:59:14+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "Hermes Agent v1.1.3",
+   "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3",
+   "date": "2027-01-01T19:26:41+00:00",
+   "excerpt": "# Hermes Agent v1.1.3 **Release Date:** January 1, 2027 > Patch release. This tag rolls up the 1,691 PRs merged since v1.1.2 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. F…",
+   "source": "Hermes Agent",
+   "category": "Lab"
+  },
+  {
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "date": "2027-01-01T18:00:00+00:00",
+   "excerpt": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "source": "TechCrunch AI",
+   "category": "Press"
+  },
+  {
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "date": "2027-01-01T16:56:47+00:00",
+   "excerpt": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
+  {
+   "title": "Meet the new tech laws of 2027",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "date": "2027-01-01T13:00:00+00:00",
+   "excerpt": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model com…",
+   "source": "The Verge AI",
+   "category": "Press"
+  },
   {
    "title": "t8y2/motty",
    "url": "https://github.com/t8y2/motty",
    "date": "2027-01-01T11:22:00+00:00",
-   "excerpt": "Go · 271 stars today — SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+   "excerpt": "Go · 160 stars today — SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -14,7 +46,7 @@
    "title": "huggingface/speech-to-speech",
    "url": "https://github.com/huggingface/speech-to-speech",
    "date": "2027-01-01T11:22:00+00:00",
-   "excerpt": "Python · 258 stars today — Build voice agents with open-source models",
+   "excerpt": "Python · 225 stars today — Build voice agents with open-source models",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -931,10 +963,42 @@
    "category": "Paper"
   },
   {
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "date": "2026-12-31T00:00:00+00:00",
+   "excerpt": "",
+   "source": "Hugging Face",
+   "category": "Lab"
+  },
+  {
    "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
    "url": "https://huggingface.co/papers/2612.51192",
    "date": "2026-12-30T19:00:00+00:00",
    "excerpt": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine success…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+   "url": "https://huggingface.co/papers/2612.51060",
+   "date": "2026-12-30T19:00:00+00:00",
+   "excerpt": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, parti…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+   "url": "https://huggingface.co/papers/2612.51119",
+   "date": "2026-12-30T19:00:00+00:00",
+   "excerpt": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+   "url": "https://huggingface.co/papers/2612.50249",
+   "date": "2026-12-30T19:00:00+00:00",
+   "excerpt": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because eve…",
    "source": "HF Daily Papers",
    "category": "Paper"
   },
@@ -1451,14 +1515,6 @@
    "category": "Press"
   },
   {
-   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-   "url": "https://huggingface.co/blog/agentic-resource-discovery",
-   "date": "2026-12-30T00:00:00+00:00",
-   "excerpt": "",
-   "source": "Hugging Face",
-   "category": "Lab"
-  },
-  {
    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
    "date": "2026-12-29T23:23:56+00:00",
@@ -1679,6 +1735,38 @@
    "url": "https://huggingface.co/papers/2612.49296",
    "date": "2026-12-29T19:00:00+00:00",
    "excerpt": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+   "url": "https://huggingface.co/papers/2612.48539",
+   "date": "2026-12-29T19:00:00+00:00",
+   "excerpt": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rig…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+   "url": "https://huggingface.co/papers/2612.49350",
+   "date": "2026-12-29T19:00:00+00:00",
+   "excerpt": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+   "url": "https://huggingface.co/papers/2612.49429",
+   "date": "2026-12-29T19:00:00+00:00",
+   "excerpt": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the…",
+   "source": "HF Daily Papers",
+   "category": "Paper"
+  },
+  {
+   "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+   "url": "https://huggingface.co/papers/2612.47860",
+   "date": "2026-12-29T19:00:00+00:00",
+   "excerpt": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challengi…",
    "source": "HF Daily Papers",
    "category": "Paper"
   },
@@ -16303,7 +16391,7 @@
    "title": "unslothai/unsloth",
    "url": "https://github.com/unslothai/unsloth",
    "date": "2026-12-05T14:28:39+00:00",
-   "excerpt": "Python · 336 stars today — Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+   "excerpt": "Python · 244 stars today — Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -36322,430 +36410,6 @@
    "excerpt": "RSI is the point at which AI grows so good at training itself that it spawns a dramatic acceleration of AI capabilities. To the AI doomers, RSI represents the cataclysm from which there is no return.",
    "source": "TechCrunch AI",
    "category": "Press"
-  },
-  {
-   "title": "Web host Squarespace lays off 19% of its employees",
-   "url": "https://techcrunch.com/2026/11/02/web-host-squarespace-lays-off-19-of-its-employees/",
-   "date": "2026-11-02T19:25:59+00:00",
-   "excerpt": "The website builder said that the job losses are part of a broader restructuring of its organization.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "New York Times and other outlets sue web browser Brave over alleged content scraping",
-   "url": "https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/",
-   "date": "2026-11-02T19:19:17+00:00",
-   "excerpt": "The New York Times is suing privacy-focused web browser company Brave for allegedly scraping the outlet’s copyrighted content and unlawfully distributing it to its own customers, like Anthropic and Perplexity.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Factorized MLLM Embeddings for Composed Image Retrieval",
-   "url": "https://huggingface.co/papers/2611.05193",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Composed Image Retrieval (CIR) aims to retrieve a target image given a reference image and a modification text. Although recent approaches leveraging Multimodal Large Language Models (MLLMs) have shown significant progress, we argue that the MLLM's compositional understanding remains underutilized.…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Think Less, Locally: Local Preference Learning for Reasoning Compression",
-   "url": "https://huggingface.co/papers/2611.04814",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Large reasoning models achieve strong performance on challenging tasks, but their long chain-of-thought often incurs substantial inference costs by continuing to deliberate after sufficient information has been obtained. Existing reasoning compression methods primarily operate on reasoning trajecto…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "You don't need long context",
-   "url": "https://huggingface.co/papers/2611.05306",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Later tokens are costlier to generate than earlier tokens. On frontier open weight models, the disparity in cost may rise to as much as 7x. Through frequent compaction, we show across a broad range of long-horizon and long-input tasks that frontier language models sacrifice little to no task accura…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "GigaSpeech 3: Scaling Multi-Dialect Arabic Speech Recognition with Weakly Labeled Data",
-   "url": "https://huggingface.co/papers/2611.02476",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Dialectal Arabic speech recognition remains constrained by the scarcity of dialect-resolved transcribed speech despite the abundance of web audio. We introduce GigaSpeech 3, a corpus of 39,000 hours and 10 million weakly transcribed speech segments covering Algerian, Egyptian, Iraqi, Saudi, and Syr…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "DreamX: Video Diffusion Model is a Universal Latent Action Learner",
-   "url": "https://huggingface.co/papers/2611.05377",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Learning a universal action representation from video requires modeling dynamics that are consistent across different executions of the same action yet invariant to changes in embodiment and appearance. Existing latent action models infer actions from visual transitions, but their representations o…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "VidUEU-Agent: A Data-Curation Agent for Multimodal Understanding, Editing, and Unified Tasks",
-   "url": "https://huggingface.co/papers/2611.04418",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "The advancement of multimodal learning is heavily constrained by the scarcity and high annotation cost of high-quality instruction data. While raw videos offer an abundant and dynamic source of visual knowledge, transforming them into precise instruction data remains highly challenging. To bridge t…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Going Deeper With Memories",
-   "url": "https://huggingface.co/papers/2611.05255",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Byte level language models avoid tokenizer dependence and provide universal coverage, but processing every byte at full resolution is expensive. We introduce DeepMem, a causal multiscale architecture that separates semantic compression from exact byte preservation. A learned invertible subband tran…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "RoboTryOn: Synthesizing Dexterous Robot Demonstrations from Human Videos via Virtual Try-On",
-   "url": "https://huggingface.co/papers/2611.05163",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Robot foundation models have shown remarkable performance in robot control, yet adapting them to a new task still relies heavily on teleoperated demonstrations. Egocentric human videos offer a scalable substitute, but overlaying rendered robots on human videos or retargeting human poses into robot…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "FlowTranslator: Training-Free In-Image Machine Translation with Flow-Based Editing",
-   "url": "https://huggingface.co/papers/2611.04303",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "In-image machine translation (IIMT) replaces text in an image with its translation while preserving the surrounding visual context. Existing task-specific models achieve convincing performance but require massive paired training images before and after translation. As advanced text-to-image (T2I) m…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "ToolSpace: Scaling Tool-Centric Environment Synthesis for Long-Horizon Agents",
-   "url": "https://huggingface.co/papers/2611.05036",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Large language models are deployed as long-horizon agents that compose diverse tools across MCP services into executable workflows. Existing MCP environment-scaling methods are data-centric: they first synthesize a database and scenario, then derive tools and tasks from them. As a result, tool inte…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "YANAMI: A Large-Scale Multimodal Dataset and Benchmark for Multiturn Stateful Interaction",
-   "url": "https://huggingface.co/papers/2611.05280",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Unified Multimodal Models (UMMs) integrate visual understanding, generation, and editing within a single unified framework. However, existing unified multimodal datasets and benchmarks remain dominated by single-turn tasks. Even in recent multi-turn datasets, many turns can be solved independently…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems",
-   "url": "https://huggingface.co/papers/2611.05275",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Artificial general intelligence (AGI) requires a method that can understand, generate, reason, and act across diverse domains and modalities. Rather than relying on a single model to master every capability, a promising path toward AGI now is to orchestrate a heterogeneous ecosystem of specialized…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Is Forgetting Unified? Exploring Concept Unlearning in Unified Multimodal Models",
-   "url": "https://huggingface.co/papers/2611.04467",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Unified multimodal models (UMMs) integrate image generation and visual understanding, but are existing single-pathway unlearning methods sufficient to suppress target concepts across both? In this work, we study cross-pathway concept unlearning. Our goal is to prevent a model from both generating i…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Behind Video Generation: Observations and Insights on Multimodal Understanding from Kling",
-   "url": "https://huggingface.co/papers/2611.04916",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Video generation has progressed from isolated clips to coherent short-form audiovisual sequences, and the bottleneck is shifting from rendering to semantic control. This report summarizes the observations and insights on multimodal understanding gained from successive generations of Kling. We argue…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Near-Zero Token Embeddings Silently Stall Training in Gated Sequence Models",
-   "url": "https://huggingface.co/papers/2611.04449",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Among 291 surveyed open-weight language model repositories (280 distinct embedding tables), 52.6% of untied gated and hybrid checkpoints (20/38) contain reachable input embeddings with norms below 10^{-6}, compared with 0% of weight-tied models. Such near-zero rows can arise during pretraining when…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations",
-   "url": "https://huggingface.co/papers/2611.04870",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "A robot world model that serves as a simulator must do more than generate plausible videos: it must faithfully follow commanded actions, maintain consistency across camera views, and sustain coherent long-horizon rollouts. We present PrimeSim, an action-conditioned, multiview world model simulator…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Adversarial Speculative Reasoning Improves Long Horizon Agents",
-   "url": "https://huggingface.co/papers/2611.05345",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Speculative decoding has been treated purely as a systems optimization that speeds up large language model decoding without changing the model behavior. Under this view, the growing effort to train better draft models has been focused solely on acceptance rate. We argue that this view does not hold…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Kierston & KierstonBench: Simulation of Allentown, PA and Evaluation of Language Models in Crime Investigation and Surveillance Tasks",
-   "url": "https://huggingface.co/papers/2611.04785",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Large language models are candidates for collecting and analyzing records in criminal investigations and mass surveillance. Their capability and accuracy in this work cannot currently be measured. Real deployments lack the ground truth needed to score a model's conclusions, and no benchmark evaluat…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "SphereFlow: Missing Modality Imputation via Geometric Transport on Hypersphere",
-   "url": "https://huggingface.co/papers/2611.04414",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Missing modality imputation aims to synthesize unobserved modalities from observed ones. Existing methods treat each modality as living on its own latent manifold, forcing the generator to learn a long, unstructured jump between them. We present SphereFlow, which takes a fundamentally different vie…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Length Is Cheap, Competition Is Not: Attention Predicts Context Rot in Retrieval",
-   "url": "https://huggingface.co/papers/2611.04169",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Why do language models fail on long inputs? The common answer is length. We show that, for retrieval, length is cheap and competition is not. On five open models (0.5B to 3B parameters, four families), neutral filler costs nothing: accuracy stays at 0.97 to 1.00, up to 32K tokens on Qwen2.5-1.5B. S…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "On the Generalization Limitation of On-Policy Distillation for Post-RL Consolidation",
-   "url": "https://huggingface.co/papers/2611.05609",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Multi-teacher on-policy distillation (MOPD) extends on-policy distillation (OPD) to consolidate capabilities from multiple teachers. Although prior work reports near-perfect in-distribution (IND) distillation performance, we find that this can mask incomplete capability consolidation beyond the sup…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "VideoMemBench: How Well Do MLLMs Remember in Video Conversations?",
-   "url": "https://huggingface.co/papers/2610.40131",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Multimodal large language models (MLLMs) can now process hour-long videos, making extended multi-turn dialogue over a single video a natural mode of use. Sustaining such a dialogue requires more than answering each question in isolation: the model must retrieve and reuse information established ear…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "VeriSpoof: Beyond Real or Fake with One Audio LLM",
-   "url": "https://huggingface.co/papers/2611.04634",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "A speech deepfake detector estimates whether a recording is synthetic, but a forensic analyst also asks which system produced it, whether recordings share a source, and what evidence supports each conclusion. We present VeriSpoof, an audio language model that unifies five tasks with shared weights:…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Human-to-Robot Transfer via Bridging Representation and Action Space in VLAs",
-   "url": "https://huggingface.co/papers/2611.04391",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Pretrained Vision-Language-Action (VLA) policies provide a strong starting point for deployment, but adapting them to a target robot and environment still requires costly embodiment-specific demonstrations. Human demonstrations are far easier to collect, yet directly leveraging them is challenging…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Say the Same, Act Differently: Diagnosing and Steering Text-Action Divergence in Reasoning VLAs",
-   "url": "https://huggingface.co/papers/2611.04166",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Reasoning vision-language-action (VLA) models pair physical control with natural-language rationales that supervisors can read to monitor embodied safety. Prior attacks on VLA reasoning corrupt the rationale itself and leave visible evidence in the text. We show that visual perturbations can instea…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "HERIT: Enabling Global Access to Hanja-to-English Historical Translation by Mitigating Temporal Bias",
-   "url": "https://huggingface.co/papers/2611.04949",
-   "date": "2026-11-02T19:00:00+00:00",
-   "excerpt": "Historical archives are invaluable for multidisciplinary research but remain inaccessible globally due to severe language barriers. While manual translation is prohibitively expensive and time-consuming, simply applying existing machine translation models is inadequate due to unique linguistic nuan…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Anthropic clamps down on Claude’s AI video game clones",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1024632/anthropic-claude-ai-video-game-clones",
-   "date": "2026-11-02T18:56:02+00:00",
-   "excerpt": "Anthropic has updated Claude Code's system prompt to prevent the AI tool from being used to re-create existing video games, as reported by Tom's Hardware. Retro gaming is currently being overrun with AI-made decompilations, recompilations, and ports, but while Anthropic will still let people use Cl…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "OpenAI pitches data center power plants as a way to protect nearby areas",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1024604/openai-data-center-grid-protection-program",
-   "date": "2026-11-02T18:01:30+00:00",
-   "excerpt": "In an announcement on Monday, OpenAI says it will pilot its \"Grid Protectors Program\" at an upcoming data center in Effingham County, Georgia, where the company promises to free up to 1,000 megawatts of power during extreme weather or emergencies, enough to power air conditioners in around 700,000…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Making Kubernetes AI-Ready for NVIDIA Vera Rubin on Day One",
-   "url": "https://developer.nvidia.com/blog/making-kubernetes-ai-ready-for-nvidia-vera-rubin-on-day-one/",
-   "date": "2026-11-02T18:00:00+00:00",
-   "excerpt": "Configuring and optimizing Kubernetes for new GPU hardware such as NVIDIA Vera Rubin is complex and error-prone. Drivers, kernels, runtimes, networking,...",
-   "source": "NVIDIA Developer Blog",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Rewarding defenders with bigger bug bounties",
-   "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-   "date": "2026-11-02T18:00:00+00:00",
-   "excerpt": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Preparing our next security sprint to harden OpenAI",
-   "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-   "date": "2026-11-02T18:00:00+00:00",
-   "excerpt": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "The New York Times sues Brave web browser for AI scraping and bypassing paywalls",
-   "url": "https://www.theverge.com/tech/1024588/brave-lawsuit-ai-scraping-new-york-times",
-   "date": "2026-11-02T17:51:19+00:00",
-   "excerpt": "The New York Times and a group of other publications have filed lawsuits against the company that makes the Brave web browser over alleged unlawful scraping to train AI and also letting users bypass their paywalls, as reported by Reuters. According to a complaint filed by the New York Daily News, t…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "Hermes Agent v0.22.6",
-   "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.6",
-   "date": "2026-11-02T17:18:36+00:00",
-   "excerpt": "# Hermes Agent v0.22.6 **Release Date:** November 2, 2026 > Patch release. This tag rolls up the ~776 PRs merged since v0.22.5 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window ship with v0.23.0. #…",
-   "source": "Hermes Agent",
-   "category": "Lab"
-  },
-  {
-   "title": "vercel-labs/agent-desktop",
-   "url": "https://github.com/vercel-labs/agent-desktop",
-   "date": "2026-11-02T17:11:04+00:00",
-   "excerpt": "Rust · 2,173 stars today — Computer use CLI for AI agents",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "max-sixty/worktrunk",
-   "url": "https://github.com/max-sixty/worktrunk",
-   "date": "2026-11-02T17:11:04+00:00",
-   "excerpt": "Rust · 546 stars today — Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "paperclipai/paperclip",
-   "url": "https://github.com/paperclipai/paperclip",
-   "date": "2026-11-02T17:11:04+00:00",
-   "excerpt": "TypeScript · 412 stars today — The open-source app everyone uses to manage agents at work",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "p-e-w/heretic",
-   "url": "https://github.com/p-e-w/heretic",
-   "date": "2026-11-02T17:11:04+00:00",
-   "excerpt": "Python · 701 stars today — Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "Build World Models for Interactive Simulation with NVIDIA Cosmos",
-   "url": "https://developer.nvidia.com/blog/build-world-models-for-interactive-simulation-with-nvidia-cosmos/",
-   "date": "2026-11-02T17:00:00+00:00",
-   "excerpt": "Physical AI developers working with world models face two distinct challenges: adapting models to their sensors, tasks, and data, and getting those models into...",
-   "source": "NVIDIA Developer Blog",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Raising the quality of insights in agentic analytics",
-   "url": "https://www.technologyreview.com/2026/11/02/1147660/raising-the-quality-of-insights-in-agentic-analytics/",
-   "date": "2026-11-02T17:00:00+00:00",
-   "excerpt": "In just a few years, generative AI has changed the face of enterprise analytics, notably by making analytics accessible to users across the organization. Agentic AI promises to do even more, by automating entire workflows and taking actions based on agent insights. But there is a problem: The quali…",
-   "source": "MIT Tech Review AI",
-   "category": "Press"
-  },
-  {
-   "title": "42AI comes out of stealth with $62.5M and a world model that can ‘predict human behavior’",
-   "url": "https://techcrunch.com/2026/11/02/42ai-comes-out-of-stealth-with-62-5m-and-a-world-model-that-can-predict-human-behavior/",
-   "date": "2026-11-02T16:30:00+00:00",
-   "excerpt": "Here's a question straight out of sci-fi: What if AI could predict what you were going to do before you decided to, even in a completely new situation?",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Elon Musk throttles Grok Bot limits due to ‘unsustainably high’ costs",
-   "url": "https://techcrunch.com/2026/11/02/elon-musk-throttles-grok-bot-limits-due-to-unsustainably-high-costs/",
-   "date": "2026-11-02T16:23:21+00:00",
-   "excerpt": "Musk recently referred to Grok Bot as having \"the fastest growth of a product that I've ever seen in my life.\"",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Support New AI Frameworks Faster Using NVIDIA Workload Map",
-   "url": "https://developer.nvidia.com/blog/support-new-ai-frameworks-faster-using-nvidia-workload-map/",
-   "date": "2026-11-02T16:00:00+00:00",
-   "excerpt": "NVIDIA DSX AI Factory Platform brings together technologies to help the ecosystem design, build, and operate more efficient AI factories, including open source,...",
-   "source": "NVIDIA Developer Blog",
-   "category": "Big Tech"
-  },
-  {
-   "title": "Scaling Git at OpenAI",
-   "url": "https://openai.com/index/scaling-git-at-openai",
-   "date": "2026-11-02T15:30:00+00:00",
-   "excerpt": "How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Introducing the Grid Protectors Program",
-   "url": "https://openai.com/index/grid-protectors-program",
-   "date": "2026-11-02T15:00:00+00:00",
-   "excerpt": "OpenAI’s Grid Protectors Program will work with utilities to help future compute campuses support grid reliability and protect consumer electricity costs.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "Omen AI adds liquid know-how in $16 million Aquatic Labs acquisition",
-   "url": "https://techcrunch.com/2026/11/02/omen-ai-adds-liquid-know-how-in-16-million-aquatic-labs-acquisition/",
-   "date": "2026-11-02T15:00:00+00:00",
-   "excerpt": "Two startups tackling the data center water problem are joining forces in a $16 million deal.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "BEND 2.0: Benchmarking the Capabilities Needed to Design DNA",
-   "url": "https://huggingface.co/papers/2611.03806",
-   "date": "2026-11-02T14:00:07+00:00",
-   "excerpt": "Genomic foundation models are increasingly used to propose DNA sequences and edits. But successful design requires capabilities that current benchmarks do not measure. Here we introduce BEND 2.0 (BENchmark for DNA language models), which tests how well models predict the effects of DNA changes and…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "2 days till TechCrunch Founder Summit: Boston founders don’t need a Silicon Valley address to build something big",
-   "url": "https://techcrunch.com/2026/11/02/2-days-till-techcrunch-founder-summit-boston-founders-dont-need-a-silicon-valley-address-to-build-something-big/",
-   "date": "2026-11-02T14:00:00+00:00",
-   "excerpt": "TechCrunch Founder Summit happens on November 4 in Boston for a founder-focused agenda and impactful connections. Save up to $100 or get discounts with group passes.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "OpenAI is finally merging ChatGPT’s Chat and Work tabs",
-   "url": "https://techcrunch.com/2026/11/02/openai-is-finally-merging-chatgpts-chat-and-work-tabs/",
-   "date": "2026-11-02T13:57:53+00:00",
-   "excerpt": "OpenAI said that ChatGPT and Codex will draw usage from the same allocation pool after this change.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Reviso: Not All Visual Evidence Deserves Equal Attention in Video Captioning",
-   "url": "https://huggingface.co/papers/2611.03602",
-   "date": "2026-11-02T13:41:14+00:00",
-   "excerpt": "Multimodal large language models (MLLMs) can generate detailed video captions, yet they may overemphasize minor details while overlooking essential context and key events. We argue that not all visual evidence deserves equal attention, as the importance of visual information depends on the content…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Stop counting tokens, start counting what ships",
-   "url": "https://www.technologyreview.com/2026/11/02/1147702/stop-counting-tokens-start-counting-what-ships/",
-   "date": "2026-11-02T13:10:32+00:00",
-   "excerpt": "When a developer gives an AI agent a coding task, the agent does more than answer once. It plans, generates code, runs tests, and repeats the process to correct errors. A single task can use 10 to 50 times more tokens than a basic chat prompt. The more useful the agent becomes, the more calls…",
-   "source": "MIT Tech Review AI",
-   "category": "Press"
-  },
-  {
-   "title": "Library of Layers (LoL): Adaptively Ordering Transformer Layers at Runtime",
-   "url": "https://huggingface.co/papers/2611.03526",
-   "date": "2026-11-02T12:57:53+00:00",
-   "excerpt": "Computer programmers chain together the same reusable computational primitives, for example, conditional statements or loops, but in different orders to implement different algorithms. In contrast, existing language model architectures always execute their layers in the same order. We introduce Lib…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
   }
  ]
 }
