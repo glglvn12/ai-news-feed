@@ -1,7 +1,23 @@
 {
- "updated": "2027-01-02T07:53:11+00:00",
+ "updated": "2027-01-02T15:27:45+00:00",
  "failed": [],
  "items": [
+  {
+   "title": "stanfordnlp/dspy",
+   "url": "https://github.com/stanfordnlp/dspy",
+   "date": "2027-01-02T15:27:45+00:00",
+   "excerpt": "Python · 364 stars today — DSPy: The framework for programming—not prompting—language models",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
+  {
+   "title": "monicahq/monica",
+   "url": "https://github.com/monicahq/monica",
+   "date": "2027-01-02T15:27:45+00:00",
+   "excerpt": "PHP · 149 stars today — Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+   "source": "GitHub Trending",
+   "category": "GitHub"
+  },
   {
    "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
    "url": "https://arxiv.org/abs/2612.49247",
@@ -286,7 +302,7 @@
    "title": "t8y2/motty",
    "url": "https://github.com/t8y2/motty",
    "date": "2027-01-01T11:22:00+00:00",
-   "excerpt": "Go · 124 stars today — SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+   "excerpt": "Go · 644 stars today — SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -526,7 +542,7 @@
    "title": "hatchet-dev/hatchet",
    "url": "https://github.com/hatchet-dev/hatchet",
    "date": "2026-12-31T15:25:20+00:00",
-   "excerpt": "Go · 309 stars today — 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+   "excerpt": "Go · 403 stars today — 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -1846,7 +1862,7 @@
    "title": "shinyobjectz/raea",
    "url": "https://github.com/shinyobjectz/raea",
    "date": "2026-12-29T12:45:26+00:00",
-   "excerpt": "TypeScript · 318 stars today — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+   "excerpt": "TypeScript · 616 stars today — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -16423,7 +16439,7 @@
    "title": "unslothai/unsloth",
    "url": "https://github.com/unslothai/unsloth",
    "date": "2026-12-05T14:28:39+00:00",
-   "excerpt": "Python · 200 stars today — Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+   "excerpt": "Python · 454 stars today — Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -16623,7 +16639,7 @@
    "title": "mattpocock/skills",
    "url": "https://github.com/mattpocock/skills",
    "date": "2026-12-04T14:59:53+00:00",
-   "excerpt": "Shell · 1,051 stars today — Skills for Real Engineers. Straight from my .agents directory.",
+   "excerpt": "Shell · 1,518 stars today — Skills for Real Engineers. Straight from my .agents directory.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -24855,7 +24871,7 @@
    "title": "firecrawl/firecrawl",
    "url": "https://github.com/firecrawl/firecrawl",
    "date": "2026-11-19T13:26:12+00:00",
-   "excerpt": "TypeScript · 909 stars today — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "excerpt": "TypeScript · 1,120 stars today — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -28735,7 +28751,7 @@
    "title": "NVIDIA/SkillEvaluator",
    "url": "https://github.com/NVIDIA/SkillEvaluator",
    "date": "2026-11-15T17:49:04+00:00",
-   "excerpt": "Python · 177 stars today — Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavi…",
+   "excerpt": "Python · 783 stars today — Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavi…",
    "source": "GitHub Trending",
    "category": "GitHub"
   },
@@ -35770,126 +35786,6 @@
    "excerpt": "Apple's new App Store rules will require 18+ ratings for dating apps and AI companions that offer sexual or romantic content.",
    "source": "TechCrunch AI",
    "category": "Press"
-  },
-  {
-   "title": "GaussianRenderFormer: Transformer-based Rendering of 3D Gaussian Splats",
-   "url": "https://huggingface.co/papers/2611.05593",
-   "date": "2026-11-03T15:26:14+00:00",
-   "excerpt": "Can a neural network learn to render 3D Gaussian splats on its own, with no rasterizer in the renderer? We present GaussianRenderFormer, a transformer that takes a set of Gaussians and a camera and outputs the image directly. Each Gaussian becomes one token in a view-independent encoder, and a view…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Apple is all in on AI — its own and everyone else’s",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1025245/apple-earnings-q4-ai",
-   "date": "2026-11-03T15:24:51+00:00",
-   "excerpt": "Apple's latest earnings show how it's continuing to capitalize on the AI boom without busting its budget on the infrastructure spending consuming its competitors. Overall, Apple posted its best-ever fiscal year for revenue and earnings per share. iPhone and Mac sales continued to grow strongly in t…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "JustVugg/colibri",
-   "url": "https://github.com/JustVugg/colibri",
-   "date": "2026-11-03T15:17:21+00:00",
-   "excerpt": "C · 802 stars today — A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "spotify/portal-ai-plugins",
-   "url": "https://github.com/spotify/portal-ai-plugins",
-   "date": "2026-11-03T15:17:21+00:00",
-   "excerpt": "TypeScript · 91 stars today —",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "Usagi-org/ai-goofish-monitor",
-   "url": "https://github.com/Usagi-org/ai-goofish-monitor",
-   "date": "2026-11-03T15:17:21+00:00",
-   "excerpt": "Python · 240 stars today — 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。",
-   "source": "GitHub Trending",
-   "category": "GitHub"
-  },
-  {
-   "title": "OpenAI is quietly renaming data centers ‘compute campuses’",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1025242/openai-quietly-renames-data-centers-as-compute-campuses",
-   "date": "2026-11-03T15:00:44+00:00",
-   "excerpt": "People hate data centers. They're loud, resource-hungry eyesores that are so profoundly unpopular they have managed to achieve the near-impossible in today's polarized political landscape: genuine bipartisan opposition. But what about \"compute campuses\"? Those sound lovely, right? OpenAI seems to b…",
-   "source": "The Verge AI",
-   "category": "Press"
-  },
-  {
-   "title": "The TechCrunch Founder Summit agenda is only half the reason to be in Boston on November 4",
-   "url": "https://techcrunch.com/2026/11/03/the-techcrunch-founder-summit-agenda-is-only-half-the-reason-to-be-in-boston-on-nov-4/",
-   "date": "2026-11-03T14:30:00+00:00",
-   "excerpt": "On November 4, TechCrunch Founder Summit 2026 brings founders and VCs to Boston's SoWa Power Station for practical insights and connections. Register before prices increase at the door.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "Tomorrow: TechCrunch Founder Summit takes over Boston and when pass rates increase",
-   "url": "https://techcrunch.com/2026/11/03/tomorrow-techcrunch-founder-summit-takes-over-boston-and-when-pass-rates-increase/",
-   "date": "2026-11-03T14:00:00+00:00",
-   "excerpt": "Secure your TechCrunch Founder Summit pass savings before prices increase tomorrow at 9 a.m. ET. Save up to $100 on your pass, and get a second for free.",
-   "source": "TechCrunch AI",
-   "category": "Press"
-  },
-  {
-   "title": "PyRUA-DataFarm: LLM Agent as a Cost-Efficient Teleoperator for Real-Ready Robot Data",
-   "url": "https://huggingface.co/papers/2611.05320",
-   "date": "2026-11-03T13:25:14+00:00",
-   "excerpt": "Teleoperation remains the default way to collect robot demonstrations, but every episode costs robot and operator time, and every new task starts from scratch. We ask whether a coding agent can take over the teleoperator's job. In our DataFarm, the agent receives a data request and one calibration…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "LoopVQ: Sub 1-bit KV Cache Quantization for Looped Transformers",
-   "url": "https://huggingface.co/papers/2611.05304",
-   "date": "2026-11-03T13:16:29+00:00",
-   "excerpt": "Looped transformers are a parameter-efficient alternative to standard transformers for language modeling. By reapplying the same layers across multiple loop steps, recent looped language models match the performance of non-looped models several times their size. While this architecture effectively…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Accelerating engineering for the physical world",
-   "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-   "date": "2026-11-03T12:00:00+00:00",
-   "excerpt": "Discover how ChatGPT and Codex are helping engineers accelerate CAD, PCB design, simulation, and other workflows across the physical world.",
-   "source": "OpenAI Research",
-   "category": "Major Lab"
-  },
-  {
-   "title": "How “reverse game theory” could keep AI agents in check",
-   "url": "https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment/",
-   "date": "2026-11-03T10:43:41+00:00",
-   "excerpt": "A new approach known as “reverse game theory” aims to control powerful AI models by designing systems that incentivize them to stick to the rules. As AI models become more capable, safety researchers are scrambling to ensure they are “aligned” with human desires—to make sure, in other words, that r…",
-   "source": "MIT Tech Review AI",
-   "category": "Press"
-  },
-  {
-   "title": "DRAP: Dynamics-Risk Adaptive Plasticity for Continual Learning in Physical AI",
-   "url": "https://huggingface.co/papers/2611.05029",
-   "date": "2026-11-03T10:05:06+00:00",
-   "excerpt": "Continual learning in physical AI differs from conventional continual learning because small per-step policy errors can accumulate over a trajectory. Each deviation may move the agent outside the training distribution, increase subsequent prediction errors, and ultimately cause closed-loop task fai…",
-   "source": "HF Daily Papers",
-   "category": "Paper"
-  },
-  {
-   "title": "Heimstaden is changing residential real estate management with AI",
-   "url": "https://openai.com/index/heimstaden",
-   "date": "2026-11-03T08:00:00+00:00",
-   "excerpt": "Discover how Heimstaden uses OpenAI’s ChatGPT Enterprise and Codex to transform property management, cut costs, and empower employees across Europe.",
-   "source": "OpenAI",
-   "category": "Major Lab"
-  },
-  {
-   "title": "How Cisco defends at machine speed with OpenAI",
-   "url": "https://openai.com/index/cisco-cyber",
-   "date": "2026-11-03T08:00:00+00:00",
-   "excerpt": "Cisco combines network intelligence with OpenAI models to strengthen enterprise security. Learn how it is building more adaptive defenses.",
-   "source": "OpenAI",
-   "category": "Major Lab"
   }
  ]
 }
